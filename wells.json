@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-01T22:38:12.621Z",
+  "generated": "2026-12-02T15:30:55.713Z",
   "wells": [
     {
       "lat": 34.00231,
@@ -512,16 +512,6 @@
       "blvd": "Pico Boulevard"
     },
     {
-      "lat": 34.05072,
-      "lon": -118.40534,
-      "status": "Active",
-      "operator": "E & B Natural Resources Management Corporation",
-      "field": "Beverly Hills",
-      "type": "Oil & Gas",
-      "api": "0403700111",
-      "blvd": "Pico Boulevard"
-    },
-    {
       "lat": 34.05069,
       "lon": -118.40547,
       "status": "Active",
@@ -529,6 +519,16 @@
       "field": "Beverly Hills",
       "type": "Oil & Gas",
       "api": "0403700108",
+      "blvd": "Pico Boulevard"
+    },
+    {
+      "lat": 34.05072,
+      "lon": -118.40534,
+      "status": "Active",
+      "operator": "E & B Natural Resources Management Corporation",
+      "field": "Beverly Hills",
+      "type": "Oil & Gas",
+      "api": "0403700111",
       "blvd": "Pico Boulevard"
     },
     {
@@ -859,16 +859,6 @@
       "field": "Beverly Hills",
       "type": "Oil & Gas",
       "api": "0403720729",
-      "blvd": "Pico Boulevard"
-    },
-    {
-      "lat": 34.0511,
-      "lon": -118.36286,
-      "status": "Active",
-      "operator": "E & B Natural Resources Management Corporation",
-      "field": "Beverly Hills",
-      "type": "Oil & Gas",
-      "api": "0403720769",
       "blvd": "Pico Boulevard"
     },
     {
@@ -2052,16 +2042,6 @@
       "blvd": "South La Cienega Boulevard"
     },
     {
-      "lat": 34.00346,
-      "lon": -118.36983,
-      "status": "Active",
-      "operator": "Sentinel Peak Resources California LLC",
-      "field": "Inglewood",
-      "type": "Oil & Gas",
-      "api": "0403722417",
-      "blvd": "South La Cienega Boulevard"
-    },
-    {
       "lat": 34.00526,
       "lon": -118.37407,
       "status": "Active",
@@ -2069,6 +2049,16 @@
       "field": "Inglewood",
       "type": "Oil & Gas",
       "api": "0403708231",
+      "blvd": "South La Cienega Boulevard"
+    },
+    {
+      "lat": 34.00346,
+      "lon": -118.36983,
+      "status": "Active",
+      "operator": "Sentinel Peak Resources California LLC",
+      "field": "Inglewood",
+      "type": "Oil & Gas",
+      "api": "0403722417",
       "blvd": "South La Cienega Boulevard"
     },
     {
@@ -2429,16 +2419,6 @@
       "field": "Inglewood",
       "type": "Oil & Gas",
       "api": "0403726587",
-      "blvd": "South La Cienega Boulevard"
-    },
-    {
-      "lat": 33.99678,
-      "lon": -118.36826,
-      "status": "Active",
-      "operator": "Sentinel Peak Resources California LLC",
-      "field": "Inglewood",
-      "type": "Oil & Gas",
-      "api": "0403726576",
       "blvd": "South La Cienega Boulevard"
     },
     {
@@ -3252,6 +3232,16 @@
       "blvd": "Adams Boulevard"
     },
     {
+      "lat": 33.81217,
+      "lon": -118.18646,
+      "status": "Active",
+      "operator": "Signal Hill Petroleum, Inc.",
+      "field": "Long Beach",
+      "type": "Oil & Gas",
+      "api": "0403711813",
+      "blvd": "Long Beach Boulevard"
+    },
+    {
       "lat": 33.81743,
       "lon": -118.18642,
       "status": "Active",
@@ -3259,16 +3249,6 @@
       "field": "Long Beach",
       "type": "Oil & Gas",
       "api": "0403709575",
-      "blvd": "Long Beach Boulevard"
-    },
-    {
-      "lat": 33.81935,
-      "lon": -118.18767,
-      "status": "Active",
-      "operator": "Arrowhead Operating, Inc.",
-      "field": "Long Beach",
-      "type": "Oil & Gas",
-      "api": "0403709579",
       "blvd": "Long Beach Boulevard"
     },
     {
@@ -3282,13 +3262,13 @@
       "blvd": "Long Beach Boulevard"
     },
     {
-      "lat": 33.81317,
-      "lon": -118.1875,
+      "lat": 33.81558,
+      "lon": -118.18761,
       "status": "Active",
-      "operator": "S & C Oil Co., Inc.",
+      "operator": "Herley-Kelley LLC",
       "field": "Long Beach",
       "type": "Oil & Gas",
-      "api": "0403710380",
+      "api": "0403709964",
       "blvd": "Long Beach Boulevard"
     },
     {
@@ -3302,23 +3282,23 @@
       "blvd": "Long Beach Boulevard"
     },
     {
-      "lat": 33.81558,
-      "lon": -118.18761,
+      "lat": 33.81935,
+      "lon": -118.18767,
       "status": "Active",
-      "operator": "Herley-Kelley LLC",
+      "operator": "Arrowhead Operating, Inc.",
       "field": "Long Beach",
       "type": "Oil & Gas",
-      "api": "0403709964",
+      "api": "0403709579",
       "blvd": "Long Beach Boulevard"
     },
     {
-      "lat": 33.81217,
-      "lon": -118.18646,
+      "lat": 33.81317,
+      "lon": -118.1875,
       "status": "Active",
-      "operator": "Signal Hill Petroleum, Inc.",
+      "operator": "S & C Oil Co., Inc.",
       "field": "Long Beach",
       "type": "Oil & Gas",
-      "api": "0403711813",
+      "api": "0403710380",
       "blvd": "Long Beach Boulevard"
     },
     {
@@ -3332,16 +3312,6 @@
       "blvd": "Long Beach Boulevard"
     },
     {
-      "lat": 33.81929,
-      "lon": -118.19022,
-      "status": "Active",
-      "operator": "Arrowhead Operating, Inc.",
-      "field": "Long Beach",
-      "type": "Oil & Gas",
-      "api": "0403709885",
-      "blvd": "Long Beach Boulevard"
-    },
-    {
       "lat": 33.81657,
       "lon": -118.18982,
       "status": "Active",
@@ -3349,6 +3319,16 @@
       "field": "Long Beach",
       "type": "Oil & Gas",
       "api": "0403709947",
+      "blvd": "Long Beach Boulevard"
+    },
+    {
+      "lat": 33.81929,
+      "lon": -118.19022,
+      "status": "Active",
+      "operator": "Arrowhead Operating, Inc.",
+      "field": "Long Beach",
+      "type": "Oil & Gas",
+      "api": "0403709885",
       "blvd": "Long Beach Boulevard"
     },
     {
@@ -4982,16 +4962,6 @@
       "blvd": "Lomita Boulevard"
     },
     {
-      "lat": 33.79612,
-      "lon": -118.28005,
-      "status": "Active",
-      "operator": "E & B Natural Resources Management Corporation",
-      "field": "Torrance",
-      "type": "Oil & Gas",
-      "api": "0403716597",
-      "blvd": "Lomita Boulevard"
-    },
-    {
       "lat": 33.79105,
       "lon": -118.27596,
       "status": "Active",
@@ -5002,13 +4972,13 @@
       "blvd": "Wilmington Boulevard"
     },
     {
-      "lat": 33.79977,
-      "lon": -118.29957,
+      "lat": 33.79612,
+      "lon": -118.28005,
       "status": "Active",
-      "operator": "Hunt Enterprises",
+      "operator": "E & B Natural Resources Management Corporation",
       "field": "Torrance",
       "type": "Oil & Gas",
-      "api": "0403717088",
+      "api": "0403716597",
       "blvd": "Lomita Boulevard"
     },
     {
@@ -5020,6 +4990,16 @@
       "type": "Oil & Gas",
       "api": "0403716604",
       "blvd": "Wilmington Boulevard"
+    },
+    {
+      "lat": 33.79977,
+      "lon": -118.29957,
+      "status": "Active",
+      "operator": "Hunt Enterprises",
+      "field": "Torrance",
+      "type": "Oil & Gas",
+      "api": "0403717088",
+      "blvd": "Lomita Boulevard"
     },
     {
       "lat": 33.84763,
