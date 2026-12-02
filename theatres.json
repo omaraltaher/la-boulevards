@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-01T20:22:50.513Z",
+  "generated": "2026-12-02T13:43:54.099Z",
   "theatres": [
     {
       "name": "Odyssey Theatre",
@@ -659,6 +659,24 @@
       "address": null
     },
     {
+      "name": "Muscle Beach Stage",
+      "lat": 33.9854064,
+      "lon": -118.4727406,
+      "blvd": "Venice Boulevard",
+      "wikipedia": null,
+      "website": null,
+      "address": null
+    },
+    {
+      "name": "Pacific Resident Theatre",
+      "lat": 33.9911302,
+      "lon": -118.4579946,
+      "blvd": "Venice Boulevard",
+      "wikipedia": null,
+      "website": "http://www.pacificresidenttheatre.org/",
+      "address": "705 Venice Boulevard"
+    },
+    {
       "name": "Beckman Auditorium",
       "lat": 34.1391911,
       "lon": -118.125541,
@@ -792,6 +810,15 @@
       "wikipedia": "en:Nimoy Theater",
       "website": "https://cap.ucla.edu/ucla-nimoy-theater",
       "address": "1262 Westwood Boulevard"
+    },
+    {
+      "name": "El Portal Theatre",
+      "lat": 34.1667818,
+      "lon": -118.3762264,
+      "blvd": "Lankershim Boulevard",
+      "wikipedia": null,
+      "website": "https://www.elportaltheatre.com/",
+      "address": "5269 Lankershim Boulevard"
     },
     {
       "name": "Acme Comedy",
