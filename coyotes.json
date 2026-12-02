@@ -1,705 +1,544 @@
 {
-  "generated": "2026-11-01T16:31:37.323Z",
+  "generated": "2026-12-02T07:27:20.944Z",
   "coyotes": [
     {
-      "lat": 34.152,
-      "lon": -118.5806,
-      "date": "2026-10-31",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/757995901/small.jpg",
-      "url": "https://www.inaturalist.org/observations/411989360"
-    },
-    {
-      "lat": 34.1231,
-      "lon": -118.3034,
-      "date": "2026-10-31",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/758124869/small.jpg",
-      "url": "https://www.inaturalist.org/observations/412053474"
-    },
-    {
-      "lat": 34.0144,
-      "lon": -118.4391,
-      "date": "2026-10-30",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/758110552/small.jpg",
-      "url": "https://www.inaturalist.org/observations/412047003"
-    },
-    {
-      "lat": 33.8888,
-      "lon": -118.3852,
-      "date": "2026-10-30",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/757795402/small.jpg",
-      "url": "https://www.inaturalist.org/observations/411875884"
-    },
-    {
-      "lat": 33.9055,
-      "lon": -117.9384,
-      "date": "2026-10-30",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/757743414/small.jpg",
-      "url": "https://www.inaturalist.org/observations/411861913"
-    },
-    {
-      "lat": 34.1715,
-      "lon": -118.048,
-      "date": "2026-10-30",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/757608472/small.jpg",
-      "url": "https://www.inaturalist.org/observations/411796121"
-    },
-    {
-      "lat": 34.1625,
-      "lon": -118.4254,
-      "date": "2026-10-30",
-      "photo": "https://static.inaturalist.org/photos/758245944/small.jpg",
-      "url": "https://www.inaturalist.org/observations/412109676"
-    },
-    {
-      "lat": 34.0434,
-      "lon": -118.2992,
-      "date": "2026-10-29",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/757423719/small.jpg",
-      "url": "https://www.inaturalist.org/observations/411700467"
-    },
-    {
-      "lat": 34.138,
-      "lon": -117.7629,
-      "date": "2026-10-29",
-      "photo": "https://static.inaturalist.org/photos/757288308/small.jpg",
-      "url": "https://www.inaturalist.org/observations/411634051"
-    },
-    {
-      "lat": 33.9896,
-      "lon": -118.4036,
-      "date": "2026-10-28",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/757013805/small.jpg",
-      "url": "https://www.inaturalist.org/observations/411496630"
-    },
-    {
-      "lat": 34.2131,
-      "lon": -118.3089,
-      "date": "2026-10-28",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/757594459/small.jpg",
-      "url": "https://www.inaturalist.org/observations/411788930"
-    },
-    {
-      "lat": 34.3987,
-      "lon": -118.5895,
-      "date": "2026-10-28",
-      "photo": "https://static.inaturalist.org/photos/757235974/small.jpg",
-      "url": "https://www.inaturalist.org/observations/411603169"
-    },
-    {
-      "lat": 34.0103,
-      "lon": -118.0171,
-      "date": "2026-10-27",
-      "photo": "https://static.inaturalist.org/photos/756549574/small.jpg",
-      "url": "https://www.inaturalist.org/observations/411268505"
-    },
-    {
-      "lat": 34.2179,
-      "lon": -118.6421,
-      "date": "2026-10-27",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/756527114/small.jpg",
-      "url": "https://www.inaturalist.org/observations/411257879"
-    },
-    {
-      "lat": 34.2807,
-      "lon": -118.2985,
-      "date": "2026-10-27",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/756456060/small.jpg",
-      "url": "https://www.inaturalist.org/observations/411222227"
-    },
-    {
-      "lat": 34.0781,
-      "lon": -118.4392,
-      "date": "2026-10-26",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/756630407/small.jpg",
-      "url": "https://www.inaturalist.org/observations/411307441"
-    },
-    {
-      "lat": 34.1615,
-      "lon": -118.252,
-      "date": "2026-10-26",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/755958141/small.jpg",
-      "url": "https://www.inaturalist.org/observations/410976811"
-    },
-    {
-      "lat": 34.0118,
-      "lon": -118.3882,
-      "date": "2026-10-26",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/755871415/small.jpg",
-      "url": "https://www.inaturalist.org/observations/410933034"
-    },
-    {
-      "lat": 34.3282,
-      "lon": -118.4209,
-      "date": "2026-10-26",
-      "photo": "https://static.inaturalist.org/photos/758155951/small.gif",
-      "url": "https://www.inaturalist.org/observations/412068159"
-    },
-    {
-      "lat": 33.7149,
-      "lon": -117.742,
-      "date": "2026-10-25",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/756014610/small.jpg",
-      "url": "https://www.inaturalist.org/observations/411005974"
-    },
-    {
-      "lat": 34.1353,
-      "lon": -118.2863,
-      "date": "2026-10-25",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/755734172/small.jpg",
-      "url": "https://www.inaturalist.org/observations/410865782"
-    },
-    {
-      "lat": 34.2618,
-      "lon": -118.387,
-      "date": "2026-10-25",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/755553946/small.jpg",
-      "url": "https://www.inaturalist.org/observations/410777675"
-    },
-    {
-      "lat": 34.0931,
-      "lon": -118.1886,
-      "date": "2026-10-25",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/756002050/small.jpg",
-      "url": "https://www.inaturalist.org/observations/410999515"
-    },
-    {
-      "lat": 34.116,
-      "lon": -118.2848,
-      "date": "2026-10-24",
-      "photo": "https://static.inaturalist.org/photos/755335324/small.jpg",
-      "url": "https://www.inaturalist.org/observations/410669190"
-    },
-    {
-      "lat": 34.1594,
-      "lon": -118.2031,
-      "date": "2026-10-24",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/755489865/small.jpg",
-      "url": "https://www.inaturalist.org/observations/410745416"
-    },
-    {
-      "lat": 34.1577,
-      "lon": -118.7268,
-      "date": "2026-10-24",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/755187455/small.jpg",
-      "url": "https://www.inaturalist.org/observations/410599912"
-    },
-    {
-      "lat": 34.1706,
-      "lon": -118.4372,
-      "date": "2026-10-24",
-      "photo": "https://static.inaturalist.org/photos/755247285/small.jpg",
-      "url": "https://www.inaturalist.org/observations/410628695"
-    },
-    {
-      "lat": 34.1467,
-      "lon": -117.8625,
-      "date": "2026-10-24",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/755350969/small.jpg",
-      "url": "https://www.inaturalist.org/observations/410676332"
-    },
-    {
-      "lat": 34.1273,
-      "lon": -118.2085,
-      "date": "2026-10-24",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/755239707/small.jpg",
-      "url": "https://www.inaturalist.org/observations/410625106"
-    },
-    {
-      "lat": 34.1049,
-      "lon": -118.2896,
-      "date": "2026-10-23",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/755681051/small.jpg",
-      "url": "https://www.inaturalist.org/observations/410841047"
-    },
-    {
-      "lat": 34.1912,
-      "lon": -118.4706,
-      "date": "2026-10-23",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/756477242/small.jpg",
-      "url": "https://www.inaturalist.org/observations/411232972"
-    },
-    {
-      "lat": 34.1101,
-      "lon": -117.9533,
-      "date": "2026-10-23",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/754772875/small.jpg",
-      "url": "https://www.inaturalist.org/observations/410397134"
-    },
-    {
-      "lat": 33.893,
-      "lon": -118.0703,
-      "date": "2026-10-23",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/754651725/small.jpg",
-      "url": "https://www.inaturalist.org/observations/410332274"
-    },
-    {
-      "lat": 34.0077,
-      "lon": -118.4076,
-      "date": "2026-10-23",
-      "photo": "https://static.inaturalist.org/photos/755144058/small.jpg",
-      "url": "https://www.inaturalist.org/observations/410578334"
-    },
-    {
-      "lat": 34.0037,
-      "lon": -118.5831,
-      "date": "2026-10-23",
-      "photo": "https://static.inaturalist.org/photos/755247543/small.jpg",
-      "url": "https://www.inaturalist.org/observations/410628802"
-    },
-    {
-      "lat": 34.1209,
-      "lon": -118.4791,
-      "date": "2026-10-23",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/755975409/small.jpg",
-      "url": "https://www.inaturalist.org/observations/410986520"
-    },
-    {
-      "lat": 33.9525,
-      "lon": -118.021,
-      "date": "2026-10-22",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/754441116/small.jpg",
-      "url": "https://www.inaturalist.org/observations/410233156"
-    },
-    {
-      "lat": 34.1382,
-      "lon": -118.4298,
-      "date": "2026-10-21",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/754223118/small.jpg",
-      "url": "https://www.inaturalist.org/observations/410127623"
-    },
-    {
-      "lat": 34.1177,
-      "lon": -117.9424,
-      "date": "2026-10-20",
-      "photo": "https://static.inaturalist.org/photos/753597513/small.jpg",
-      "url": "https://www.inaturalist.org/observations/409816656"
-    },
-    {
-      "lat": 34.2185,
-      "lon": -118.2443,
-      "date": "2026-10-20",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/753549359/small.jpg",
-      "url": "https://www.inaturalist.org/observations/409793816"
-    },
-    {
-      "lat": 34.1021,
-      "lon": -118.1913,
-      "date": "2026-10-20",
-      "photo": "https://static.inaturalist.org/photos/753471670/small.jpg",
-      "url": "https://www.inaturalist.org/observations/409754765"
-    },
-    {
-      "lat": 33.9911,
-      "lon": -118.0742,
-      "date": "2026-10-20",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/753472598/small.jpg",
-      "url": "https://www.inaturalist.org/observations/409755151"
-    },
-    {
-      "lat": 34.4184,
-      "lon": -118.5265,
-      "date": "2026-10-19",
-      "photo": "https://static.inaturalist.org/photos/755316290/small.jpg",
-      "url": "https://www.inaturalist.org/observations/410660224"
-    },
-    {
-      "lat": 33.7723,
-      "lon": -117.9786,
-      "date": "2026-10-19",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/754200356/small.jpg",
-      "url": "https://www.inaturalist.org/observations/410115612"
-    },
-    {
-      "lat": 34.1348,
-      "lon": -118.5023,
-      "date": "2026-10-19",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/753068082/small.jpg",
-      "url": "https://www.inaturalist.org/observations/409559128"
-    },
-    {
-      "lat": 34.11,
-      "lon": -118.3359,
-      "date": "2026-10-19",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/754478062/small.jpg",
-      "url": "https://www.inaturalist.org/observations/410251385"
-    },
-    {
-      "lat": 33.9073,
-      "lon": -117.8171,
-      "date": "2026-10-18",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/752981141/small.jpg",
-      "url": "https://www.inaturalist.org/observations/409517772"
-    },
-    {
-      "lat": 34.0956,
-      "lon": -117.7153,
-      "date": "2026-10-17",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/752074485/small.jpg",
-      "url": "https://www.inaturalist.org/observations/409074533"
-    },
-    {
-      "lat": 34.7004,
-      "lon": -118.8111,
-      "date": "2026-10-17",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/752066761/small.jpg",
-      "url": "https://www.inaturalist.org/observations/409071133"
-    },
-    {
-      "lat": 33.9949,
-      "lon": -118.1053,
-      "date": "2026-10-16",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/751889524/small.jpg",
-      "url": "https://www.inaturalist.org/observations/408984560"
-    },
-    {
-      "lat": 34.019,
-      "lon": -118.0818,
-      "date": "2026-10-16",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/751556901/small.jpg",
-      "url": "https://www.inaturalist.org/observations/408817494"
-    },
-    {
-      "lat": 34.0128,
-      "lon": -118.0929,
-      "date": "2026-10-16",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/751549289/small.jpg",
-      "url": "https://www.inaturalist.org/observations/408813683"
-    },
-    {
-      "lat": 34.392,
-      "lon": -118.6002,
-      "date": "2026-10-15",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/751207971/small.jpg",
-      "url": "https://www.inaturalist.org/observations/408642290"
-    },
-    {
-      "lat": 34.1113,
-      "lon": -118.225,
-      "date": "2026-10-15",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/751165051/small.jpg",
-      "url": "https://www.inaturalist.org/observations/408621789"
-    },
-    {
-      "lat": 34.0898,
-      "lon": -118.2807,
-      "date": "2026-10-15",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/750992956/small.jpg",
-      "url": "https://www.inaturalist.org/observations/408538099"
-    },
-    {
-      "lat": 34.0067,
-      "lon": -118.363,
-      "date": "2026-10-14",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/753210708/small.jpg",
-      "url": "https://www.inaturalist.org/observations/409626275"
-    },
-    {
-      "lat": 34.1416,
-      "lon": -118.0569,
-      "date": "2026-10-14",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/750682170/small.jpg",
-      "url": "https://www.inaturalist.org/observations/408385299"
-    },
-    {
-      "lat": 34.1566,
-      "lon": -118.3428,
-      "date": "2026-10-13",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/755311356/small.jpg",
-      "url": "https://www.inaturalist.org/observations/410658146"
-    },
-    {
-      "lat": 34.0248,
-      "lon": -118.5707,
-      "date": "2026-10-13",
-      "photo": "https://static.inaturalist.org/photos/755273581/small.jpg",
-      "url": "https://www.inaturalist.org/observations/410640965"
-    },
-    {
-      "lat": 34.2836,
-      "lon": -118.5464,
-      "date": "2026-10-13",
-      "photo": "https://static.inaturalist.org/photos/750048675/small.jpg",
-      "url": "https://www.inaturalist.org/observations/408079965"
-    },
-    {
-      "lat": 34.1319,
-      "lon": -118.2301,
-      "date": "2026-10-12",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/749840939/small.jpg",
-      "url": "https://www.inaturalist.org/observations/407975422"
-    },
-    {
-      "lat": 34.1776,
-      "lon": -118.4743,
-      "date": "2026-10-12",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/749773357/small.jpg",
-      "url": "https://www.inaturalist.org/observations/407943796"
-    },
-    {
-      "lat": 34.3813,
-      "lon": -118.4387,
-      "date": "2026-10-11",
-      "photo": "https://static.inaturalist.org/photos/749769047/small.jpg",
-      "url": "https://www.inaturalist.org/observations/407934229"
-    },
-    {
-      "lat": 34.2637,
-      "lon": -118.6537,
-      "date": "2026-10-11",
-      "photo": "https://static.inaturalist.org/photos/755325456/small.jpg",
-      "url": "https://www.inaturalist.org/observations/410664692"
-    },
-    {
-      "lat": 34.0352,
-      "lon": -118.6895,
-      "date": "2026-10-11",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/749277677/small.jpg",
-      "url": "https://www.inaturalist.org/observations/407702033"
+      "lat": 34.1215,
+      "lon": -118.1236,
+      "date": "2026-12-01",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/770321246/small.jpg",
+      "url": "https://www.inaturalist.org/observations/418130622"
+    },
+    {
+      "lat": 34.2169,
+      "lon": -118.2461,
+      "date": "2026-11-29",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/769681700/small.jpg",
+      "url": "https://www.inaturalist.org/observations/417812447"
     },
     {
       "lat": 34.1241,
-      "lon": -118.1539,
-      "date": "2026-10-11",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/749305761/small.jpg",
-      "url": "https://www.inaturalist.org/observations/407715334"
+      "lon": -118.3361,
+      "date": "2026-11-28",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/769223058/small.jpg",
+      "url": "https://www.inaturalist.org/observations/417577024"
     },
     {
-      "lat": 34.1483,
-      "lon": -118.7548,
-      "date": "2026-10-11",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/749033888/small.jpg",
-      "url": "https://www.inaturalist.org/observations/407584842"
+      "lat": 34.3004,
+      "lon": -118.8393,
+      "date": "2026-11-27",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/769986162/small.jpg",
+      "url": "https://www.inaturalist.org/observations/417963157"
     },
     {
-      "lat": 34.1362,
-      "lon": -118.5411,
-      "date": "2026-10-11",
-      "photo": "https://static.inaturalist.org/photos/750537930/small.jpg",
-      "url": "https://www.inaturalist.org/observations/408315579"
+      "lat": 33.7763,
+      "lon": -118.1369,
+      "date": "2026-11-27",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/770164084/small.jpg",
+      "url": "https://www.inaturalist.org/observations/418052031"
     },
     {
-      "lat": 33.8141,
-      "lon": -117.7689,
-      "date": "2026-10-11",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/749066003/small.jpg",
-      "url": "https://www.inaturalist.org/observations/407600697"
+      "lat": 34.284,
+      "lon": -118.6079,
+      "date": "2026-11-27",
+      "photo": "https://static.inaturalist.org/photos/770092439/small.jpg",
+      "url": "https://www.inaturalist.org/observations/418022633"
     },
     {
-      "lat": 34.0331,
-      "lon": -118.5889,
-      "date": "2026-10-11",
-      "photo": "https://static.inaturalist.org/photos/757426284/small.jpg",
-      "url": "https://www.inaturalist.org/observations/411701821"
+      "lat": 34.1339,
+      "lon": -118.2852,
+      "date": "2026-11-26",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/768282807/small.jpg",
+      "url": "https://www.inaturalist.org/observations/417109122"
+    },
+    {
+      "lat": 34.2875,
+      "lon": -118.4379,
+      "date": "2026-11-25",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/768097252/small.jpg",
+      "url": "https://www.inaturalist.org/observations/417015227"
+    },
+    {
+      "lat": 34.0971,
+      "lon": -118.1332,
+      "date": "2026-11-25",
+      "photo": "https://static.inaturalist.org/photos/768059474/small.jpg",
+      "url": "https://www.inaturalist.org/observations/416996866"
+    },
+    {
+      "lat": 34.1221,
+      "lon": -118.4274,
+      "date": "2026-11-25",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/770007656/small.jpg",
+      "url": "https://www.inaturalist.org/observations/417973785"
+    },
+    {
+      "lat": 34.0547,
+      "lon": -117.8208,
+      "date": "2026-11-25",
+      "photo": "https://static.inaturalist.org/photos/769103269/small.jpg",
+      "url": "https://www.inaturalist.org/observations/417518841"
+    },
+    {
+      "lat": 34.171,
+      "lon": -118.0772,
+      "date": "2026-11-25",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/767841425/small.jpg",
+      "url": "https://www.inaturalist.org/observations/416890497"
+    },
+    {
+      "lat": 34.1196,
+      "lon": -118.3107,
+      "date": "2026-11-24",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/768010427/small.jpg",
+      "url": "https://www.inaturalist.org/observations/416972831"
     },
     {
       "lat": 34.3986,
-      "lon": -118.5297,
-      "date": "2026-10-11",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/748812490/small.jpg",
-      "url": "https://www.inaturalist.org/observations/407472424"
+      "lon": -118.589,
+      "date": "2026-11-24",
+      "photo": "https://static.inaturalist.org/photos/768995831/small.jpg",
+      "url": "https://www.inaturalist.org/observations/417465615"
     },
     {
-      "lat": 34.1444,
-      "lon": -118.3015,
-      "date": "2026-10-10",
-      "photo": "https://static.inaturalist.org/photos/748712342/small.jpg",
-      "url": "https://www.inaturalist.org/observations/407425877"
+      "lat": 34.0477,
+      "lon": -117.8225,
+      "date": "2026-11-24",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/767754103/small.jpg",
+      "url": "https://www.inaturalist.org/observations/416847036"
     },
     {
-      "lat": 33.7581,
-      "lon": -118.1079,
-      "date": "2026-10-10",
-      "photo": "https://static.inaturalist.org/photos/748745998/small.jpg",
-      "url": "https://www.inaturalist.org/observations/407356940"
+      "lat": 33.9448,
+      "lon": -117.6685,
+      "date": "2026-11-24",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/767668357/small.jpg",
+      "url": "https://www.inaturalist.org/observations/416805675"
     },
     {
-      "lat": 33.9838,
-      "lon": -118.0781,
-      "date": "2026-10-10",
-      "photo": "https://static.inaturalist.org/photos/748511209/small.jpg",
-      "url": "https://www.inaturalist.org/observations/407327574"
+      "lat": 34.473,
+      "lon": -117.9379,
+      "date": "2026-11-23",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/767241723/small.jpg",
+      "url": "https://www.inaturalist.org/observations/416590832"
     },
     {
-      "lat": 34.1435,
-      "lon": -118.1674,
-      "date": "2026-10-10",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/748553777/small.jpg",
-      "url": "https://www.inaturalist.org/observations/407349807"
+      "lat": 34.1091,
+      "lon": -117.7714,
+      "date": "2026-11-23",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/767330036/small.jpg",
+      "url": "https://www.inaturalist.org/observations/416634898"
     },
     {
-      "lat": 34.1104,
-      "lon": -118.4157,
-      "date": "2026-10-10",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/748545520/small.jpg",
-      "url": "https://www.inaturalist.org/observations/407344663"
+      "lat": 34.1876,
+      "lon": -118.3069,
+      "date": "2026-11-22",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/767074295/small.jpg",
+      "url": "https://www.inaturalist.org/observations/416505843"
     },
     {
-      "lat": 34.1803,
-      "lon": -118.5055,
-      "date": "2026-10-09",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/748190471/small.jpg",
-      "url": "https://www.inaturalist.org/observations/407166628"
+      "lat": 34.1566,
+      "lon": -118.7307,
+      "date": "2026-11-22",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/766869339/small.jpg",
+      "url": "https://www.inaturalist.org/observations/416403362"
     },
     {
-      "lat": 33.8969,
-      "lon": -117.9844,
-      "date": "2026-10-09",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/747991463/small.jpg",
-      "url": "https://www.inaturalist.org/observations/407068580"
+      "lat": 34.2078,
+      "lon": -118.2936,
+      "date": "2026-11-22",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/766775607/small.jpg",
+      "url": "https://www.inaturalist.org/observations/416356646"
     },
     {
-      "lat": 34.3249,
-      "lon": -118.4502,
-      "date": "2026-10-08",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/748547002/small.jpg",
-      "url": "https://www.inaturalist.org/observations/406953571"
+      "lat": 34.254,
+      "lon": -118.3191,
+      "date": "2026-11-22",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/766988050/small.jpg",
+      "url": "https://www.inaturalist.org/observations/416463209"
     },
     {
-      "lat": 34.1311,
-      "lon": -117.7822,
-      "date": "2026-10-08",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/747746961/small.jpg",
-      "url": "https://www.inaturalist.org/observations/406943296"
+      "lat": 33.849,
+      "lon": -118.1006,
+      "date": "2026-11-21",
+      "photo": "https://static.inaturalist.org/photos/766530854/small.jpg",
+      "url": "https://www.inaturalist.org/observations/416235392"
     },
     {
-      "lat": 34.0946,
-      "lon": -118.215,
-      "date": "2026-10-08",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/747445286/small.jpg",
-      "url": "https://www.inaturalist.org/observations/406793949"
+      "lat": 34.239,
+      "lon": -118.3593,
+      "date": "2026-11-21",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/767362759/small.jpg",
+      "url": "https://www.inaturalist.org/observations/416650915"
     },
     {
-      "lat": 34.1561,
-      "lon": -118.3291,
-      "date": "2026-10-08",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/748665611/small.jpg",
-      "url": "https://www.inaturalist.org/observations/407402845"
+      "lat": 34.5247,
+      "lon": -118.6156,
+      "date": "2026-11-21",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/766494952/small.jpg",
+      "url": "https://www.inaturalist.org/observations/416218155"
     },
     {
-      "lat": 33.9923,
-      "lon": -117.9601,
-      "date": "2026-10-07",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/747552970/small.jpg",
-      "url": "https://www.inaturalist.org/observations/406848486"
+      "lat": 34.2276,
+      "lon": -118.409,
+      "date": "2026-11-20",
+      "photo": "https://static.inaturalist.org/photos/768725111/small.jpg",
+      "url": "https://www.inaturalist.org/observations/417331150"
     },
     {
-      "lat": 34.0425,
-      "lon": -118.4707,
-      "date": "2026-10-07",
-      "photo": "https://static.inaturalist.org/photos/746982839/small.jpg",
-      "url": "https://www.inaturalist.org/observations/406565257"
+      "lat": 33.9148,
+      "lon": -117.8652,
+      "date": "2026-11-20",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/766030128/small.jpg",
+      "url": "https://www.inaturalist.org/observations/415982546"
     },
     {
-      "lat": 33.9955,
-      "lon": -117.8,
-      "date": "2026-10-07",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/746964765/small.jpg",
-      "url": "https://www.inaturalist.org/observations/406556300"
+      "lat": 34.0997,
+      "lon": -118.0132,
+      "date": "2026-11-20",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/766019613/small.jpg",
+      "url": "https://www.inaturalist.org/observations/415977406"
     },
     {
-      "lat": 34.1139,
-      "lon": -117.8013,
-      "date": "2026-10-07",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/751053844/small.jpg",
-      "url": "https://www.inaturalist.org/observations/408567897"
+      "lat": 34.009,
+      "lon": -118.3682,
+      "date": "2026-11-20",
+      "photo": "https://static.inaturalist.org/photos/765989752/small.jpg",
+      "url": "https://www.inaturalist.org/observations/415905438"
     },
     {
-      "lat": 34.2583,
-      "lon": -118.5657,
-      "date": "2026-10-06",
-      "photo": "https://static.inaturalist.org/photos/747250417/small.jpg",
-      "url": "https://www.inaturalist.org/observations/406669805"
+      "lat": 34.1022,
+      "lon": -118.2624,
+      "date": "2026-11-19",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/765688421/small.jpg",
+      "url": "https://www.inaturalist.org/observations/415799812"
     },
     {
-      "lat": 34.2847,
-      "lon": -118.4899,
-      "date": "2026-10-06",
-      "photo": "https://static.inaturalist.org/photos/747560683/small.jpg",
-      "url": "https://www.inaturalist.org/observations/406852319"
+      "lat": 34.122,
+      "lon": -118.3023,
+      "date": "2026-11-19",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/765968166/small.jpg",
+      "url": "https://www.inaturalist.org/observations/415949841"
     },
     {
-      "lat": 33.8715,
-      "lon": -118.3979,
-      "date": "2026-10-06",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/747709978/small.jpg",
-      "url": "https://www.inaturalist.org/observations/406925209"
+      "lat": 33.9893,
+      "lon": -118.402,
+      "date": "2026-11-19",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/765681630/small.jpg",
+      "url": "https://www.inaturalist.org/observations/415796396"
     },
     {
-      "lat": 34.0973,
-      "lon": -117.7091,
-      "date": "2026-10-06",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/746723685/small.jpg",
-      "url": "https://www.inaturalist.org/observations/406435637"
+      "lat": 34.3483,
+      "lon": -118.5783,
+      "date": "2026-11-19",
+      "photo": "https://static.inaturalist.org/photos/765502016/small.jpg",
+      "url": "https://www.inaturalist.org/observations/415701507"
     },
     {
-      "lat": 34.0305,
-      "lon": -118.1851,
-      "date": "2026-10-06",
-      "photo": "https://static.inaturalist.org/photos/746593378/small.jpg",
-      "url": "https://www.inaturalist.org/observations/406371845"
+      "lat": 33.7651,
+      "lon": -117.887,
+      "date": "2026-11-18",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/766109792/small.jpg",
+      "url": "https://www.inaturalist.org/observations/416024148"
     },
     {
-      "lat": 33.949,
-      "lon": -117.9919,
-      "date": "2026-10-06",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/746591643/small.jpg",
-      "url": "https://www.inaturalist.org/observations/406370921"
+      "lat": 34.1169,
+      "lon": -118.1309,
+      "date": "2026-11-18",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/765139080/small.jpg",
+      "url": "https://www.inaturalist.org/observations/415519232"
     },
     {
-      "lat": 34.0104,
-      "lon": -118.2888,
-      "date": "2026-10-06",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/747044138/small.jpg",
-      "url": "https://www.inaturalist.org/observations/406596707"
+      "lat": 34.1673,
+      "lon": -118.0258,
+      "date": "2026-11-17",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/765057946/small.jpg",
+      "url": "https://www.inaturalist.org/observations/415478449"
     },
     {
-      "lat": 34.1784,
-      "lon": -118.5337,
-      "date": "2026-10-05",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/746288366/small.jpg",
-      "url": "https://www.inaturalist.org/observations/406217852"
+      "lat": 34.3979,
+      "lon": -118.5698,
+      "date": "2026-11-17",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/764766369/small.jpg",
+      "url": "https://www.inaturalist.org/observations/415335451"
     },
     {
-      "lat": 34.2287,
-      "lon": -118.2512,
-      "date": "2026-10-05",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/746115833/small.jpg",
-      "url": "https://www.inaturalist.org/observations/406134370"
+      "lat": 34.1493,
+      "lon": -118.3319,
+      "date": "2026-11-17",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/764749505/small.jpg",
+      "url": "https://www.inaturalist.org/observations/415322556"
     },
     {
-      "lat": 33.9285,
-      "lon": -117.6984,
-      "date": "2026-10-04",
-      "photo": "https://static.inaturalist.org/photos/745673697/small.jpg",
-      "url": "https://www.inaturalist.org/observations/405898317"
+      "lat": 34.1136,
+      "lon": -118.2732,
+      "date": "2026-11-17",
+      "photo": "https://static.inaturalist.org/photos/764892222/small.jpg",
+      "url": "https://www.inaturalist.org/observations/415394861"
     },
     {
-      "lat": 34.0511,
-      "lon": -118.4519,
-      "date": "2026-10-04",
-      "photo": "https://static.inaturalist.org/photos/745805981/small.jpg",
-      "url": "https://www.inaturalist.org/observations/405979443"
+      "lat": 34.0147,
+      "lon": -118.3982,
+      "date": "2026-11-17",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/764669447/small.jpg",
+      "url": "https://www.inaturalist.org/observations/415287278"
     },
     {
-      "lat": 33.7499,
-      "lon": -118.099,
-      "date": "2026-10-03",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/744928885/small.jpg",
-      "url": "https://www.inaturalist.org/observations/405547944"
+      "lat": 34.1305,
+      "lon": -118.1164,
+      "date": "2026-11-16",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/764554912/small.jpg",
+      "url": "https://www.inaturalist.org/observations/415228136"
     },
     {
-      "lat": 34.0744,
-      "lon": -118.4547,
-      "date": "2026-10-02",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/747934381/small.jpg",
-      "url": "https://www.inaturalist.org/observations/407041468"
+      "lat": 34.1458,
+      "lon": -118.8042,
+      "date": "2026-11-16",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/765153801/small.jpg",
+      "url": "https://www.inaturalist.org/observations/415525926"
     },
     {
-      "lat": 34.107,
-      "lon": -118.29,
-      "date": "2026-10-02",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/744362683/small.jpg",
-      "url": "https://www.inaturalist.org/observations/405267119"
+      "lat": 34.1766,
+      "lon": -118.7452,
+      "date": "2026-11-16",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/765309736/small.jpg",
+      "url": "https://www.inaturalist.org/observations/415603564"
+    },
+    {
+      "lat": 34.0151,
+      "lon": -118.5426,
+      "date": "2026-11-16",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/764394164/small.jpg",
+      "url": "https://www.inaturalist.org/observations/415151064"
+    },
+    {
+      "lat": 34.1516,
+      "lon": -117.7434,
+      "date": "2026-11-15",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/764323259/small.jpg",
+      "url": "https://www.inaturalist.org/observations/415116187"
+    },
+    {
+      "lat": 34.0706,
+      "lon": -118.1888,
+      "date": "2026-11-15",
+      "photo": "https://static.inaturalist.org/photos/765589801/small.jpg",
+      "url": "https://www.inaturalist.org/observations/415748960"
+    },
+    {
+      "lat": 34.0985,
+      "lon": -118.1271,
+      "date": "2026-11-14",
+      "photo": "https://static.inaturalist.org/photos/763742261/small.jpg",
+      "url": "https://www.inaturalist.org/observations/414830866"
+    },
+    {
+      "lat": 34.1555,
+      "lon": -118.4618,
+      "date": "2026-11-14",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/763905799/small.jpg",
+      "url": "https://www.inaturalist.org/observations/414910677"
+    },
+    {
+      "lat": 34.0879,
+      "lon": -118.2543,
+      "date": "2026-11-13",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/763333910/small.jpg",
+      "url": "https://www.inaturalist.org/observations/414631150"
+    },
+    {
+      "lat": 34.1445,
+      "lon": -118.054,
+      "date": "2026-11-12",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/764128660/small.jpg",
+      "url": "https://www.inaturalist.org/observations/415021840"
+    },
+    {
+      "lat": 34.155,
+      "lon": -118.2969,
+      "date": "2026-11-12",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/763024538/small.jpg",
+      "url": "https://www.inaturalist.org/observations/414428517"
+    },
+    {
+      "lat": 34.0968,
+      "lon": -118.1848,
+      "date": "2026-11-12",
+      "photo": "https://static.inaturalist.org/photos/762803070/small.jpg",
+      "url": "https://www.inaturalist.org/observations/414367612"
+    },
+    {
+      "lat": 34.098,
+      "lon": -118.7153,
+      "date": "2026-11-12",
+      "photo": "https://static.inaturalist.org/photos/762874415/small.jpg",
+      "url": "https://www.inaturalist.org/observations/414401875"
+    },
+    {
+      "lat": 34.221,
+      "lon": -118.2017,
+      "date": "2026-11-10",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/762216977/small.jpg",
+      "url": "https://www.inaturalist.org/observations/414079395"
+    },
+    {
+      "lat": 34.1348,
+      "lon": -118.1085,
+      "date": "2026-11-10",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/762487987/small.jpg",
+      "url": "https://www.inaturalist.org/observations/414212598"
+    },
+    {
+      "lat": 34.1353,
+      "lon": -118.2904,
+      "date": "2026-11-09",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/766087673/small.jpg",
+      "url": "https://www.inaturalist.org/observations/416012931"
+    },
+    {
+      "lat": 33.8956,
+      "lon": -117.9813,
+      "date": "2026-11-09",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/767408569/small.jpg",
+      "url": "https://www.inaturalist.org/observations/416673634"
+    },
+    {
+      "lat": 34.0232,
+      "lon": -118.3899,
+      "date": "2026-11-08",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/761747375/small.jpg",
+      "url": "https://www.inaturalist.org/observations/413848609"
+    },
+    {
+      "lat": 34.0886,
+      "lon": -118.2827,
+      "date": "2026-11-08",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/761530576/small.jpg",
+      "url": "https://www.inaturalist.org/observations/413733702"
+    },
+    {
+      "lat": 34.2131,
+      "lon": -118.3065,
+      "date": "2026-11-08",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/763793395/small.jpg",
+      "url": "https://www.inaturalist.org/observations/414859212"
+    },
+    {
+      "lat": 34.1926,
+      "lon": -118.6628,
+      "date": "2026-11-07",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/762668851/small.jpg",
+      "url": "https://www.inaturalist.org/observations/414300376"
+    },
+    {
+      "lat": 33.9093,
+      "lon": -118.4226,
+      "date": "2026-11-07",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/760819672/small.jpg",
+      "url": "https://www.inaturalist.org/observations/413385639"
+    },
+    {
+      "lat": 33.8326,
+      "lon": -118.2032,
+      "date": "2026-11-07",
+      "photo": "https://static.inaturalist.org/photos/761042590/small.jpg",
+      "url": "https://www.inaturalist.org/observations/413493546"
+    },
+    {
+      "lat": 34.0657,
+      "lon": -118.1715,
+      "date": "2026-11-07",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/764719661/small.jpg",
+      "url": "https://www.inaturalist.org/observations/415312593"
+    },
+    {
+      "lat": 34.4957,
+      "lon": -118.6253,
+      "date": "2026-11-04",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/760191939/small.jpg",
+      "url": "https://www.inaturalist.org/observations/413073373"
+    },
+    {
+      "lat": 33.815,
+      "lon": -117.7388,
+      "date": "2026-11-04",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/759871202/small.jpg",
+      "url": "https://www.inaturalist.org/observations/412913503"
+    },
+    {
+      "lat": 34.4872,
+      "lon": -118.6121,
+      "date": "2026-11-04",
+      "photo": "https://static.inaturalist.org/photos/759876378/small.jpg",
+      "url": "https://www.inaturalist.org/observations/412916186"
+    },
+    {
+      "lat": 34.1907,
+      "lon": -118.5922,
+      "date": "2026-11-04",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/759861138/small.jpg",
+      "url": "https://www.inaturalist.org/observations/412908237"
+    },
+    {
+      "lat": 34.2643,
+      "lon": -118.7557,
+      "date": "2026-11-03",
+      "photo": "https://static.inaturalist.org/photos/759508714/small.jpg",
+      "url": "https://www.inaturalist.org/observations/412733675"
+    },
+    {
+      "lat": 34.317,
+      "lon": -118.4865,
+      "date": "2026-11-03",
+      "photo": "https://static.inaturalist.org/photos/760104006/small.jpg",
+      "url": "https://www.inaturalist.org/observations/413025058"
+    },
+    {
+      "lat": 34.4255,
+      "lon": -118.4931,
+      "date": "2026-11-03",
+      "photo": "https://static.inaturalist.org/photos/760095475/small.jpg",
+      "url": "https://www.inaturalist.org/observations/412867145"
+    },
+    {
+      "lat": 34.0999,
+      "lon": -117.715,
+      "date": "2026-11-03",
+      "photo": "https://static.inaturalist.org/photos/759411891/small.jpg",
+      "url": "https://www.inaturalist.org/observations/412684979"
+    },
+    {
+      "lat": 34.1436,
+      "lon": -118.3953,
+      "date": "2026-11-03",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/759339211/small.jpg",
+      "url": "https://www.inaturalist.org/observations/412649018"
+    },
+    {
+      "lat": 34.2657,
+      "lon": -118.6502,
+      "date": "2026-11-03",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/759333657/small.jpg",
+      "url": "https://www.inaturalist.org/observations/412646178"
+    },
+    {
+      "lat": 34.0998,
+      "lon": -118.2101,
+      "date": "2026-11-03",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/759308310/small.jpg",
+      "url": "https://www.inaturalist.org/observations/412634078"
+    },
+    {
+      "lat": 34.1783,
+      "lon": -118.3438,
+      "date": "2026-11-02",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/763727475/small.jpg",
+      "url": "https://www.inaturalist.org/observations/414824598"
+    },
+    {
+      "lat": 34.1282,
+      "lon": -117.7397,
+      "date": "2026-11-02",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/770391140/small.jpg",
+      "url": "https://www.inaturalist.org/observations/418166675"
     }
   ]
 }
