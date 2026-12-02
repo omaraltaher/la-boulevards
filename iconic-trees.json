@@ -1,6 +1,158 @@
 {
-  "generated": "2026-11-01T17:48:51.719Z",
+  "generated": "2026-12-02T10:29:24.733Z",
   "trees": [
+    {
+      "lat": 34.0991,
+      "lon": -118.2009,
+      "species": "Jacaranda",
+      "date": "2026-12-01",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/770381465/small.jpg",
+      "url": "https://www.inaturalist.org/observations/418161078"
+    },
+    {
+      "lat": 34.055,
+      "lon": -118.1407,
+      "species": "Jacaranda",
+      "date": "2026-11-25",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/767994623/small.jpg",
+      "url": "https://www.inaturalist.org/observations/416964843"
+    },
+    {
+      "lat": 34.0558,
+      "lon": -117.8214,
+      "species": "Jacaranda",
+      "date": "2026-11-25",
+      "photo": "https://static.inaturalist.org/photos/767992772/small.jpg",
+      "url": "https://www.inaturalist.org/observations/416963683"
+    },
+    {
+      "lat": 34.016,
+      "lon": -118.2878,
+      "species": "Jacaranda",
+      "date": "2026-11-25",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/767937226/small.jpg",
+      "url": "https://www.inaturalist.org/observations/416937512"
+    },
+    {
+      "lat": 33.9865,
+      "lon": -118.4307,
+      "species": "Jacaranda",
+      "date": "2026-11-23",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/767259369/small.jpg",
+      "url": "https://www.inaturalist.org/observations/416600081"
+    },
+    {
+      "lat": 33.7441,
+      "lon": -117.8243,
+      "species": "Jacaranda",
+      "date": "2026-11-22",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/766863410/small.jpg",
+      "url": "https://www.inaturalist.org/observations/416400673"
+    },
+    {
+      "lat": 34.243,
+      "lon": -118.4152,
+      "species": "Jacaranda",
+      "date": "2026-11-22",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/766839417/small.jpg",
+      "url": "https://www.inaturalist.org/observations/416388462"
+    },
+    {
+      "lat": 33.8726,
+      "lon": -117.9131,
+      "species": "Jacaranda",
+      "date": "2026-11-22",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/768269165/small.jpg",
+      "url": "https://www.inaturalist.org/observations/417101441"
+    },
+    {
+      "lat": 34.072,
+      "lon": -118.2882,
+      "species": "Jacaranda",
+      "date": "2026-11-21",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/767043690/small.jpg",
+      "url": "https://www.inaturalist.org/observations/416491140"
+    },
+    {
+      "lat": 34.1759,
+      "lon": -118.3038,
+      "species": "Jacaranda",
+      "date": "2026-11-20",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/766169195/small.jpg",
+      "url": "https://www.inaturalist.org/observations/416053667"
+    },
+    {
+      "lat": 33.8305,
+      "lon": -118.1493,
+      "species": "Jacaranda",
+      "date": "2026-11-19",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/765478901/small.jpg",
+      "url": "https://www.inaturalist.org/observations/415691603"
+    },
+    {
+      "lat": 34.0448,
+      "lon": -117.8999,
+      "species": "Jacaranda",
+      "date": "2026-11-16",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/764667708/small.jpg",
+      "url": "https://www.inaturalist.org/observations/415286305"
+    },
+    {
+      "lat": 34.129,
+      "lon": -117.7947,
+      "species": "Jacaranda",
+      "date": "2026-11-14",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/764477868/small.jpg",
+      "url": "https://www.inaturalist.org/observations/415191017"
+    },
+    {
+      "lat": 33.8144,
+      "lon": -117.9176,
+      "species": "Jacaranda",
+      "date": "2026-11-14",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/763531028/small.jpg",
+      "url": "https://www.inaturalist.org/observations/414729417"
+    },
+    {
+      "lat": 34.1445,
+      "lon": -118.1176,
+      "species": "Jacaranda",
+      "date": "2026-11-11",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/762504567/small.jpg",
+      "url": "https://www.inaturalist.org/observations/414220926"
+    },
+    {
+      "lat": 34.1161,
+      "lon": -118.1466,
+      "species": "Jacaranda",
+      "date": "2026-11-10",
+      "photo": "https://static.inaturalist.org/photos/762185075/small.jpg",
+      "url": "https://www.inaturalist.org/observations/414063363"
+    },
+    {
+      "lat": 33.9006,
+      "lon": -117.9158,
+      "species": "Jacaranda",
+      "date": "2026-11-09",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/761754768/small.jpg",
+      "url": "https://www.inaturalist.org/observations/413851950"
+    },
+    {
+      "lat": 34.2582,
+      "lon": -118.6141,
+      "species": "Jacaranda",
+      "date": "2026-11-08",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/761323933/small.jpg",
+      "url": "https://www.inaturalist.org/observations/413627396"
+    },
+    {
+      "lat": 34.1436,
+      "lon": -118.3953,
+      "species": "Jacaranda",
+      "date": "2026-11-02",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/758956589/small.jpg",
+      "url": "https://www.inaturalist.org/observations/412461132"
+    },
     {
       "lat": 34.1006,
       "lon": -118.2896,
@@ -16,6 +168,14 @@
       "date": "2026-10-28",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/757791321/small.jpg",
       "url": "https://www.inaturalist.org/observations/411885549"
+    },
+    {
+      "lat": 34.0224,
+      "lon": -118.496,
+      "species": "Jacaranda",
+      "date": "2026-10-28",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/758761846/small.jpg",
+      "url": "https://www.inaturalist.org/observations/412364149"
     },
     {
       "lat": 33.8275,
@@ -88,14 +248,6 @@
       "date": "2026-10-17",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/751829584/small.jpg",
       "url": "https://www.inaturalist.org/observations/408954158"
-    },
-    {
-      "lat": 34.0992,
-      "lon": -118.2011,
-      "species": "Jacaranda",
-      "date": "2026-10-14",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/750563566/small.jpg",
-      "url": "https://www.inaturalist.org/observations/408328005"
     },
     {
       "lat": 34.1724,
@@ -192,22 +344,6 @@
       "date": "2026-09-18",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/736599488/small.jpg",
       "url": "https://www.inaturalist.org/observations/401333190"
-    },
-    {
-      "lat": 34.0158,
-      "lon": -118.4965,
-      "species": "Jacaranda",
-      "date": "2026-09-18",
-      "photo": "https://static.inaturalist.org/photos/736540302/small.jpg",
-      "url": "https://www.inaturalist.org/observations/401302340"
-    },
-    {
-      "lat": 34.1165,
-      "lon": -118.1363,
-      "species": "Jacaranda",
-      "date": "2026-09-18",
-      "photo": "https://static.inaturalist.org/photos/736523285/small.jpg",
-      "url": "https://www.inaturalist.org/observations/401293223"
     },
     {
       "lat": 34.046,
@@ -378,14 +514,6 @@
       "url": "https://www.inaturalist.org/observations/388828790"
     },
     {
-      "lat": 34.0208,
-      "lon": -118.2898,
-      "species": "Jacaranda",
-      "date": "2026-08-06",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/712123879/small.jpg",
-      "url": "https://www.inaturalist.org/observations/388797186"
-    },
-    {
       "lat": 34.0219,
       "lon": -118.2916,
       "species": "Jacaranda",
@@ -498,14 +626,6 @@
       "url": "https://www.inaturalist.org/observations/379234056"
     },
     {
-      "lat": 34.0573,
-      "lon": -117.8235,
-      "species": "Jacaranda",
-      "date": "2026-07-07",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/693515063/small.jpg",
-      "url": "https://www.inaturalist.org/observations/379151951"
-    },
-    {
       "lat": 34.0511,
       "lon": -118.3401,
       "species": "Jacaranda",
@@ -528,14 +648,6 @@
       "date": "2026-06-26",
       "photo": "https://static.inaturalist.org/photos/686636013/small.jpg",
       "url": "https://www.inaturalist.org/observations/375587410"
-    },
-    {
-      "lat": 33.9872,
-      "lon": -118.435,
-      "species": "Jacaranda",
-      "date": "2026-06-25",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/686298299/small.jpg",
-      "url": "https://www.inaturalist.org/observations/375412586"
     },
     {
       "lat": 34.2274,
@@ -714,14 +826,6 @@
       "url": "https://www.inaturalist.org/observations/366645317"
     },
     {
-      "lat": 34.1857,
-      "lon": -118.2968,
-      "species": "Jacaranda",
-      "date": "2026-05-22",
-      "photo": "https://static.inaturalist.org/photos/665240373/small.jpg",
-      "url": "https://www.inaturalist.org/observations/364407747"
-    },
-    {
       "lat": 33.7802,
       "lon": -118.0305,
       "species": "Jacaranda",
@@ -890,28 +994,12 @@
       "url": "https://www.inaturalist.org/observations/397056547"
     },
     {
-      "lat": 34.1377,
-      "lon": -118.1276,
-      "species": "Jacaranda",
-      "date": "2026-05-07",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/672511629/small.jpg",
-      "url": "https://www.inaturalist.org/observations/368216306"
-    },
-    {
       "lat": 34.1274,
       "lon": -118.1102,
       "species": "Jacaranda",
       "date": "2026-05-06",
       "photo": "https://static.inaturalist.org/photos/658572973/small.jpg",
       "url": "https://www.inaturalist.org/observations/359026121"
-    },
-    {
-      "lat": 34.0841,
-      "lon": -118.2825,
-      "species": "Jacaranda",
-      "date": "2026-05-06",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/655000147/small.jpg",
-      "url": "https://www.inaturalist.org/observations/359021922"
     },
     {
       "lat": 33.8174,
@@ -1506,14 +1594,6 @@
       "url": "https://www.inaturalist.org/observations/329152957"
     },
     {
-      "lat": 33.7366,
-      "lon": -117.8252,
-      "species": "Jacaranda",
-      "date": "2025-11-20",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/593150340/small.jpg",
-      "url": "https://www.inaturalist.org/observations/327406435"
-    },
-    {
       "lat": 34.1244,
       "lon": -118.3057,
       "species": "Jacaranda",
@@ -1618,14 +1698,6 @@
       "url": "https://www.inaturalist.org/observations/322413899"
     },
     {
-      "lat": 34.0558,
-      "lon": -118.1347,
-      "species": "Jacaranda",
-      "date": "2025-10-21",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/583050208/small.jpg",
-      "url": "https://www.inaturalist.org/observations/322314612"
-    },
-    {
       "lat": 34.2721,
       "lon": -118.3808,
       "species": "Jacaranda",
@@ -1704,14 +1776,6 @@
       "date": "2025-10-05",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/577011148/small.jpg",
       "url": "https://www.inaturalist.org/observations/319218942"
-    },
-    {
-      "lat": 34.1769,
-      "lon": -117.6529,
-      "species": "Jacaranda",
-      "date": "2025-10-02",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/575219043/small.jpg",
-      "url": "https://www.inaturalist.org/observations/318283322"
     },
     {
       "lat": 34.0465,
@@ -1890,14 +1954,6 @@
       "url": "https://www.inaturalist.org/observations/293840329"
     },
     {
-      "lat": 34.1331,
-      "lon": -118.4004,
-      "species": "Jacaranda",
-      "date": "2025-06-26",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/527299044/small.jpg",
-      "url": "https://www.inaturalist.org/observations/292984765"
-    },
-    {
       "lat": 33.9577,
       "lon": -118.1844,
       "species": "Jacaranda",
@@ -1976,14 +2032,6 @@
       "date": "2025-06-17",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/643271268/small.jpg",
       "url": "https://www.inaturalist.org/observations/352441147"
-    },
-    {
-      "lat": 33.8144,
-      "lon": -117.9174,
-      "species": "Jacaranda",
-      "date": "2025-06-17",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/665258430/small.jpg",
-      "url": "https://www.inaturalist.org/observations/364417407"
     },
     {
       "lat": 34.148,
@@ -2080,14 +2128,6 @@
       "date": "2025-06-06",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/516718755/small.jpg",
       "url": "https://www.inaturalist.org/observations/287377895"
-    },
-    {
-      "lat": 33.847,
-      "lon": -118.1493,
-      "species": "Jacaranda",
-      "date": "2025-06-04",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/517167937/small.jpg",
-      "url": "https://www.inaturalist.org/observations/286849264"
     },
     {
       "lat": 33.7331,
@@ -2370,14 +2410,6 @@
       "url": "https://www.inaturalist.org/observations/255080710"
     },
     {
-      "lat": 33.875,
-      "lon": -117.9214,
-      "species": "Jacaranda",
-      "date": "2024-12-02",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/454748357/small.jpeg",
-      "url": "https://www.inaturalist.org/observations/253935358"
-    },
-    {
       "lat": 34.0804,
       "lon": -117.8669,
       "species": "Jacaranda",
@@ -2440,14 +2472,6 @@
       "date": "2024-10-24",
       "photo": "https://static.inaturalist.org/photos/444891570/small.jpeg",
       "url": "https://www.inaturalist.org/observations/248932633"
-    },
-    {
-      "lat": 34.0447,
-      "lon": -117.8998,
-      "species": "Jacaranda",
-      "date": "2024-10-11",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/440715204/small.jpeg",
-      "url": "https://www.inaturalist.org/observations/246826511"
     },
     {
       "lat": 34.1134,
@@ -3746,14 +3770,6 @@
       "url": "https://www.inaturalist.org/observations/78295719"
     },
     {
-      "lat": 34.1265,
-      "lon": -117.799,
-      "species": "Jacaranda",
-      "date": "2021-05-08",
-      "photo": "https://static.inaturalist.org/photos/127508316/small.jpeg",
-      "url": "https://www.inaturalist.org/observations/77945884"
-    },
-    {
       "lat": 33.869,
       "lon": -118.1872,
       "species": "Jacaranda",
@@ -4602,12 +4618,28 @@
       "url": "http://www.inaturalist.org/observations/3491499"
     },
     {
+      "lat": 34.0601,
+      "lon": -117.8209,
+      "species": "Coral Tree",
+      "date": "2026-11-25",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/767898608/small.jpg",
+      "url": "https://www.inaturalist.org/observations/416919115"
+    },
+    {
       "lat": 34.0202,
       "lon": -118.3607,
       "species": "Coral Tree",
       "date": "2026-10-31",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/758138383/small.jpg",
       "url": "https://www.inaturalist.org/observations/412060134"
+    },
+    {
+      "lat": 34.0035,
+      "lon": -118.8067,
+      "species": "Coral Tree",
+      "date": "2026-10-24",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/763497084/small.jpg",
+      "url": "https://www.inaturalist.org/observations/414712706"
     },
     {
       "lat": 34.0501,
@@ -5610,14 +5642,6 @@
       "url": "https://www.inaturalist.org/observations/71496200"
     },
     {
-      "lat": 34.006,
-      "lon": -118.8042,
-      "species": "Coral Tree",
-      "date": "2021-03-16",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/116210528/small.jpeg",
-      "url": "https://www.inaturalist.org/observations/71381334"
-    },
-    {
       "lat": 34.1186,
       "lon": -118.1619,
       "species": "Coral Tree",
@@ -5698,6 +5722,294 @@
       "url": "https://www.inaturalist.org/observations/11708852"
     },
     {
+      "lat": 34.0906,
+      "lon": -118.3158,
+      "species": "Washington Palm",
+      "date": "2026-11-30",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/769916043/small.jpg",
+      "url": "https://www.inaturalist.org/observations/417928004"
+    },
+    {
+      "lat": 34.0397,
+      "lon": -118.5805,
+      "species": "Washington Palm",
+      "date": "2026-11-29",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/769644286/small.jpg",
+      "url": "https://www.inaturalist.org/observations/417793782"
+    },
+    {
+      "lat": 34.0111,
+      "lon": -118.3694,
+      "species": "Washington Palm",
+      "date": "2026-11-27",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/768613756/small.jpg",
+      "url": "https://www.inaturalist.org/observations/417274532"
+    },
+    {
+      "lat": 34.2254,
+      "lon": -118.4065,
+      "species": "Washington Palm",
+      "date": "2026-11-25",
+      "photo": "https://static.inaturalist.org/photos/768957236/small.jpg",
+      "url": "https://www.inaturalist.org/observations/417447199"
+    },
+    {
+      "lat": 34.121,
+      "lon": -118.1677,
+      "species": "Washington Palm",
+      "date": "2026-11-24",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/767585424/small.jpg",
+      "url": "https://www.inaturalist.org/observations/416764993"
+    },
+    {
+      "lat": 34.3924,
+      "lon": -118.9176,
+      "species": "Washington Palm",
+      "date": "2026-11-23",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/767179314/small.jpg",
+      "url": "https://www.inaturalist.org/observations/416559748"
+    },
+    {
+      "lat": 34.0618,
+      "lon": -118.2577,
+      "species": "Washington Palm",
+      "date": "2026-11-22",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/766878332/small.jpg",
+      "url": "https://www.inaturalist.org/observations/416408093"
+    },
+    {
+      "lat": 34.1463,
+      "lon": -118.3702,
+      "species": "Washington Palm",
+      "date": "2026-11-22",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/768073198/small.jpg",
+      "url": "https://www.inaturalist.org/observations/417003417"
+    },
+    {
+      "lat": 34.3838,
+      "lon": -118.5317,
+      "species": "Washington Palm",
+      "date": "2026-11-21",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/766423760/small.jpg",
+      "url": "https://www.inaturalist.org/observations/416181697"
+    },
+    {
+      "lat": 34.1143,
+      "lon": -117.7142,
+      "species": "Washington Palm",
+      "date": "2026-11-18",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/769605183/small.jpg",
+      "url": "https://www.inaturalist.org/observations/417774873"
+    },
+    {
+      "lat": 34.0916,
+      "lon": -117.798,
+      "species": "Washington Palm",
+      "date": "2026-11-18",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/765170114/small.jpg",
+      "url": "https://www.inaturalist.org/observations/415533639"
+    },
+    {
+      "lat": 33.789,
+      "lon": -117.8105,
+      "species": "Washington Palm",
+      "date": "2026-11-18",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/765090378/small.jpg",
+      "url": "https://www.inaturalist.org/observations/415494642"
+    },
+    {
+      "lat": 34.1492,
+      "lon": -118.7574,
+      "species": "Washington Palm",
+      "date": "2026-11-18",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/770463386/small.jpg",
+      "url": "https://www.inaturalist.org/observations/418199828"
+    },
+    {
+      "lat": 34.0579,
+      "lon": -117.8271,
+      "species": "Washington Palm",
+      "date": "2026-11-18",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/765052492/small.jpg",
+      "url": "https://www.inaturalist.org/observations/415475929"
+    },
+    {
+      "lat": 34.1664,
+      "lon": -117.9949,
+      "species": "Washington Palm",
+      "date": "2026-11-18",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/769923675/small.jpg",
+      "url": "https://www.inaturalist.org/observations/417931781"
+    },
+    {
+      "lat": 34.0879,
+      "lon": -117.845,
+      "species": "Washington Palm",
+      "date": "2026-11-17",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/765056247/small.jpg",
+      "url": "https://www.inaturalist.org/observations/415477493"
+    },
+    {
+      "lat": 34.2381,
+      "lon": -118.5283,
+      "species": "Washington Palm",
+      "date": "2026-11-17",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/764748329/small.jpg",
+      "url": "https://www.inaturalist.org/observations/415326644"
+    },
+    {
+      "lat": 34.1079,
+      "lon": -118.255,
+      "species": "Washington Palm",
+      "date": "2026-11-16",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/764461031/small.jpg",
+      "url": "https://www.inaturalist.org/observations/415183706"
+    },
+    {
+      "lat": 34.0455,
+      "lon": -117.9013,
+      "species": "Washington Palm",
+      "date": "2026-11-16",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/764497126/small.jpg",
+      "url": "https://www.inaturalist.org/observations/415200297"
+    },
+    {
+      "lat": 33.7805,
+      "lon": -118.335,
+      "species": "Washington Palm",
+      "date": "2026-11-15",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/764071367/small.jpg",
+      "url": "https://www.inaturalist.org/observations/414995309"
+    },
+    {
+      "lat": 33.9042,
+      "lon": -117.9667,
+      "species": "Washington Palm",
+      "date": "2026-11-15",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/764114684/small.jpg",
+      "url": "https://www.inaturalist.org/observations/415015421"
+    },
+    {
+      "lat": 33.8726,
+      "lon": -117.912,
+      "species": "Washington Palm",
+      "date": "2026-11-15",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/763908554/small.jpg",
+      "url": "https://www.inaturalist.org/observations/414911996"
+    },
+    {
+      "lat": 34.0078,
+      "lon": -118.4993,
+      "species": "Washington Palm",
+      "date": "2026-11-13",
+      "photo": "https://static.inaturalist.org/photos/764851545/small.jpg",
+      "url": "https://www.inaturalist.org/observations/415379503"
+    },
+    {
+      "lat": 34.056,
+      "lon": -117.8312,
+      "species": "Washington Palm",
+      "date": "2026-11-12",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/762895239/small.jpg",
+      "url": "https://www.inaturalist.org/observations/414412926"
+    },
+    {
+      "lat": 33.9038,
+      "lon": -118.0074,
+      "species": "Washington Palm",
+      "date": "2026-11-12",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/763534147/small.jpg",
+      "url": "https://www.inaturalist.org/observations/414730725"
+    },
+    {
+      "lat": 34.0371,
+      "lon": -118.4459,
+      "species": "Washington Palm",
+      "date": "2026-11-12",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/762871082/small.jpg",
+      "url": "https://www.inaturalist.org/observations/414400120"
+    },
+    {
+      "lat": 34.0432,
+      "lon": -117.8457,
+      "species": "Washington Palm",
+      "date": "2026-11-09",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/762238085/small.jpg",
+      "url": "https://www.inaturalist.org/observations/414089233"
+    },
+    {
+      "lat": 34.0229,
+      "lon": -118.2833,
+      "species": "Washington Palm",
+      "date": "2026-11-09",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/761910437/small.jpg",
+      "url": "https://www.inaturalist.org/observations/413926659"
+    },
+    {
+      "lat": 33.8228,
+      "lon": -117.9608,
+      "species": "Washington Palm",
+      "date": "2026-11-09",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/761731103/small.jpg",
+      "url": "https://www.inaturalist.org/observations/413840515"
+    },
+    {
+      "lat": 34.1138,
+      "lon": -117.9487,
+      "species": "Washington Palm",
+      "date": "2026-11-09",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/762768136/small.jpg",
+      "url": "https://www.inaturalist.org/observations/414349206"
+    },
+    {
+      "lat": 34.1251,
+      "lon": -117.8499,
+      "species": "Washington Palm",
+      "date": "2026-11-09",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/762485378/small.jpg",
+      "url": "https://www.inaturalist.org/observations/414211308"
+    },
+    {
+      "lat": 33.8248,
+      "lon": -118.084,
+      "species": "Washington Palm",
+      "date": "2026-11-07",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/760918315/small.jpg",
+      "url": "https://www.inaturalist.org/observations/413434509"
+    },
+    {
+      "lat": 34.198,
+      "lon": -118.261,
+      "species": "Washington Palm",
+      "date": "2026-11-06",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/760591387/small.jpg",
+      "url": "https://www.inaturalist.org/observations/413270542"
+    },
+    {
+      "lat": 34.2249,
+      "lon": -118.4444,
+      "species": "Washington Palm",
+      "date": "2026-11-06",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/760554995/small.jpg",
+      "url": "https://www.inaturalist.org/observations/413252499"
+    },
+    {
+      "lat": 34.4058,
+      "lon": -118.542,
+      "species": "Washington Palm",
+      "date": "2026-11-06",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/760456040/small.jpg",
+      "url": "https://www.inaturalist.org/observations/413203827"
+    },
+    {
+      "lat": 34.4291,
+      "lon": -118.4733,
+      "species": "Washington Palm",
+      "date": "2026-11-02",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/759035421/small.jpg",
+      "url": "https://www.inaturalist.org/observations/412478205"
+    },
+    {
       "lat": 34.0249,
       "lon": -118.3771,
       "species": "Washington Palm",
@@ -5770,14 +6082,6 @@
       "url": "https://www.inaturalist.org/observations/411204113"
     },
     {
-      "lat": 34.3095,
-      "lon": -118.412,
-      "species": "Washington Palm",
-      "date": "2026-10-27",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/756610329/small.jpg",
-      "url": "https://www.inaturalist.org/observations/411297761"
-    },
-    {
       "lat": 33.7634,
       "lon": -118.203,
       "species": "Washington Palm",
@@ -5832,6 +6136,14 @@
       "date": "2026-10-20",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/753388558/small.jpg",
       "url": "https://www.inaturalist.org/observations/409714269"
+    },
+    {
+      "lat": 34.2055,
+      "lon": -118.295,
+      "species": "Washington Palm",
+      "date": "2026-10-20",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/766000110/small.jpg",
+      "url": "https://www.inaturalist.org/observations/415967615"
     },
     {
       "lat": 33.9952,
@@ -5962,12 +6274,12 @@
       "url": "https://www.inaturalist.org/observations/408166309"
     },
     {
-      "lat": 33.7727,
-      "lon": -118.1328,
+      "lat": 33.7731,
+      "lon": -118.1319,
       "species": "Washington Palm",
       "date": "2026-10-11",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/749115907/small.jpg",
-      "url": "https://www.inaturalist.org/observations/407624685"
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/765090670/small.jpg",
+      "url": "https://www.inaturalist.org/observations/415494851"
     },
     {
       "lat": 34.1307,
@@ -5992,14 +6304,6 @@
       "date": "2026-10-10",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/757242266/small.jpg",
       "url": "https://www.inaturalist.org/observations/411611278"
-    },
-    {
-      "lat": 34.0429,
-      "lon": -117.9003,
-      "species": "Washington Palm",
-      "date": "2026-10-10",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/758233320/small.jpg",
-      "url": "https://www.inaturalist.org/observations/412106511"
     },
     {
       "lat": 33.9303,
@@ -6035,11 +6339,11 @@
     },
     {
       "lat": 34.1469,
-      "lon": -118.1644,
+      "lon": -118.1645,
       "species": "Washington Palm",
       "date": "2026-10-03",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/744865791/small.jpg",
-      "url": "https://www.inaturalist.org/observations/405513949"
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/762220664/small.jpg",
+      "url": "https://www.inaturalist.org/observations/414081034"
     },
     {
       "lat": 34.0783,
@@ -6048,22 +6352,6 @@
       "date": "2026-10-02",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/744566084/small.jpg",
       "url": "https://www.inaturalist.org/observations/405365000"
-    },
-    {
-      "lat": 34.1141,
-      "lon": -117.9494,
-      "species": "Washington Palm",
-      "date": "2026-10-01",
-      "photo": "https://static.inaturalist.org/photos/744063469/small.jpg",
-      "url": "https://www.inaturalist.org/observations/405112681"
-    },
-    {
-      "lat": 33.8704,
-      "lon": -117.9242,
-      "species": "Washington Palm",
-      "date": "2026-09-30",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/744650418/small.jpg",
-      "url": "https://www.inaturalist.org/observations/405406277"
     },
     {
       "lat": 33.846,
@@ -6162,14 +6450,6 @@
       "url": "https://www.inaturalist.org/observations/403310210"
     },
     {
-      "lat": 34.1248,
-      "lon": -118.1665,
-      "species": "Washington Palm",
-      "date": "2026-09-24",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/740214636/small.jpg",
-      "url": "https://www.inaturalist.org/observations/403170984"
-    },
-    {
       "lat": 34.1723,
       "lon": -118.5028,
       "species": "Washington Palm",
@@ -6250,14 +6530,6 @@
       "url": "https://www.inaturalist.org/observations/405959653"
     },
     {
-      "lat": 34.0568,
-      "lon": -117.8281,
-      "species": "Washington Palm",
-      "date": "2026-09-16",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/735509229/small.jpg",
-      "url": "https://www.inaturalist.org/observations/400776899"
-    },
-    {
       "lat": 34.1307,
       "lon": -118.7078,
       "species": "Washington Palm",
@@ -6272,14 +6544,6 @@
       "date": "2026-09-13",
       "photo": "https://static.inaturalist.org/photos/733981869/small.jpg",
       "url": "https://www.inaturalist.org/observations/400020761"
-    },
-    {
-      "lat": 34.0923,
-      "lon": -117.8049,
-      "species": "Washington Palm",
-      "date": "2026-09-13",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/733757712/small.jpg",
-      "url": "https://www.inaturalist.org/observations/399903928"
     },
     {
       "lat": 33.8802,
@@ -6362,30 +6626,6 @@
       "url": "https://www.inaturalist.org/observations/397498803"
     },
     {
-      "lat": 34.1413,
-      "lon": -118.7631,
-      "species": "Washington Palm",
-      "date": "2026-09-04",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/728617576/small.jpg",
-      "url": "https://www.inaturalist.org/observations/397272381"
-    },
-    {
-      "lat": 34.1168,
-      "lon": -117.7172,
-      "species": "Washington Palm",
-      "date": "2026-09-04",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/729702225/small.jpg",
-      "url": "https://www.inaturalist.org/observations/397828557"
-    },
-    {
-      "lat": 34.2388,
-      "lon": -118.5269,
-      "species": "Washington Palm",
-      "date": "2026-09-04",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/731824012/small.jpg",
-      "url": "https://www.inaturalist.org/observations/398906297"
-    },
-    {
       "lat": 34.0431,
       "lon": -118.1194,
       "species": "Washington Palm",
@@ -6426,14 +6666,6 @@
       "url": "https://www.inaturalist.org/observations/395890107"
     },
     {
-      "lat": 34.0917,
-      "lon": -118.2561,
-      "species": "Washington Palm",
-      "date": "2026-08-27",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/724416105/small.jpg",
-      "url": "https://www.inaturalist.org/observations/395101696"
-    },
-    {
       "lat": 34.301,
       "lon": -118.8377,
       "species": "Washington Palm",
@@ -6456,6 +6688,14 @@
       "date": "2026-08-23",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/721908491/small.jpg",
       "url": "https://www.inaturalist.org/observations/393827150"
+    },
+    {
+      "lat": 33.7631,
+      "lon": -118.1851,
+      "species": "Washington Palm",
+      "date": "2026-08-21",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/760988573/small.jpg",
+      "url": "https://www.inaturalist.org/observations/413468559"
     },
     {
       "lat": 34.1395,
@@ -6538,22 +6778,6 @@
       "url": "https://www.inaturalist.org/observations/389839784"
     },
     {
-      "lat": 33.767,
-      "lon": -118.1865,
-      "species": "Washington Palm",
-      "date": "2026-08-08",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/713444714/small.jpg",
-      "url": "https://www.inaturalist.org/observations/389489516"
-    },
-    {
-      "lat": 33.7863,
-      "lon": -117.8295,
-      "species": "Washington Palm",
-      "date": "2026-08-08",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/713304225/small.jpg",
-      "url": "https://www.inaturalist.org/observations/389418026"
-    },
-    {
       "lat": 33.7422,
       "lon": -118.1144,
       "species": "Washington Palm",
@@ -6578,12 +6802,12 @@
       "url": "https://www.inaturalist.org/observations/388588111"
     },
     {
-      "lat": 34.0072,
-      "lon": -118.4932,
+      "lat": 34.2937,
+      "lon": -118.4212,
       "species": "Washington Palm",
-      "date": "2026-08-01",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/709198218/small.jpg",
-      "url": "https://www.inaturalist.org/observations/387269722"
+      "date": "2026-08-05",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/711513973/small.jpg",
+      "url": "https://www.inaturalist.org/observations/388486977"
     },
     {
       "lat": 33.9453,
@@ -6648,14 +6872,6 @@
       "date": "2026-07-20",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/702439866/small.jpg",
       "url": "https://www.inaturalist.org/observations/383488976"
-    },
-    {
-      "lat": 34.0696,
-      "lon": -118.2613,
-      "species": "Washington Palm",
-      "date": "2026-07-17",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/705727082/small.jpg",
-      "url": "https://www.inaturalist.org/observations/385488700"
     },
     {
       "lat": 33.764,
@@ -6786,14 +7002,6 @@
       "url": "https://www.inaturalist.org/observations/374621830"
     },
     {
-      "lat": 34.1037,
-      "lon": -118.3227,
-      "species": "Washington Palm",
-      "date": "2026-06-22",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/745647262/small.jpg",
-      "url": "https://www.inaturalist.org/observations/405903868"
-    },
-    {
       "lat": 34.6032,
       "lon": -118.6641,
       "species": "Washington Palm",
@@ -6864,14 +7072,6 @@
       "date": "2026-06-07",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/674823385/small.jpg",
       "url": "https://www.inaturalist.org/observations/369436616"
-    },
-    {
-      "lat": 33.9059,
-      "lon": -117.9605,
-      "species": "Washington Palm",
-      "date": "2026-06-06",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/674309762/small.jpg",
-      "url": "https://www.inaturalist.org/observations/369162335"
     },
     {
       "lat": 34.2141,
@@ -6960,14 +7160,6 @@
       "date": "2026-05-28",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/669011639/small.jpg",
       "url": "https://www.inaturalist.org/observations/366387799"
-    },
-    {
-      "lat": 33.8223,
-      "lon": -118.084,
-      "species": "Washington Palm",
-      "date": "2026-05-27",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/668177139/small.jpg",
-      "url": "https://www.inaturalist.org/observations/365947645"
     },
     {
       "lat": 33.9984,
@@ -7160,14 +7352,6 @@
       "date": "2026-05-06",
       "photo": "https://static.inaturalist.org/photos/709924861/small.jpg",
       "url": "https://www.inaturalist.org/observations/387677596"
-    },
-    {
-      "lat": 34.0451,
-      "lon": -117.8486,
-      "species": "Washington Palm",
-      "date": "2026-05-05",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/654570872/small.jpg",
-      "url": "https://www.inaturalist.org/observations/358794310"
     },
     {
       "lat": 33.7643,
@@ -7418,28 +7602,12 @@
       "url": "https://www.inaturalist.org/observations/350912418"
     },
     {
-      "lat": 34.198,
-      "lon": -118.261,
-      "species": "Washington Palm",
-      "date": "2026-04-16",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/710447172/small.jpg",
-      "url": "https://www.inaturalist.org/observations/387943699"
-    },
-    {
       "lat": 34.021,
       "lon": -118.0297,
       "species": "Washington Palm",
       "date": "2026-04-16",
       "photo": "https://static.inaturalist.org/photos/639178424/small.jpg",
       "url": "https://www.inaturalist.org/observations/350324981"
-    },
-    {
-      "lat": 34.057,
-      "lon": -117.8301,
-      "species": "Washington Palm",
-      "date": "2026-04-14",
-      "photo": "https://static.inaturalist.org/photos/638284136/small.jpg",
-      "url": "https://www.inaturalist.org/observations/349868666"
     },
     {
       "lat": 34.1244,
@@ -7608,6 +7776,14 @@
       "date": "2026-03-26",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/677467751/small.jpg",
       "url": "https://www.inaturalist.org/observations/370816515"
+    },
+    {
+      "lat": 33.8327,
+      "lon": -117.9178,
+      "species": "Washington Palm",
+      "date": "2026-03-24",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/758937263/small.jpg",
+      "url": "https://www.inaturalist.org/observations/412451569"
     },
     {
       "lat": 33.7755,
@@ -7818,6 +7994,14 @@
       "url": "https://www.inaturalist.org/observations/338289917"
     },
     {
+      "lat": 34.0263,
+      "lon": -118.2964,
+      "species": "Washington Palm",
+      "date": "2026-02-08",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/767902543/small.jpg",
+      "url": "https://www.inaturalist.org/observations/416920983"
+    },
+    {
       "lat": 34.1791,
       "lon": -118.3129,
       "species": "Washington Palm",
@@ -7872,14 +8056,6 @@
       "date": "2026-01-25",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/610782090/small.jpg",
       "url": "https://www.inaturalist.org/observations/336141218"
-    },
-    {
-      "lat": 34.1569,
-      "lon": -117.9972,
-      "species": "Washington Palm",
-      "date": "2026-01-22",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/609982016/small.jpg",
-      "url": "https://www.inaturalist.org/observations/335740047"
     },
     {
       "lat": 34.2113,
@@ -7986,6 +8162,14 @@
       "url": "https://www.inaturalist.org/observations/341604454"
     },
     {
+      "lat": 34.048,
+      "lon": -118.3528,
+      "species": "Washington Palm",
+      "date": "2025-12-21",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/766504669/small.jpg",
+      "url": "https://www.inaturalist.org/observations/416235464"
+    },
+    {
       "lat": 34.1779,
       "lon": -118.2794,
       "species": "Washington Palm",
@@ -8000,14 +8184,6 @@
       "date": "2025-12-20",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/758434537/small.jpg",
       "url": "https://www.inaturalist.org/observations/412212516"
-    },
-    {
-      "lat": 34.0334,
-      "lon": -118.3512,
-      "species": "Washington Palm",
-      "date": "2025-12-20",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/757987568/small.jpg",
-      "url": "https://www.inaturalist.org/observations/411986277"
     },
     {
       "lat": 33.8112,
@@ -8192,14 +8368,6 @@
       "date": "2025-11-07",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/598572694/small.jpg",
       "url": "https://www.inaturalist.org/observations/330131720"
-    },
-    {
-      "lat": 34.0263,
-      "lon": -118.2763,
-      "species": "Washington Palm",
-      "date": "2025-11-06",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/588879773/small.jpg",
-      "url": "https://www.inaturalist.org/observations/325266598"
     },
     {
       "lat": 34.0697,
@@ -8610,14 +8778,6 @@
       "url": "https://www.inaturalist.org/observations/303598098"
     },
     {
-      "lat": 33.7756,
-      "lon": -118.3416,
-      "species": "Washington Palm",
-      "date": "2025-08-03",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/547282926/small.jpg",
-      "url": "https://www.inaturalist.org/observations/303630241"
-    },
-    {
       "lat": 34.1351,
       "lon": -117.6616,
       "species": "Washington Palm",
@@ -8776,14 +8936,6 @@
       "date": "2025-06-16",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/522645378/small.jpg",
       "url": "https://www.inaturalist.org/observations/290536520"
-    },
-    {
-      "lat": 34.0884,
-      "lon": -117.8439,
-      "species": "Washington Palm",
-      "date": "2025-06-14",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/521164775/small.jpg",
-      "url": "https://www.inaturalist.org/observations/289743415"
     },
     {
       "lat": 34.3495,
@@ -9336,14 +9488,6 @@
       "date": "2025-03-01",
       "photo": "https://static.inaturalist.org/photos/473480904/small.jpg",
       "url": "https://www.inaturalist.org/observations/263549860"
-    },
-    {
-      "lat": 34.043,
-      "lon": -118.4431,
-      "species": "Washington Palm",
-      "date": "2025-03-01",
-      "photo": "https://static.inaturalist.org/photos/473461465/small.jpg",
-      "url": "https://www.inaturalist.org/observations/263540177"
     },
     {
       "lat": 33.9548,
@@ -10066,14 +10210,6 @@
       "url": "https://www.inaturalist.org/observations/255024921"
     },
     {
-      "lat": 34.2262,
-      "lon": -118.4072,
-      "species": "Washington Palm",
-      "date": "2024-12-11",
-      "photo": "https://static.inaturalist.org/photos/456584834/small.jpg",
-      "url": "https://www.inaturalist.org/observations/254853710"
-    },
-    {
       "lat": 34.2282,
       "lon": -118.9332,
       "species": "Washington Palm",
@@ -10088,14 +10224,6 @@
       "date": "2024-12-05",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/455438466/small.jpg",
       "url": "https://www.inaturalist.org/observations/254284350"
-    },
-    {
-      "lat": 33.9008,
-      "lon": -118.0073,
-      "species": "Washington Palm",
-      "date": "2024-12-02",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/454726219/small.jpeg",
-      "url": "https://www.inaturalist.org/observations/253924240"
     },
     {
       "lat": 33.9825,
@@ -10432,14 +10560,6 @@
       "date": "2024-06-25",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/399026846/small.jpeg",
       "url": "https://www.inaturalist.org/observations/225085404"
-    },
-    {
-      "lat": 34.2034,
-      "lon": -118.2988,
-      "species": "Washington Palm",
-      "date": "2024-06-16",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/395901794/small.jpg",
-      "url": "https://www.inaturalist.org/observations/223436093"
     },
     {
       "lat": 34.0021,
@@ -10842,14 +10962,6 @@
       "url": "https://www.inaturalist.org/observations/188780765"
     },
     {
-      "lat": 34.1496,
-      "lon": -118.3864,
-      "species": "Washington Palm",
-      "date": "2023-10-21",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/331125974/small.jpg",
-      "url": "https://www.inaturalist.org/observations/189082253"
-    },
-    {
       "lat": 34.0868,
       "lon": -118.1119,
       "species": "Washington Palm",
@@ -10896,14 +11008,6 @@
       "date": "2023-09-23",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/322137250/small.jpg",
       "url": "https://www.inaturalist.org/observations/184538212"
-    },
-    {
-      "lat": 34.0348,
-      "lon": -118.5799,
-      "species": "Washington Palm",
-      "date": "2023-09-10",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/318626280/small.jpeg",
-      "url": "https://www.inaturalist.org/observations/182716188"
     },
     {
       "lat": 33.8878,
@@ -11122,28 +11226,12 @@
       "url": "https://www.inaturalist.org/observations/158722842"
     },
     {
-      "lat": 34.0256,
-      "lon": -118.292,
-      "species": "Washington Palm",
-      "date": "2023-04-30",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/274910977/small.jpeg",
-      "url": "https://www.inaturalist.org/observations/159120573"
-    },
-    {
       "lat": 34.1678,
       "lon": -118.2347,
       "species": "Washington Palm",
       "date": "2023-04-30",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/273476619/small.jpg",
       "url": "https://www.inaturalist.org/observations/158224967"
-    },
-    {
-      "lat": 34.0198,
-      "lon": -118.3649,
-      "species": "Washington Palm",
-      "date": "2023-04-30",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/273459374/small.jpg",
-      "url": "https://www.inaturalist.org/observations/158214855"
     },
     {
       "lat": 34.1032,
@@ -11168,14 +11256,6 @@
       "date": "2023-04-25",
       "photo": "https://static.inaturalist.org/photos/270846234/small.jpg",
       "url": "https://www.inaturalist.org/observations/156621355"
-    },
-    {
-      "lat": 34.3844,
-      "lon": -118.5384,
-      "species": "Washington Palm",
-      "date": "2023-04-19",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/269276313/small.jpg",
-      "url": "https://www.inaturalist.org/observations/155758569"
     },
     {
       "lat": 34.1444,
@@ -11256,14 +11336,6 @@
       "date": "2023-01-30",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/254219900/small.jpg",
       "url": "https://www.inaturalist.org/observations/147710198"
-    },
-    {
-      "lat": 33.8415,
-      "lon": -117.9149,
-      "species": "Washington Palm",
-      "date": "2023-01-21",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/254279798/small.jpeg",
-      "url": "https://www.inaturalist.org/observations/147742151"
     },
     {
       "lat": 33.9945,
@@ -11914,28 +11986,12 @@
       "url": "https://www.inaturalist.org/observations/101238826"
     },
     {
-      "lat": 34.125,
-      "lon": -117.85,
-      "species": "Washington Palm",
-      "date": "2021-11-11",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/168711624/small.jpeg",
-      "url": "https://www.inaturalist.org/observations/101049878"
-    },
-    {
       "lat": 34.2244,
       "lon": -118.2447,
       "species": "Washington Palm",
       "date": "2021-11-08",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/168134740/small.jpg",
       "url": "https://www.inaturalist.org/observations/100722405"
-    },
-    {
-      "lat": 34.217,
-      "lon": -118.4404,
-      "species": "Washington Palm",
-      "date": "2021-10-22",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/167683695/small.jpg",
-      "url": "https://www.inaturalist.org/observations/100464144"
     },
     {
       "lat": 34.1819,
