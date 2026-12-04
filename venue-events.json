@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T17:43:51.148Z",
+  "generated": "2026-12-04T22:57:28.279Z",
   "venues": {
     "Hollywood Palladium": [
       {
@@ -62,13 +62,6 @@
     "El Rey Theatre": [],
     "Henry Fonda Theater": [
       {
-        "name": "Jalen N'Gonda w/ Brooke Combe",
-        "date": "2026-12-03",
-        "time": "21:00:00",
-        "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7P3AN",
-        "image": "https://s1.ticketm.net/dam/a/1a5/9a618879-f8dd-4f2b-ac69-6ef6982111a5_RECOMENDATION_16_9.jpg"
-      },
-      {
         "name": "The Hellp",
         "date": "2026-12-04",
         "time": "20:00:00",
@@ -116,6 +109,13 @@
         "time": "21:00:00",
         "url": "https://www.ticketmaster.com/event/Z7r9jZ1A70U7z",
         "image": "https://s1.ticketm.net/dam/a/fa8/902cb130-c971-442b-ad82-38c6f7cd9fa8_RECOMENDATION_16_9.jpg"
+      },
+      {
+        "name": "Tiny Habits w/ Marie Dresselhuis",
+        "date": "2026-12-13",
+        "time": "20:00:00",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7PIap",
+        "image": null
       }
     ],
     "Avalon Hollywood": [
@@ -178,13 +178,6 @@
     ],
     "The Novo": [
       {
-        "name": "CupcakKe",
-        "date": "2026-12-03",
-        "time": "20:00:00",
-        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZPvo",
-        "image": "https://s1.ticketm.net/dam/a/235/0263fa23-a1b5-45bf-987a-70770815b235_RECOMENDATION_16_9.jpg"
-      },
-      {
         "name": "The Buttertones w/ Ashes To Amber",
         "date": "2026-12-05",
         "time": "20:00:00",
@@ -232,6 +225,13 @@
         "time": "20:00:00",
         "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA64e",
         "image": null
+      },
+      {
+        "name": "Musiq Soulchild",
+        "date": "2027-02-12",
+        "time": "20:00:00",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAANPO",
+        "image": "https://s1.ticketm.net/dam/a/015/c72a0edc-9716-48f0-8e6d-ad1d599b4015_RECOMENDATION_16_9.jpg"
       }
     ],
     "Peacock Theater": [
@@ -390,6 +390,13 @@
         "image": "https://s1.ticketm.net/dam/a/28c/21424130-f7a3-41c4-bad2-cefd7ae0428c_RECOMENDATION_16_9.jpg"
       },
       {
+        "name": "WAYV",
+        "date": "2027-02-04",
+        "time": "19:30:00",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAVFO",
+        "image": null
+      },
+      {
         "name": "Distant Worlds: Music from Final Fantasy",
         "date": "2027-04-03",
         "time": "20:00:00",
@@ -398,13 +405,6 @@
       }
     ],
     "Orpheum Theatre": [
-      {
-        "name": "An Evening w/ Christina Perri Celebrating 15 Years of A Thousand Years",
-        "date": "2026-12-03",
-        "time": "20:00:00",
-        "url": "https://www.ticketmaster.com/an-evening-w-christina-perri-celebrating-los-angeles-california-12-03-2026/event/09006553877B46A1",
-        "image": "https://s1.ticketm.net/dam/a/e2e/f7d838c8-846e-4c49-99a1-2f563682ce2e_RECOMENDATION_16_9.jpg"
-      },
       {
         "name": "Bare Knuckle Boxing: BKB 62 Duran Jr. vs Ortiz",
         "date": "2026-12-05",
@@ -453,6 +453,13 @@
         "time": "19:00:00",
         "url": "https://www.ticketmaster.com/doknow-welcome-home-show-los-angeles-california-03-06-2027/event/0900656E0A37812E",
         "image": "https://s1.ticketm.net/dam/a/c4d/5bb3a3a2-34d9-4751-9923-60a605f7dc4d_RECOMENDATION_16_9.jpg"
+      },
+      {
+        "name": "RuPaul's Drag Race Werq the World Tour 2027 ",
+        "date": "2027-03-11",
+        "time": "20:00:00",
+        "url": "https://www.ticketmaster.com/rupauls-drag-race-werq-the-world-los-angeles-california-03-11-2027/event/090064B3B435D655",
+        "image": "https://s1.ticketm.net/dam/a/4cf/23381037-c41c-424e-a27f-052f1f2664cf_RECOMENDATION_16_9.jpg"
       }
     ],
     "Pasadena Civic Auditorium": [],
@@ -500,18 +507,18 @@
         "image": "https://s1.ticketm.net/dam/a/aef/829d0cad-24cb-45f1-a672-72dbaadf8aef_RECOMENDATION_16_9.jpg"
       },
       {
+        "name": "All Time Low presents So Wrong, It's Right FOREVER",
+        "date": "2027-07-20",
+        "time": "19:00:00",
+        "url": "https://www.ticketmaster.com/all-time-low-presents-so-wrong-los-angeles-california-07-20-2027/event/09006582B92E9C3D",
+        "image": "https://s1.ticketm.net/dam/a/9f4/b74e92f6-13ad-4480-8b6c-ba73df9259f4_RECOMENDATION_16_9.jpg"
+      },
+      {
         "name": "The Red Clay Strays w/ St. Paul and the Broken Bones",
         "date": "2027-08-17",
         "time": "19:00:00",
         "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAeK0t",
         "image": "https://s1.ticketm.net/dam/a/ab5/9914ca2d-3115-427b-9cde-424a66230ab5_RECOMENDATION_16_9.jpg"
-      },
-      {
-        "name": "Dermot Kennedy: The Weight of the Woods Tour",
-        "date": "2027-09-07",
-        "time": "19:30:00",
-        "url": "https://www.ticketmaster.com/dermot-kennedy-the-weight-of-the-los-angeles-california-09-07-2027/event/090064787D02336C",
-        "image": "https://s1.ticketm.net/dam/a/970/92588748-6362-4a68-886b-71f55bee6970_RECOMENDATION_16_9.jpg"
       }
     ],
     "Dolby Theatre": [
@@ -554,13 +561,6 @@
     "Geffen Playhouse": [
       {
         "name": "Purpose - Play",
-        "date": "2026-12-03",
-        "time": "19:30:00",
-        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAv8Aa",
-        "image": null
-      },
-      {
-        "name": "Purpose - Play",
         "date": "2026-12-04",
         "time": "20:00:00",
         "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAv8A8",
@@ -599,6 +599,13 @@
         "date": "2026-12-10",
         "time": "19:30:00",
         "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAv8Ap",
+        "image": null
+      },
+      {
+        "name": "Purpose - Play",
+        "date": "2026-12-11",
+        "time": "20:00:00",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAv8A9",
         "image": null
       }
     ],
@@ -800,25 +807,25 @@
     ],
     "Laugh Factory": [
       {
-        "name": "Thursday All-Star Comedy 7:30PM",
-        "date": "2026-12-03",
-        "time": "19:30",
-        "url": "https://www.eventbrite.com/e/thursday-all-star-comedy-730pm-tickets-2002465090992",
-        "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199107824%2F3009370122762%2F1%2Foriginal.20261203-022535?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=4b622fd24cfb5c8292b37ef7c4a3a536"
-      },
-      {
-        "name": "Toxic Thursdays 9:45 PM",
-        "date": "2026-12-03",
-        "time": "21:45",
-        "url": "https://www.eventbrite.com/e/toxic-thursdays-945-pm-tickets-2002465280559",
-        "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199036446%2F2989400506155%2F1%2Foriginal.20261202-030659?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C2000%2C1000&s=df0f77622eff81d3b16d4eb02bad31f0"
-      },
-      {
         "name": "Hollywood's Hottest 7:30PM",
         "date": "2026-12-04",
         "time": "19:30",
         "url": "https://www.eventbrite.com/e/hollywoods-hottest-730pm-tickets-2002465436024",
-        "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199037685%2F2989400506155%2F1%2Foriginal.20261202-033523?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C2000%2C1000&s=bdced0a70610ac88b04eda68b5e61673"
+        "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199227978%2F3015802494368%2F1%2Foriginal.20261204-225310?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=c25edf0dc0992b0bcee00700d49d6468"
+      },
+      {
+        "name": "Friday Night All-Stars 9:45PM",
+        "date": "2026-12-04",
+        "time": "21:45",
+        "url": "https://www.eventbrite.com/e/friday-night-all-stars-945pm-tickets-2002465816161",
+        "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199038371%2F2989400506155%2F1%2Foriginal.20261202-035508?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C2000%2C1000&s=02ca89886907395154b3b4b9b58ea4cf"
+      },
+      {
+        "name": "Hollywood's Hottest 7:30PM",
+        "date": "2026-12-05",
+        "time": "19:30",
+        "url": "https://www.eventbrite.com/e/hollywoods-hottest-730pm-tickets-2002465905428",
+        "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199222170%2F2986605123498%2F1%2Foriginal.20261204-205058?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=b6d6d46f9c32311510627cc529e66622"
       },
       {
         "name": "New Moon with Steve Furey 7:30 PM",
@@ -865,27 +872,6 @@
     ],
     "Hollywood Improv": [
       {
-        "name": "UpDating",
-        "date": "2026-12-03",
-        "time": "19:30:00",
-        "url": "https://www.ticketweb.com/event/updating-hollywood-improv-the-main-room-tickets/14951833",
-        "image": "https://i.ticketweb.com/i/00/13/55/82/33_Edp.jpg?v=7"
-      },
-      {
-        "name": "Nika King and Friends ft. Ian Edwards, PK Mackey, Jeanne Whitney, Lionel Dalton",
-        "date": "2026-12-03",
-        "time": "19:30:00",
-        "url": "https://www.ticketweb.com/event/nika-king-and-friends-ft-hollywood-improv-the-lab-tickets/14379544",
-        "image": "https://s1.ticketm.net/dam/a/e8f/b8e2de92-a81c-43cb-8336-8b2dbe790e8f_RECOMENDATION_16_9.jpg"
-      },
-      {
-        "name": "Homegrown Comedy ft. Jamario McClain, Jay Washington, Taquita Love, Wildcat, Sharelle Pierce, Dave Helem, Geoff Brown, Michael Vincent and More TBA",
-        "date": "2026-12-03",
-        "time": "21:30:00",
-        "url": "https://www.ticketweb.com/event/homegrown-comedy-ft-jamario-mcclain-hollywood-improv-the-lab-tickets/14358784",
-        "image": "https://i.ticketweb.com/i/00/13/07/23/94_Edp.jpg?v=4"
-      },
-      {
         "name": "Tonight at the Improv ft. Iliza Shlesinger, Adam Ray, Melissa Villasenor, Ron Funches, Brian Monarch, Leah Knauer and Very Special Guests",
         "date": "2026-12-04",
         "time": "19:30:00",
@@ -893,18 +879,11 @@
         "image": "https://s1.ticketm.net/dam/a/8d6/a01d8edf-195c-4361-b3ce-7836d62f08d6_RECOMENDATION_16_9.jpg"
       },
       {
-        "name": "At the Lab: Trios ft. Angie Stroud, Daniel Moquin, Andy Benedetti, Mike Torres",
-        "date": "2026-12-04",
-        "time": "19:30:00",
-        "url": "https://www.ticketweb.com/event/at-the-lab-trios-ft-hollywood-improv-the-lab-tickets/15058593",
-        "image": "https://i.ticketweb.com/i/00/13/65/63/43_Edp.jpg?v=6"
-      },
-      {
-        "name": "Tonight at the Improv ft. Alex Edelman, Frankie Quinones, Orny Adams, Sara Weinshenk, John Hastings and more TBA",
+        "name": "Tonight at the Improv ft. Jeff Ross, Alex Edelman, Frankie Quinones, Orny Adams, Brent Morin, Dan Mintz, Sarah Tiana, Sara Weinshenk, John Hastings and more TBA",
         "date": "2026-12-04",
         "time": "21:30:00",
         "url": "https://www.ticketweb.com/event/tonight-at-the-improv-ft-hollywood-improv-the-main-room-tickets/15067963",
-        "image": "https://s1.ticketm.net/dam/a/939/7e5a39ed-9896-46a3-a0a4-779c2f8ec939_RECOMENDATION_16_9.jpg"
+        "image": "https://s1.ticketm.net/dam/a/630/fe6f6e73-403c-42c2-9ae8-689ad32e5630_RECOMENDATION_16_9.jpg"
       },
       {
         "name": "Jay Washington and Friends ft. Brittany Ross, Ahmed Al-Kadri, Taquita Love, Chaz Carter, Auguste Derose-Jones",
@@ -914,14 +893,14 @@
         "image": "https://i.ticketweb.com/i/00/13/65/11/63_Edp.jpg?v=3"
       },
       {
-        "name": "Tonight at the Improv ft. Cristela Alonzo, Jay Mohr, Preacher Lawson, Rick Glassman, Moshe Kasher, Frazer Smith and more TBA",
+        "name": "Tonight at the Improv ft. Cristela Alonzo, Jay Mohr, Preacher Lawson, Rick Glassman, Jimmy Dore, Moshe Kasher, Frazer Smith and more TBA",
         "date": "2026-12-05",
         "time": "19:00:00",
         "url": "https://www.ticketweb.com/event/tonight-at-the-improv-ft-hollywood-improv-the-main-room-tickets/14430044",
         "image": "https://s1.ticketm.net/dam/a/032/9b9b4e28-ea74-43e5-bf77-12b1ae0f2032_RECOMENDATION_16_9.jpg"
       },
       {
-        "name": "Tonight at the Lab ft. Nick Smith, Alice Wetterlund, Jonny Loquasto and more TBA",
+        "name": "Tonight at the Lab ft. Saul Trujillo, Nick Smith, Alice Wetterlund, Jonny Loquasto, Torio Van Grol, Tom Fox, Cid Williams and more TBA",
         "date": "2026-12-05",
         "time": "19:30:00",
         "url": "https://www.ticketweb.com/event/tonight-at-the-lab-ft-hollywood-improv-the-lab-tickets/14430094",
@@ -935,39 +914,74 @@
         "image": "https://i.ticketweb.com/i/00/13/67/00/23_Edp.jpg?v=2"
       },
       {
-        "name": "House Party ft. Rocky Roberts and more TBA",
-        "date": "2026-12-05",
-        "time": "21:45:00",
-        "url": "https://www.ticketweb.com/event/house-party-ft-rocky-roberts-hollywood-improv-the-lab-tickets/14436634",
-        "image": "https://i.ticketweb.com/i/00/13/14/31/84_Edp.jpg?v=2"
-      },
-      {
-        "name": "Tonight at the Improv ft. Cristela Alonzo, Sheng Wang, Jack Whitehall, Gary Cannon and more TBA",
+        "name": "Tonight at the Improv ft. Cristela Alonzo, Sheng Wang, Jack Whitehall, Beth Stelling, Chris Estrada, Mary Lynn Rajskub, Alonzo Bodden, Liz Miele, Gary Cannon and more TBA",
         "date": "2026-12-06",
         "time": "19:00:00",
         "url": "https://www.ticketweb.com/event/tonight-at-the-improv-ft-hollywood-improv-the-main-room-tickets/14430054",
         "image": "https://s1.ticketm.net/dam/a/032/9b9b4e28-ea74-43e5-bf77-12b1ae0f2032_RECOMENDATION_16_9.jpg"
       },
       {
-        "name": "Private Event",
+        "name": "Tonight at the Improv ft. Nikki Glaser, Iliza Shlesinger, Andrew Santino, Pete Holmes, Zainab Johnson, Justine Marino  and more TBA",
         "date": "2026-12-07",
         "time": "19:15:00",
-        "url": "https://www.ticketweb.com/event/private-event-hollywood-improv-the-main-room-tickets/15084103",
-        "image": "https://i.ticketweb.com/i/00/13/67/86/03_Edp.jpg?v=3"
+        "url": "https://www.ticketweb.com/event/tonight-at-the-improv-ft-hollywood-improv-the-main-room-tickets/15089013",
+        "image": "https://s1.ticketm.net/dam/a/aa7/8d4eeca4-892c-4aa1-a2d1-f7e9032f6aa7_RECOMENDATION_16_9.jpg"
       },
       {
-        "name": "Lab Work hosted by Andy Benedetti",
+        "name": "Improv Presents: MONDERAYS with Deray Davis & more",
+        "date": "2026-12-07",
+        "time": "21:30:00",
+        "url": "https://www.ticketweb.com/event/improv-presents-monderays-with-deray-hollywood-improv-the-main-room-tickets/14435844",
+        "image": "https://s1.ticketm.net/dam/a/332/b7e2b245-267c-402a-a78f-c50f46a63332_RECOMENDATION_16_9.jpg"
+      },
+      {
+        "name": "Lab Work hosted by Andy Benedetti ft. Bailey Hardwick and more TBA",
         "date": "2026-12-08",
         "time": "17:15:00",
         "url": "https://www.ticketweb.com/event/lab-work-hosted-by-andy-hollywood-improv-the-lab-tickets/14427084",
-        "image": "https://i.ticketweb.com/i/00/13/13/61/44_Edp.jpg?v=4"
+        "image": "https://i.ticketweb.com/i/00/13/13/61/44_Edp.jpg?v=5"
       },
       {
-        "name": "Just Pull Up ft. Dulcé Sloan, Camille Waters, and more TBA",
+        "name": "Stiff Socks Live ft. Trevor Wallace, Michael Blaustein and more TBA",
         "date": "2026-12-08",
         "time": "19:30:00",
-        "url": "https://www.ticketweb.com/event/just-pull-up-ft-dulc-hollywood-improv-the-lab-tickets/14360114",
-        "image": "https://s1.ticketm.net/dam/a/c99/def9c37a-77e3-4bd1-9da5-369f62e62c99_RECOMENDATION_16_9.jpg"
+        "url": "https://www.ticketweb.com/event/stiff-socks-live-ft-trevor-hollywood-improv-the-main-room-tickets/14452044",
+        "image": "https://s1.ticketm.net/dam/a/216/c886cd5c-a794-4091-a7ea-7ccb7d709216_RECOMENDATION_16_9.jpg"
+      },
+      {
+        "name": "Just Pull Up ft. Jackie Fabulous, BT Kingsley, Dominique, Malcolm Barrett, Chico Will, Dulcé Sloan, Camille Waters, and more TBA",
+        "date": "2026-12-08",
+        "time": "19:30:00",
+        "url": "https://www.ticketweb.com/event/just-pull-up-ft-jackie-hollywood-improv-the-lab-tickets/14360114",
+        "image": "https://s1.ticketm.net/dam/a/eac/b5e8a599-9960-4af3-816d-3d98ab034eac_1513971_RECOMENDATION_16_9.jpg"
+      },
+      {
+        "name": "Liz Blanc and Friends ft. Liz Blanc and More TBA",
+        "date": "2026-12-08",
+        "time": "21:30:00",
+        "url": "https://www.ticketweb.com/event/liz-blanc-and-friends-ft-hollywood-improv-the-lab-tickets/14371714",
+        "image": "https://i.ticketweb.com/i/00/13/08/51/34_Edp.jpg?v=3"
+      },
+      {
+        "name": "Happy Hour Open Mic",
+        "date": "2026-12-09",
+        "time": "17:15:00",
+        "url": "https://www.ticketweb.com/event/happy-hour-open-mic-hollywood-improv-the-lab-tickets/14427184",
+        "image": "https://i.ticketweb.com/i/00/13/13/62/34_Edp.jpg?v=2"
+      },
+      {
+        "name": "Polly Wolly and Friends ft. Eli Leonard, Zara Mizrahi, Raye Schiller, Miki Pigeon",
+        "date": "2026-12-09",
+        "time": "20:30:00",
+        "url": "https://www.ticketweb.com/event/polly-wolly-and-friends-ft-hollywood-improv-the-lab-tickets/14414264",
+        "image": "https://i.ticketweb.com/i/00/13/12/79/54_Edp.jpg?v=8"
+      },
+      {
+        "name": "Henry Sir",
+        "date": "2026-12-10",
+        "time": "19:30:00",
+        "url": "https://www.ticketweb.com/event/henry-sir-hollywood-improv-the-lab-tickets/14066364",
+        "image": "https://i.ticketweb.com/i/00/12/79/34/44_Edp.jpg?v=11"
       }
     ]
   }
