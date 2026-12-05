@@ -1,14 +1,7 @@
 {
-  "generated": "2026-12-04T22:57:28.279Z",
+  "generated": "2026-12-05T22:33:43.153Z",
   "venues": {
     "Hollywood Palladium": [
-      {
-        "name": "Fetty Wap: Nostalgia Tour",
-        "date": "2026-12-04",
-        "time": "19:00:00",
-        "url": "https://www.ticketmaster.com/fetty-wap-nostalgia-tour-hollywood-california-12-04-2026/event/090064AB3B0AFD8F",
-        "image": "https://s1.ticketm.net/dam/a/26d/064fcb36-4986-40ee-97cd-0931e9ecc26d_RECOMENDATION_16_9.jpg"
-      },
       {
         "name": "Thundercat: Distracted AF Tour",
         "date": "2026-12-05",
@@ -57,17 +50,17 @@
         "time": "19:00:00",
         "url": "https://www.ticketmaster.com/mixed-feelings-presents-kim-petras-detour-hollywood-california-12-17-2026/event/090065371323C327",
         "image": "https://s1.ticketm.net/dam/a/523/cf7599c3-4dda-4a46-83b4-dd32d0dc8523_RECOMENDATION_16_9.jpg"
+      },
+      {
+        "name": "Beartooth: Pure Ecstasy World Tour",
+        "date": "2026-12-18",
+        "time": "17:30:00",
+        "url": "https://www.ticketmaster.com/beartooth-pure-ecstasy-world-tour-hollywood-california-12-18-2026/event/090064AB1333BE7A",
+        "image": "https://s1.ticketm.net/dam/a/aa5/5f021378-b93c-460a-b8e8-b32f1fbbeaa5_RECOMENDATION_16_9.jpg"
       }
     ],
     "El Rey Theatre": [],
     "Henry Fonda Theater": [
-      {
-        "name": "The Hellp",
-        "date": "2026-12-04",
-        "time": "20:00:00",
-        "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7PzA6",
-        "image": null
-      },
       {
         "name": "The Hellp",
         "date": "2026-12-05",
@@ -115,6 +108,13 @@
         "date": "2026-12-13",
         "time": "20:00:00",
         "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7PIap",
+        "image": null
+      },
+      {
+        "name": "f5ve",
+        "date": "2026-12-14",
+        "time": "20:00:00",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7KAx",
         "image": null
       }
     ],
@@ -266,13 +266,6 @@
     ],
     "Teragram Ballroom": [
       {
-        "name": "Pretty But Wicked Presents: Alison's Halo",
-        "date": "2026-12-04",
-        "time": "19:00:00",
-        "url": "https://www.ticketmaster.com/pretty-but-wicked-presents-alisons-halo-los-angeles-california-12-04-2026/event/09006523C656ABB3",
-        "image": "https://s1.ticketm.net/dam/e/d8f/199cdb26-ffa4-4060-b206-624194830d8f_RECOMENDATION_16_9.jpg"
-      },
-      {
         "name": "Book of Love",
         "date": "2026-12-05",
         "time": "19:00:00",
@@ -320,16 +313,16 @@
         "time": "18:30:00",
         "url": "https://www.ticketmaster.com/donovan-melero-los-angeles-california-12-15-2026/event/09006553DE06ED12",
         "image": "https://s1.ticketm.net/dam/a/0e5/71ccc1fd-9b7e-4b5e-91c8-0203a146f0e5_1575241_RECOMENDATION_16_9.jpg"
+      },
+      {
+        "name": "RAMONES X",
+        "date": "2026-12-18",
+        "time": "19:00:00",
+        "url": "https://www.ticketmaster.com/ramones-x-los-angeles-california-12-18-2026/event/090065319A8F78A8",
+        "image": "https://s1.ticketm.net/dam/e/66b/38d3b7f4-c728-4949-bddf-767dd0efc66b_RECOMENDATION_16_9.jpg"
       }
     ],
     "Alex Theatre": [
-      {
-        "name": "2026 ONEUS World Tour: Full Moon",
-        "date": "2026-12-04",
-        "time": "19:30:00",
-        "url": "https://www.ticketmaster.com/2026-oneus-world-tour-full-moon-glendale-california-12-04-2026/event/0B00651CD20276D5",
-        "image": "https://s1.ticketm.net/dam/e/6d3/324d7c68-a3dc-4fd4-b227-ddfcc6e716d3_RECOMENDATION_16_9.jpg"
-      },
       {
         "name": "World Ballet Company: The Nutcracker",
         "date": "2026-12-18",
@@ -561,16 +554,9 @@
     "Geffen Playhouse": [
       {
         "name": "Purpose - Play",
-        "date": "2026-12-04",
-        "time": "20:00:00",
-        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAv8A8",
-        "image": null
-      },
-      {
-        "name": "Purpose - Play",
         "date": "2026-12-05",
-        "time": "14:00:00",
-        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAv8A3",
+        "time": "20:00:00",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAv8Ao",
         "image": null
       },
       {
@@ -606,6 +592,20 @@
         "date": "2026-12-11",
         "time": "20:00:00",
         "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAv8A9",
+        "image": null
+      },
+      {
+        "name": "Purpose - Play",
+        "date": "2026-12-12",
+        "time": "14:00:00",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAv8Ab",
+        "image": null
+      },
+      {
+        "name": "Purpose - Play",
+        "date": "2026-12-13",
+        "time": "13:00:00",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAv8A_",
         "image": null
       }
     ],
@@ -759,13 +759,6 @@
     "Miracle Theater": [
       {
         "name": "ICEF Performing Arts Presents Disney's \"DESCENDENTS THE MUSICAL\"",
-        "date": "2026-12-04",
-        "time": "19:00:00",
-        "url": "https://www.ticketmaster.com/icef-performing-arts-presents-disneys-descendents-inglewood-california-12-04-2026/event/0B006553A0F641F8",
-        "image": null
-      },
-      {
-        "name": "ICEF Performing Arts Presents Disney's \"DESCENDENTS THE MUSICAL\"",
         "date": "2026-12-05",
         "time": "15:00:00",
         "url": "https://www.ticketmaster.com/icef-performing-arts-presents-disneys-descendents-inglewood-california-12-05-2026/event/0B006553A0F841FC",
@@ -808,24 +801,17 @@
     "Laugh Factory": [
       {
         "name": "Hollywood's Hottest 7:30PM",
-        "date": "2026-12-04",
-        "time": "19:30",
-        "url": "https://www.eventbrite.com/e/hollywoods-hottest-730pm-tickets-2002465436024",
-        "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199227978%2F3015802494368%2F1%2Foriginal.20261204-225310?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=c25edf0dc0992b0bcee00700d49d6468"
-      },
-      {
-        "name": "Friday Night All-Stars 9:45PM",
-        "date": "2026-12-04",
-        "time": "21:45",
-        "url": "https://www.eventbrite.com/e/friday-night-all-stars-945pm-tickets-2002465816161",
-        "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199038371%2F2989400506155%2F1%2Foriginal.20261202-035508?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C2000%2C1000&s=02ca89886907395154b3b4b9b58ea4cf"
-      },
-      {
-        "name": "Hollywood's Hottest 7:30PM",
         "date": "2026-12-05",
         "time": "19:30",
         "url": "https://www.eventbrite.com/e/hollywoods-hottest-730pm-tickets-2002465905428",
         "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199222170%2F2986605123498%2F1%2Foriginal.20261204-205058?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=b6d6d46f9c32311510627cc529e66622"
+      },
+      {
+        "name": "Saturday Night All-Stars 9:45PM",
+        "date": "2026-12-05",
+        "time": "21:45",
+        "url": "https://www.eventbrite.com/e/saturday-night-all-stars-945pm-tickets-2002466166208",
+        "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199222258%2F2986605123498%2F1%2Foriginal.20261204-205237?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=cc3f1cc2f9ac20a5b541257b296ba458"
       },
       {
         "name": "New Moon with Steve Furey 7:30 PM",
@@ -833,6 +819,13 @@
         "time": "19:30",
         "url": "https://www.eventbrite.com/e/new-moon-with-steve-furey-730-pm-tickets-2002171886008",
         "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199089975%2F2989400506155%2F1%2Foriginal.20261202-205955?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=78322214677607b40793a5b819d9a1cb"
+      },
+      {
+        "name": "Tehran Thursday's 9:45 PM",
+        "date": "2026-12-10",
+        "time": "21:45",
+        "url": "https://www.eventbrite.com/e/tehran-thursdays-945-pm-tickets-2002479023665",
+        "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1182604607%2F2990051982791%2F1%2Foriginal.20260420-194813?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=81a640bf33508b2badcc25712d3f8f85"
       },
       {
         "name": "Joe Dombrowski 7:00PM",
@@ -872,27 +865,6 @@
     ],
     "Hollywood Improv": [
       {
-        "name": "Tonight at the Improv ft. Iliza Shlesinger, Adam Ray, Melissa Villasenor, Ron Funches, Brian Monarch, Leah Knauer and Very Special Guests",
-        "date": "2026-12-04",
-        "time": "19:30:00",
-        "url": "https://www.ticketweb.com/event/tonight-at-the-improv-ft-hollywood-improv-the-main-room-tickets/15054713",
-        "image": "https://s1.ticketm.net/dam/a/8d6/a01d8edf-195c-4361-b3ce-7836d62f08d6_RECOMENDATION_16_9.jpg"
-      },
-      {
-        "name": "Tonight at the Improv ft. Jeff Ross, Alex Edelman, Frankie Quinones, Orny Adams, Brent Morin, Dan Mintz, Sarah Tiana, Sara Weinshenk, John Hastings and more TBA",
-        "date": "2026-12-04",
-        "time": "21:30:00",
-        "url": "https://www.ticketweb.com/event/tonight-at-the-improv-ft-hollywood-improv-the-main-room-tickets/15067963",
-        "image": "https://s1.ticketm.net/dam/a/630/fe6f6e73-403c-42c2-9ae8-689ad32e5630_RECOMENDATION_16_9.jpg"
-      },
-      {
-        "name": "Jay Washington and Friends ft. Brittany Ross, Ahmed Al-Kadri, Taquita Love, Chaz Carter, Auguste Derose-Jones",
-        "date": "2026-12-04",
-        "time": "21:45:00",
-        "url": "https://www.ticketweb.com/event/jay-washington-and-friends-ft-hollywood-improv-the-lab-tickets/15054063",
-        "image": "https://i.ticketweb.com/i/00/13/65/11/63_Edp.jpg?v=3"
-      },
-      {
         "name": "Tonight at the Improv ft. Cristela Alonzo, Jay Mohr, Preacher Lawson, Rick Glassman, Jimmy Dore, Moshe Kasher, Frazer Smith and more TBA",
         "date": "2026-12-05",
         "time": "19:00:00",
@@ -900,7 +872,7 @@
         "image": "https://s1.ticketm.net/dam/a/032/9b9b4e28-ea74-43e5-bf77-12b1ae0f2032_RECOMENDATION_16_9.jpg"
       },
       {
-        "name": "Tonight at the Lab ft. Saul Trujillo, Nick Smith, Alice Wetterlund, Jonny Loquasto, Torio Van Grol, Tom Fox, Cid Williams and more TBA",
+        "name": "Tonight at the Lab ft. Saul Trujillo, Nick Smith, Alice Wetterlund, Jonny Loquasto, Torio Van Grol, Ketra Long, Tom Fox, Cid Williams and more TBA",
         "date": "2026-12-05",
         "time": "19:30:00",
         "url": "https://www.ticketweb.com/event/tonight-at-the-lab-ft-hollywood-improv-the-lab-tickets/14430094",
@@ -928,10 +900,10 @@
         "image": "https://s1.ticketm.net/dam/a/aa7/8d4eeca4-892c-4aa1-a2d1-f7e9032f6aa7_RECOMENDATION_16_9.jpg"
       },
       {
-        "name": "Improv Presents: MONDERAYS with Deray Davis & more",
+        "name": "Improv Presents: MONDERAYS with Vana, Brett Riley, Black Ron, Damon Williams, Deray Davis, G Thang & more",
         "date": "2026-12-07",
         "time": "21:30:00",
-        "url": "https://www.ticketweb.com/event/improv-presents-monderays-with-deray-hollywood-improv-the-main-room-tickets/14435844",
+        "url": "https://www.ticketweb.com/event/improv-presents-monderays-with-vana-hollywood-improv-the-main-room-tickets/14435844",
         "image": "https://s1.ticketm.net/dam/a/332/b7e2b245-267c-402a-a78f-c50f46a63332_RECOMENDATION_16_9.jpg"
       },
       {
@@ -956,6 +928,13 @@
         "image": "https://s1.ticketm.net/dam/a/eac/b5e8a599-9960-4af3-816d-3d98ab034eac_1513971_RECOMENDATION_16_9.jpg"
       },
       {
+        "name": "Mark Hayes & Friends ft. Nikki Glaser, Jack Whitehall, Trevor Wallace, Craig Robinson, Earthquake, Craig Conant, Mark Hayes and more TBA",
+        "date": "2026-12-08",
+        "time": "21:30:00",
+        "url": "https://www.ticketweb.com/event/mark-hayes-friends-ft-hollywood-improv-the-main-room-tickets/14445944",
+        "image": "https://s1.ticketm.net/dam/a/aa7/8d4eeca4-892c-4aa1-a2d1-f7e9032f6aa7_RECOMENDATION_16_9.jpg"
+      },
+      {
         "name": "Liz Blanc and Friends ft. Liz Blanc and More TBA",
         "date": "2026-12-08",
         "time": "21:30:00",
@@ -970,6 +949,13 @@
         "image": "https://i.ticketweb.com/i/00/13/13/62/34_Edp.jpg?v=2"
       },
       {
+        "name": "*Just added Anthony Jeselnik* Comedy Crush ft. Nikki Glaser, Iliza Shlesinger, Ron Funches, Justine Marino & Avery Pearson - 2 year Crush-ivrsary",
+        "date": "2026-12-09",
+        "time": "19:30:00",
+        "url": "https://www.ticketweb.com/event/just-added-anthony-jeselnik-comedy-hollywood-improv-the-main-room-tickets/14247844",
+        "image": "https://s1.ticketm.net/dam/a/70c/b1cd8654-1d03-464a-9d82-eec4adf7270c_RECOMENDATION_16_9.jpg"
+      },
+      {
         "name": "Polly Wolly and Friends ft. Eli Leonard, Zara Mizrahi, Raye Schiller, Miki Pigeon",
         "date": "2026-12-09",
         "time": "20:30:00",
@@ -982,6 +968,13 @@
         "time": "19:30:00",
         "url": "https://www.ticketweb.com/event/henry-sir-hollywood-improv-the-lab-tickets/14066364",
         "image": "https://i.ticketweb.com/i/00/12/79/34/44_Edp.jpg?v=11"
+      },
+      {
+        "name": "Erin Cholakian",
+        "date": "2026-12-10",
+        "time": "21:30:00",
+        "url": "https://www.ticketweb.com/event/erin-cholakian-hollywood-improv-the-lab-tickets/14427284",
+        "image": "https://i.ticketweb.com/i/00/13/13/65/24_Edp.jpg?v=3"
       }
     ]
   }
