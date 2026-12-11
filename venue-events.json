@@ -1,14 +1,7 @@
 {
-  "generated": "2026-12-10T06:02:03.494Z",
+  "generated": "2026-12-11T07:53:42.931Z",
   "venues": {
     "Hollywood Palladium": [
-      {
-        "name": "Stoney 10th Anniversary - Live at The Palladium",
-        "date": "2026-12-09",
-        "time": "19:00:00",
-        "url": "https://www.ticketmaster.com/stoney-10th-anniversary-live-at-the-hollywood-california-12-09-2026/event/0900656BA1B1A1B6",
-        "image": "https://s1.ticketm.net/dam/a/344/89b3ad2c-d696-4f4d-a29b-9918588cd344_RECOMENDATION_16_9.jpg"
-      },
       {
         "name": "BASSRUSH presents Virtual Riot & Blanke - Far From Home Tour",
         "date": "2026-12-11",
@@ -57,17 +50,17 @@
         "time": "19:00:00",
         "url": "https://www.ticketmaster.com/earl-sweatshirt-mike-home-on-the-hollywood-california-12-19-2026/event/09006466BA1DF6D7",
         "image": "https://s1.ticketm.net/dam/a/469/f6db8121-664a-4972-9853-b1eb4d318469_RECOMENDATION_16_9.jpg"
+      },
+      {
+        "name": "Azyr",
+        "date": "2027-01-02",
+        "time": "20:00:00",
+        "url": "https://www.ticketmaster.com/azyr-hollywood-california-01-02-2027/event/090065523DBF1F9B",
+        "image": "https://s1.ticketm.net/dam/a/e67/55b943ec-efcc-4fa1-a7f5-810e1c8b9e67_RECOMENDATION_16_9.jpg"
       }
     ],
     "El Rey Theatre": [],
     "Henry Fonda Theater": [
-      {
-        "name": "Frost Children - Ages 18+",
-        "date": "2026-12-10",
-        "time": "21:00:00",
-        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZYee",
-        "image": "https://s1.ticketm.net/dam/a/47c/42056f93-6a2e-47ff-b63a-61ee2398547c_RECOMENDATION_16_9.jpg"
-      },
       {
         "name": "Frost Children - Ages 18+",
         "date": "2026-12-11",
@@ -116,6 +109,13 @@
         "time": "20:00:00",
         "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7t0f",
         "image": "https://s1.ticketm.net/dam/a/0bc/8160dfe2-3a9d-489a-8c36-b3e901e450bc_RECOMENDATION_16_9.jpg"
+      },
+      {
+        "name": "Doc Meets World",
+        "date": "2027-02-02",
+        "time": "20:00:00",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAU-e",
+        "image": null
       }
     ],
     "Avalon Hollywood": [
@@ -235,13 +235,6 @@
       }
     ],
     "Peacock Theater": [
-      {
-        "name": "The Game Awards",
-        "date": "2026-12-10",
-        "time": "16:30:00",
-        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAv_p4",
-        "image": null
-      },
       {
         "name": "Armenian Music Awards",
         "date": "2026-12-13",
@@ -554,13 +547,6 @@
     "Geffen Playhouse": [
       {
         "name": "Purpose - Play",
-        "date": "2026-12-10",
-        "time": "19:30:00",
-        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAv8Ap",
-        "image": null
-      },
-      {
-        "name": "Purpose - Play",
         "date": "2026-12-11",
         "time": "20:00:00",
         "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAv8A9",
@@ -606,6 +592,13 @@
         "date": "2027-02-10",
         "time": "19:30:00",
         "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7J6rk",
+        "image": null
+      },
+      {
+        "name": "Liberation",
+        "date": "2027-02-11",
+        "time": "19:30:00",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7J6ro",
         "image": null
       }
     ],
@@ -800,13 +793,6 @@
     ],
     "Laugh Factory": [
       {
-        "name": "New Moon with Steve Furey 7:30 PM",
-        "date": "2026-12-09",
-        "time": "19:30",
-        "url": "https://www.eventbrite.com/e/new-moon-with-steve-furey-730-pm-tickets-2002171886008",
-        "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199089975%2F2989400506155%2F1%2Foriginal.20261202-205955?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=78322214677607b40793a5b819d9a1cb"
-      },
-      {
         "name": "Toxic Thursday's 9:45 PM",
         "date": "2026-12-10",
         "time": "21:45",
@@ -842,6 +828,13 @@
         "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1182604607%2F2990051982791%2F1%2Foriginal.20260420-194813?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=81a640bf33508b2badcc25712d3f8f85"
       },
       {
+        "name": "Monday All-Star Comedy 8:00PM",
+        "date": "2026-12-21",
+        "time": "20:00",
+        "url": "https://www.eventbrite.com/e/monday-all-star-comedy-800pm-tickets-2002480141007",
+        "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195983354%2F2990051982791%2F1%2Foriginal.20261017-000404?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=628e452c2169a4710d7f14ac5bef02fe"
+      },
+      {
         "name": "Friday Night All-Stars 7:30PM",
         "date": "2027-02-19",
         "time": "19:30",
@@ -865,39 +858,11 @@
     ],
     "Hollywood Improv": [
       {
-        "name": "Happy Hour Open Mic",
-        "date": "2026-12-09",
-        "time": "17:15:00",
-        "url": "https://www.ticketweb.com/event/happy-hour-open-mic-hollywood-improv-the-lab-tickets/14427184",
-        "image": "https://i.ticketweb.com/i/00/13/13/62/34_Edp.jpg?v=2"
-      },
-      {
-        "name": "*JUST ADDED SUPRISE SPECIAL GUEST* Comedy Crush ft. Nikki Glaser, Iliza Shlesinger, Ron Funches, Justine Marino & Avery Pearson - 2 year Crush-ivrsary",
-        "date": "2026-12-09",
-        "time": "19:30:00",
-        "url": "https://www.ticketweb.com/event/just-added-suprise-special-guest-hollywood-improv-the-main-room-tickets/14247844",
-        "image": "https://s1.ticketm.net/dam/a/aa7/8d4eeca4-892c-4aa1-a2d1-f7e9032f6aa7_RECOMENDATION_16_9.jpg"
-      },
-      {
-        "name": "Polly Wolly and Friends ft. Eli Leonard, Zara Mizrahi, Raye Schiller, Miki Pigeon",
-        "date": "2026-12-09",
-        "time": "20:30:00",
-        "url": "https://www.ticketweb.com/event/polly-wolly-and-friends-ft-hollywood-improv-the-lab-tickets/14414264",
-        "image": "https://i.ticketweb.com/i/00/13/12/79/54_Edp.jpg?v=9"
-      },
-      {
-        "name": "Matt Friend ft. Brian Monarch and More TBA",
-        "date": "2026-12-09",
-        "time": "21:30:00",
-        "url": "https://www.ticketweb.com/event/matt-friend-ft-brian-monarch-hollywood-improv-the-main-room-tickets/14435804",
-        "image": "https://i.ticketweb.com/i/00/13/14/24/74_Edp.jpg?v=12"
-      },
-      {
         "name": "Ray Lau ft. Audrey Stewart, Aaron Monte",
         "date": "2026-12-10",
         "time": "19:30:00",
         "url": "https://www.ticketweb.com/event/ray-lau-ft-audrey-stewart-hollywood-improv-the-main-room-tickets/14285774",
-        "image": "https://i.ticketweb.com/i/00/13/00/11/24_Edp.jpg?v=12"
+        "image": "https://i.ticketweb.com/i/00/13/00/11/24_Edp.jpg?v=19"
       },
       {
         "name": "Henry Sir ft. Dave Merheje, Mike Falzone, Blair Socci",
@@ -911,7 +876,7 @@
         "date": "2026-12-10",
         "time": "21:30:00",
         "url": "https://www.ticketweb.com/event/ray-lau-ft-macey-isaacs-hollywood-improv-the-main-room-tickets/14285784",
-        "image": "https://i.ticketweb.com/i/00/13/00/11/34_Edp.jpg?v=15"
+        "image": "https://i.ticketweb.com/i/00/13/00/11/34_Edp.jpg?v=17"
       },
       {
         "name": "Erin Cholakian ft. Anastasia Jacques, Grace Bahler, and More TBA",
@@ -963,11 +928,39 @@
         "image": "https://s1.ticketm.net/dam/a/253/e03b01e0-2f00-4b0e-be33-7c89a92f3253_RECOMENDATION_16_9.jpg"
       },
       {
-        "name": "Tonight at the Improv ft. Nikki Glaser, Shapel Lacey, Donnell Rawlings, Kirk Fox, Erica Rhodes, Asif Ali, Gary Cannon and More TBA",
+        "name": "Undiscovered Genius ft. Josh Edelman, Jeffrey Reyes, Frank Castillo, Kelly Farmer, Dante Gonzales Abreu, Ian Michael, Kelly Ryan, Scott Manke & more TBA!",
+        "date": "2026-12-12",
+        "time": "21:45:00",
+        "url": "https://www.ticketweb.com/event/undiscovered-genius-ft-josh-edelman-hollywood-improv-the-lab-tickets/14429884",
+        "image": "https://i.ticketweb.com/i/00/13/13/87/64_Edp.jpg?v=5"
+      },
+      {
+        "name": "Tonight at the Improv ft. Nikki Glaser, Shapel Lacey, Donnell Rawlings, Moshe Kasher, Kirk Fox, Erica Rhodes, Asif Ali, Gary Cannon and More TBA",
         "date": "2026-12-13",
         "time": "19:00:00",
         "url": "https://www.ticketweb.com/event/tonight-at-the-improv-ft-hollywood-improv-the-main-room-tickets/15086603",
         "image": "https://s1.ticketm.net/dam/a/aa7/8d4eeca4-892c-4aa1-a2d1-f7e9032f6aa7_RECOMENDATION_16_9.jpg"
+      },
+      {
+        "name": "Ron Funches: Funchadelic ft. Babs Gray, Joey Cerone, Gabe Dinger",
+        "date": "2026-12-13",
+        "time": "19:00:00",
+        "url": "https://www.ticketweb.com/event/ron-funches-funchadelic-ft-babs-hollywood-improv-the-lab-tickets/14967873",
+        "image": "https://s1.ticketm.net/dam/a/ca0/1f5b6d32-ff79-4568-be1b-08ae5b1e4ca0_RECOMENDATION_16_9.jpg"
+      },
+      {
+        "name": "Jess Hopkins & Friends ft. Jess Hopkins, Nikki Glaser, Andrew Santino, Anthony Jeselnik, Adam Ray, Craig Robinson, Pat Regan and more TBA",
+        "date": "2026-12-14",
+        "time": "19:15:00",
+        "url": "https://www.ticketweb.com/event/jess-hopkins-friends-ft-hollywood-improv-the-main-room-tickets/14384644",
+        "image": "https://s1.ticketm.net/dam/a/aa7/8d4eeca4-892c-4aa1-a2d1-f7e9032f6aa7_RECOMENDATION_16_9.jpg"
+      },
+      {
+        "name": "Improv Presents: MONDERAYS with Deray Davis & more",
+        "date": "2026-12-14",
+        "time": "21:30:00",
+        "url": "https://www.ticketweb.com/event/improv-presents-monderays-with-deray-hollywood-improv-the-main-room-tickets/14435864",
+        "image": "https://s1.ticketm.net/dam/a/332/b7e2b245-267c-402a-a78f-c50f46a63332_RECOMENDATION_16_9.jpg"
       }
     ]
   }
