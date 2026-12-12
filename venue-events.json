@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T07:53:42.931Z",
+  "generated": "2026-12-12T07:58:56.577Z",
   "venues": {
     "Hollywood Palladium": [
       {
@@ -62,13 +62,6 @@
     "El Rey Theatre": [],
     "Henry Fonda Theater": [
       {
-        "name": "Frost Children - Ages 18+",
-        "date": "2026-12-11",
-        "time": "21:00:00",
-        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZsav",
-        "image": "https://s1.ticketm.net/dam/a/47c/42056f93-6a2e-47ff-b63a-61ee2398547c_RECOMENDATION_16_9.jpg"
-      },
-      {
         "name": "feeble little horse",
         "date": "2026-12-12",
         "time": "21:00:00",
@@ -116,6 +109,13 @@
         "time": "20:00:00",
         "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAU-e",
         "image": null
+      },
+      {
+        "name": "AJ McLean",
+        "date": "2027-02-04",
+        "time": "20:00:00",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7Pz-E",
+        "image": "https://s1.ticketm.net/dam/a/6b5/840992b1-69c9-4339-9643-227101ea36b5_RECOMENDATION_16_9.jpg"
       }
     ],
     "Avalon Hollywood": [
@@ -124,7 +124,7 @@
         "date": "2026-12-11",
         "time": "22:30:00",
         "url": "https://www.ticketweb.com/event/flashback-a-2010s-edm-tribute-avalon-hollywood-tickets/15059163",
-        "image": "https://i.ticketweb.com/i/00/13/65/69/73_Edp.jpg?v=4"
+        "image": "https://i.ticketweb.com/i/00/13/65/69/73_Edp.jpg?v=6"
       },
       {
         "name": "Electrik Seoul: K-pop x EDM",
@@ -220,18 +220,18 @@
         "image": "https://s1.ticketm.net/dam/a/015/c72a0edc-9716-48f0-8e6d-ad1d599b4015_RECOMENDATION_16_9.jpg"
       },
       {
+        "name": "Abbie Gamboa",
+        "date": "2027-02-17",
+        "time": "19:00:00",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAMb-",
+        "image": null
+      },
+      {
         "name": "Noga Erez",
         "date": "2027-03-12",
         "time": "20:00:00",
         "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAoFP",
         "image": null
-      },
-      {
-        "name": "Ying Yang Twins",
-        "date": "2027-03-19",
-        "time": "20:00:00",
-        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7z4s",
-        "image": "https://s1.ticketm.net/dam/a/286/1f991465-fde2-4831-a190-3c8f71ea7286_1743971_RECOMENDATION_16_9.jpg"
       }
     ],
     "Peacock Theater": [
@@ -258,13 +258,6 @@
       }
     ],
     "Teragram Ballroom": [
-      {
-        "name": "LPR Presents: Labiahead - California Tour 2026 ",
-        "date": "2026-12-10",
-        "time": "19:00:00",
-        "url": "https://www.ticketmaster.com/lpr-presents-labiahead-california-tour-2026-los-angeles-california-12-10-2026/event/09006528F419E915",
-        "image": "https://s1.ticketm.net/dam/e/d02/13d23969-9513-422e-94ae-94f5d2f0cd02_RECOMENDATION_16_9.jpg"
-      },
       {
         "name": "RAMONES X",
         "date": "2026-12-11",
@@ -313,6 +306,13 @@
         "time": "22:00:00",
         "url": "https://www.ticketmaster.com/dance-yourself-clean-los-angeles-california-12-31-2026/event/09006556FEAF98C9",
         "image": "https://s1.ticketm.net/dam/a/931/434c8d00-6980-454e-88d6-ecbb3ed34931_1509121_RECOMENDATION_16_9.jpg"
+      },
+      {
+        "name": "Anna Von Hausswolff: Iconoclasts Tour",
+        "date": "2027-01-07",
+        "time": "19:00:00",
+        "url": "https://www.ticketmaster.com/anna-von-hausswolff-iconoclasts-tour-los-angeles-california-01-07-2027/event/0900632FD01B2B89",
+        "image": "https://s1.ticketm.net/dam/e/e93/a0f43ff7-3e44-421d-8470-8f0dcf3e8e93_RECOMENDATION_16_9.jpg"
       }
     ],
     "Alex Theatre": [
@@ -388,6 +388,13 @@
         "time": "20:00:00",
         "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7A7U",
         "image": "https://s1.ticketm.net/dam/a/ecb/5856f849-d144-490e-891e-a3fcd6508ecb_627671_RECOMENDATION_16_9.jpg"
+      },
+      {
+        "name": "Taemin",
+        "date": "2027-04-24",
+        "time": "20:00:00",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzjk",
+        "image": "https://s1.ticketm.net/dam/a/b9b/1bd2e95e-97b2-4db2-b9b2-36c86761cb9b_RECOMENDATION_16_9.jpg"
       }
     ],
     "Orpheum Theatre": [
@@ -547,13 +554,6 @@
     "Geffen Playhouse": [
       {
         "name": "Purpose - Play",
-        "date": "2026-12-11",
-        "time": "20:00:00",
-        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAv8A9",
-        "image": null
-      },
-      {
-        "name": "Purpose - Play",
         "date": "2026-12-12",
         "time": "14:00:00",
         "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAv8Ab",
@@ -599,6 +599,13 @@
         "date": "2027-02-11",
         "time": "19:30:00",
         "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7J6ro",
+        "image": null
+      },
+      {
+        "name": "Liberation",
+        "date": "2027-02-12",
+        "time": "20:00:00",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7J6Od",
         "image": null
       }
     ],
@@ -730,13 +737,6 @@
     "Beverly O'Neill Theater": [],
     "Levitt Pavilion": [
       {
-        "name": "Holiday Community Arts Workshop #1",
-        "date": "2026-12-11",
-        "time": "16:00",
-        "url": "https://www.eventbrite.com/e/holiday-community-arts-workshop-1-tickets-2005561727114",
-        "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198818315%2F405366306269%2F1%2Foriginal.20261128-061402?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.515&fp-y=0.021&s=a73e8c26da2797c9dce3bcbde0cc8c73"
-      },
-      {
         "name": "Holiday Community Arts Workshop #2",
         "date": "2026-12-15",
         "time": "16:00",
@@ -747,7 +747,22 @@
     "Bootleg Theater": [],
     "Coronet Theater": [],
     "Ivar Theatre": [],
-    "Dynasty Typewriter At The Hayworth": [],
+    "Dynasty Typewriter At The Hayworth": [
+      {
+        "name": "Sarah Silverman - Under 18 must be accompanied by parent or guardian",
+        "date": "2026-12-22",
+        "time": "19:00:00",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAkay",
+        "image": "https://s1.ticketm.net/dam/a/f51/3fa6a666-7d94-4856-b745-5cbb1dfbbf51_RECOMENDATION_16_9.jpg"
+      },
+      {
+        "name": "Sarah Silverman - Under 18 must be accompanied by parent or guardian",
+        "date": "2026-12-23",
+        "time": "19:00:00",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAk1v",
+        "image": "https://s1.ticketm.net/dam/a/f51/3fa6a666-7d94-4856-b745-5cbb1dfbbf51_RECOMENDATION_16_9.jpg"
+      }
+    ],
     "Bob Baker Marionette Theater": [],
     "Miracle Theater": [
       {
@@ -777,13 +792,6 @@
     "Upright Citizens Brigade": [],
     "The Comedy Store": [
       {
-        "name": "Adam Ray Presents: Santa's Last Ride - Ages 21+",
-        "date": "2026-12-11",
-        "time": "20:00:00",
-        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAUOt",
-        "image": "https://s1.ticketm.net/dam/a/8d6/a01d8edf-195c-4361-b3ce-7836d62f08d6_RECOMENDATION_16_9.jpg"
-      },
-      {
         "name": "Anniewood & Friends",
         "date": "2026-12-15",
         "time": "20:00:00",
@@ -793,25 +801,18 @@
     ],
     "Laugh Factory": [
       {
-        "name": "Toxic Thursday's 9:45 PM",
-        "date": "2026-12-10",
-        "time": "21:45",
-        "url": "https://www.eventbrite.com/e/toxic-thursdays-945-pm-tickets-2002479023665",
-        "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199364923%2F2989400506155%2F1%2Foriginal.20261207-213246?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=23200e8a0987f77c943af979b6eb2959"
-      },
-      {
-        "name": "Joe Dombrowski 7:00PM",
-        "date": "2026-12-11",
-        "time": "19:00",
-        "url": "https://www.eventbrite.com/e/joe-dombrowski-700pm-tickets-2002092510594",
-        "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199455321%2F2989400506155%2F1%2Foriginal.20261209-021616?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=e987928a010729f6f841bc9eb65fae14"
-      },
-      {
         "name": "Festival of Fools 8:00PM",
         "date": "2026-12-14",
         "time": "20:00",
         "url": "https://www.eventbrite.com/e/festival-of-fools-800pm-tickets-2002479985542",
         "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199519892%2F3015802494368%2F1%2Foriginal.20261210-001252?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=f7dde2f662ef73866571aab59bc49d71"
+      },
+      {
+        "name": "Rubee Tuesdays 7:45pm",
+        "date": "2026-12-15",
+        "time": "19:45",
+        "url": "https://www.eventbrite.com/e/rubee-tuesdays-745pm-tickets-2002481668576",
+        "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199518758%2F3009370122762%2F1%2Foriginal.20261209-235349?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=3c9cb51e9ac07b19c0530d7e890dc632"
       },
       {
         "name": "Ray Lau",
@@ -833,6 +834,13 @@
         "time": "20:00",
         "url": "https://www.eventbrite.com/e/monday-all-star-comedy-800pm-tickets-2002480141007",
         "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195983354%2F2990051982791%2F1%2Foriginal.20261017-000404?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=628e452c2169a4710d7f14ac5bef02fe"
+      },
+      {
+        "name": "Spotlight Specials 8:00PM",
+        "date": "2026-12-28",
+        "time": "20:00",
+        "url": "https://www.eventbrite.com/e/spotlight-specials-800pm-tickets-2002480322550",
+        "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196721499%2F2990051982791%2F1%2Foriginal.20261027-210757?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=cb282f6c072a3bdb1ef20788b26e1b39"
       },
       {
         "name": "Friday Night All-Stars 7:30PM",
@@ -858,34 +866,6 @@
     ],
     "Hollywood Improv": [
       {
-        "name": "Ray Lau ft. Audrey Stewart, Aaron Monte",
-        "date": "2026-12-10",
-        "time": "19:30:00",
-        "url": "https://www.ticketweb.com/event/ray-lau-ft-audrey-stewart-hollywood-improv-the-main-room-tickets/14285774",
-        "image": "https://i.ticketweb.com/i/00/13/00/11/24_Edp.jpg?v=19"
-      },
-      {
-        "name": "Henry Sir ft. Dave Merheje, Mike Falzone, Blair Socci",
-        "date": "2026-12-10",
-        "time": "19:30:00",
-        "url": "https://www.ticketweb.com/event/henry-sir-ft-dave-merheje-hollywood-improv-the-lab-tickets/14066364",
-        "image": "https://i.ticketweb.com/i/00/12/79/34/44_Edp.jpg?v=12"
-      },
-      {
-        "name": "Ray Lau ft. Macey Isaacs, Noah Copfer",
-        "date": "2026-12-10",
-        "time": "21:30:00",
-        "url": "https://www.ticketweb.com/event/ray-lau-ft-macey-isaacs-hollywood-improv-the-main-room-tickets/14285784",
-        "image": "https://i.ticketweb.com/i/00/13/00/11/34_Edp.jpg?v=17"
-      },
-      {
-        "name": "Erin Cholakian ft. Anastasia Jacques, Grace Bahler, and More TBA",
-        "date": "2026-12-10",
-        "time": "21:30:00",
-        "url": "https://www.ticketweb.com/event/erin-cholakian-ft-anastasia-jacques-hollywood-improv-the-lab-tickets/14427284",
-        "image": "https://i.ticketweb.com/i/00/13/13/65/24_Edp.jpg?v=4"
-      },
-      {
         "name": "Deon Cole: Does This Work?",
         "date": "2026-12-11",
         "time": "19:30:00",
@@ -893,11 +873,11 @@
         "image": "https://s1.ticketm.net/dam/a/253/da895717-c4cd-40dd-9dd4-7130e750f253_RECOMENDATION_16_9.jpg"
       },
       {
-        "name": "Comedy Grind ft. Quincy Weekley, Mark Gonzales, Jim Gallagher, Elyssa Phillips, Nishy Acsell, Mike Muratore, Willie Krisztal, Amanda Cohen, Remy Kessineer, Rob DaRocha and More TBA",
+        "name": "Comedy Grind ft. Quincy Weekley, Mark Gonzales, Karen Haber, Jim Gallagher, Elyssa Phillips, Nishy Acsell, Mike Muratore, Willie Krisztal, Amanda Cohen, Remy Kessineer, Rob DaRocha and More TBA",
         "date": "2026-12-11",
         "time": "21:30:00",
         "url": "https://www.ticketweb.com/event/comedy-grind-ft-quincy-weekley-hollywood-improv-the-lab-tickets/14279184",
-        "image": "https://i.ticketweb.com/i/00/12/99/44/44_Edp.jpg?v=7"
+        "image": "https://i.ticketweb.com/i/00/12/99/44/44_Edp.jpg?v=8"
       },
       {
         "name": "Helping Families Thrive ft. Nikki Glaser, Kevin Nealon, Rick Glassman, Malik B, Charles Greaves and more TBA",
@@ -949,6 +929,13 @@
         "image": "https://s1.ticketm.net/dam/a/ca0/1f5b6d32-ff79-4568-be1b-08ae5b1e4ca0_RECOMENDATION_16_9.jpg"
       },
       {
+        "name": "Funny Mill ft. Biniam Bizuneh, Radu Bondar, Chris Keene, Rishi Arya, Zeo Niu, Brian Wiora, Becca Beberaggi, Katie Witteman, Granville Davis",
+        "date": "2026-12-13",
+        "time": "21:00:00",
+        "url": "https://www.ticketweb.com/event/funny-mill-ft-biniam-bizuneh-hollywood-improv-the-lab-tickets/14384614",
+        "image": "https://i.ticketweb.com/i/00/13/10/05/44_Edp.jpg?v=3"
+      },
+      {
         "name": "Jess Hopkins & Friends ft. Jess Hopkins, Nikki Glaser, Andrew Santino, Anthony Jeselnik, Adam Ray, Craig Robinson, Pat Regan and more TBA",
         "date": "2026-12-14",
         "time": "19:15:00",
@@ -956,11 +943,32 @@
         "image": "https://s1.ticketm.net/dam/a/aa7/8d4eeca4-892c-4aa1-a2d1-f7e9032f6aa7_RECOMENDATION_16_9.jpg"
       },
       {
-        "name": "Improv Presents: MONDERAYS with Deray Davis & more",
+        "name": "Mermaid Comedy Hour 11th Anniversary Show ft. Valerie Tosi, Kari Assad, Crystal Marie, Beth Stelling, Von Decarlo, Maddy Kelly, Christine Little, Zoe Zakson",
+        "date": "2026-12-14",
+        "time": "19:30:00",
+        "url": "https://www.ticketweb.com/event/mermaid-comedy-hour-11th-anniversary-hollywood-improv-the-lab-tickets/14343494",
+        "image": "https://s1.ticketm.net/dam/a/f09/383ac4be-5cc9-498b-83e1-5ecc560cbf09_RECOMENDATION_16_9.jpg"
+      },
+      {
+        "name": "Improv Presents: MONDERAYS with Deray Davis & more ft. DeRay Davis, G Thang, Jugo, Ray Lipowski, T Barb, London Brown and More TBA",
         "date": "2026-12-14",
         "time": "21:30:00",
         "url": "https://www.ticketweb.com/event/improv-presents-monderays-with-deray-hollywood-improv-the-main-room-tickets/14435864",
         "image": "https://s1.ticketm.net/dam/a/332/b7e2b245-267c-402a-a78f-c50f46a63332_RECOMENDATION_16_9.jpg"
+      },
+      {
+        "name": "Tonight at the Improv ft. Sebastian Maniscalco, Nikki Glaser, Ray Romano, Jay Leno, Brian Monarch, Heather Pasternak, and Very Special Guests",
+        "date": "2026-12-15",
+        "time": "19:30:00",
+        "url": "https://www.ticketweb.com/event/tonight-at-the-improv-ft-hollywood-improv-the-main-room-tickets/14390444",
+        "image": "https://s1.ticketm.net/dam/a/29b/8c605a75-a663-42a6-9e7f-4ce814d6c29b_RECOMENDATION_16_9.jpg"
+      },
+      {
+        "name": "Amir K Headlines The Improv",
+        "date": "2026-12-16",
+        "time": "19:30:00",
+        "url": "https://www.ticketweb.com/event/amir-k-headlines-the-improv-hollywood-improv-the-main-room-tickets/14287044",
+        "image": "https://s1.ticketm.net/dam/a/ec6/afc9d927-edfa-499d-9bf2-02257f9b4ec6_890431_RECOMENDATION_16_9.jpg"
       }
     ]
   }
