@@ -1,14 +1,7 @@
 {
-  "generated": "2026-12-12T07:58:56.577Z",
+  "generated": "2026-12-13T06:10:45.952Z",
   "venues": {
     "Hollywood Palladium": [
-      {
-        "name": "BASSRUSH presents Virtual Riot & Blanke - Far From Home Tour",
-        "date": "2026-12-11",
-        "time": "20:00:00",
-        "url": "https://www.ticketmaster.com/bassrush-presents-virtual-riot-blanke-far-hollywood-california-12-11-2026/event/090064D6B46E7E1D",
-        "image": "https://s1.ticketm.net/dam/a/6bf/d029e880-324b-4138-9150-7331553f06bf_1488761_RECOMENDATION_16_9.jpg"
-      },
       {
         "name": "R&B ONLY LIVE - Los Angeles, CA",
         "date": "2026-12-12",
@@ -57,17 +50,17 @@
         "time": "20:00:00",
         "url": "https://www.ticketmaster.com/azyr-hollywood-california-01-02-2027/event/090065523DBF1F9B",
         "image": "https://s1.ticketm.net/dam/a/e67/55b943ec-efcc-4fa1-a7f5-810e1c8b9e67_RECOMENDATION_16_9.jpg"
+      },
+      {
+        "name": "HIERO DAY L.A. 2027",
+        "date": "2027-01-03",
+        "time": "18:00:00",
+        "url": "https://www.ticketmaster.com/hiero-day-la-2027-hollywood-california-01-03-2027/event/090064A946777FF1",
+        "image": "https://s1.ticketm.net/dam/a/8b9/02aca183-1855-44d9-b7a8-f8a54a1a68b9_RECOMENDATION_16_9.jpg"
       }
     ],
     "El Rey Theatre": [],
     "Henry Fonda Theater": [
-      {
-        "name": "feeble little horse",
-        "date": "2026-12-12",
-        "time": "21:00:00",
-        "url": "https://www.ticketmaster.com/event/Z7r9jZ1A70U7z",
-        "image": "https://s1.ticketm.net/dam/a/fa8/902cb130-c971-442b-ad82-38c6f7cd9fa8_RECOMENDATION_16_9.jpg"
-      },
       {
         "name": "Tiny Habits w/ Marie Dresselhuis",
         "date": "2026-12-13",
@@ -116,16 +109,16 @@
         "time": "20:00:00",
         "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7Pz-E",
         "image": "https://s1.ticketm.net/dam/a/6b5/840992b1-69c9-4339-9643-227101ea36b5_RECOMENDATION_16_9.jpg"
+      },
+      {
+        "name": "The High Kings",
+        "date": "2027-02-18",
+        "time": "21:00:00",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7e-7",
+        "image": "https://s1.ticketm.net/dam/a/04b/c02f98b1-f3fa-4c4b-af85-5aa498f1704b_393341_RECOMENDATION_16_9.jpg"
       }
     ],
     "Avalon Hollywood": [
-      {
-        "name": "Flashback: A 2010s EDM Tribute Party",
-        "date": "2026-12-11",
-        "time": "22:30:00",
-        "url": "https://www.ticketweb.com/event/flashback-a-2010s-edm-tribute-avalon-hollywood-tickets/15059163",
-        "image": "https://i.ticketweb.com/i/00/13/65/69/73_Edp.jpg?v=6"
-      },
       {
         "name": "Electrik Seoul: K-pop x EDM",
         "date": "2026-12-12",
@@ -174,6 +167,13 @@
         "time": "22:00:00",
         "url": "https://www.ticketweb.com/event/tokimonsta-avalon-hollywood-tickets/14375384",
         "image": "https://s1.ticketm.net/dam/a/10f/39d2532f-1936-42e5-8fa1-1c1d0c54e10f_RECOMENDATION_16_9.jpg"
+      },
+      {
+        "name": "Markus Schulz",
+        "date": "2027-01-02",
+        "time": "22:00:00",
+        "url": "https://www.ticketweb.com/event/markus-schulz-avalon-hollywood-tickets/14375394",
+        "image": "https://s1.ticketm.net/dam/a/44d/22f6a5c9-c2d2-46f9-9d3f-4ec8e3b3844d_89601_RECOMENDATION_16_9.jpg"
       }
     ],
     "The Novo": [
@@ -259,13 +259,6 @@
     ],
     "Teragram Ballroom": [
       {
-        "name": "RAMONES X",
-        "date": "2026-12-11",
-        "time": "19:00:00",
-        "url": "https://www.ticketmaster.com/ramones-x-los-angeles-california-12-11-2026/event/09006514C41DACF1",
-        "image": "https://s1.ticketm.net/dam/e/d6e/23204558-0624-4713-9971-7afecb360d6e_RECOMENDATION_16_9.jpg"
-      },
-      {
         "name": "Brooklyn Vegan Presents: Swervedriver - raise at 35",
         "date": "2026-12-12",
         "time": "19:00:00",
@@ -313,6 +306,13 @@
         "time": "19:00:00",
         "url": "https://www.ticketmaster.com/anna-von-hausswolff-iconoclasts-tour-los-angeles-california-01-07-2027/event/0900632FD01B2B89",
         "image": "https://s1.ticketm.net/dam/e/e93/a0f43ff7-3e44-421d-8470-8f0dcf3e8e93_RECOMENDATION_16_9.jpg"
+      },
+      {
+        "name": "Gimme Gimme Disco",
+        "date": "2027-01-09",
+        "time": "22:00:00",
+        "url": "https://www.ticketmaster.com/gimme-gimme-disco-los-angeles-california-01-09-2027/event/09006566EFF3AECE",
+        "image": "https://s1.ticketm.net/dam/e/303/7c8a0e8f-1f0d-43ae-b1ae-ee6c32465303_RECOMENDATION_16_9.jpg"
       }
     ],
     "Alex Theatre": [
@@ -354,13 +354,6 @@
     ],
     "Kirk Douglas Theatre": [],
     "Shrine Auditorium": [
-      {
-        "name": "Red Bull Home Ground World Finals 2026",
-        "date": "2026-12-12",
-        "time": "13:30:00",
-        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAeduk",
-        "image": null
-      },
       {
         "name": "Red Bull Home Ground World Finals 2026",
         "date": "2026-12-13",
@@ -554,13 +547,6 @@
     "Geffen Playhouse": [
       {
         "name": "Purpose - Play",
-        "date": "2026-12-12",
-        "time": "14:00:00",
-        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAv8Ab",
-        "image": null
-      },
-      {
-        "name": "Purpose - Play",
         "date": "2026-12-13",
         "time": "13:00:00",
         "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAv8A_",
@@ -606,6 +592,13 @@
         "date": "2027-02-12",
         "time": "20:00:00",
         "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7J6Od",
+        "image": null
+      },
+      {
+        "name": "Liberation",
+        "date": "2027-02-13",
+        "time": "20:00:00",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7J6OZ",
         "image": null
       }
     ],
@@ -866,20 +859,6 @@
     ],
     "Hollywood Improv": [
       {
-        "name": "Deon Cole: Does This Work?",
-        "date": "2026-12-11",
-        "time": "19:30:00",
-        "url": "https://www.ticketweb.com/event/deon-cole-does-this-work-hollywood-improv-the-lab-tickets/14411204",
-        "image": "https://s1.ticketm.net/dam/a/253/da895717-c4cd-40dd-9dd4-7130e750f253_RECOMENDATION_16_9.jpg"
-      },
-      {
-        "name": "Comedy Grind ft. Quincy Weekley, Mark Gonzales, Karen Haber, Jim Gallagher, Elyssa Phillips, Nishy Acsell, Mike Muratore, Willie Krisztal, Amanda Cohen, Remy Kessineer, Rob DaRocha and More TBA",
-        "date": "2026-12-11",
-        "time": "21:30:00",
-        "url": "https://www.ticketweb.com/event/comedy-grind-ft-quincy-weekley-hollywood-improv-the-lab-tickets/14279184",
-        "image": "https://i.ticketweb.com/i/00/12/99/44/44_Edp.jpg?v=8"
-      },
-      {
         "name": "Helping Families Thrive ft. Nikki Glaser, Kevin Nealon, Rick Glassman, Malik B, Charles Greaves and more TBA",
         "date": "2026-12-12",
         "time": "16:00:00",
@@ -955,6 +934,20 @@
         "time": "21:30:00",
         "url": "https://www.ticketweb.com/event/improv-presents-monderays-with-deray-hollywood-improv-the-main-room-tickets/14435864",
         "image": "https://s1.ticketm.net/dam/a/332/b7e2b245-267c-402a-a78f-c50f46a63332_RECOMENDATION_16_9.jpg"
+      },
+      {
+        "name": "Deon Cole: Does This Work?",
+        "date": "2026-12-14",
+        "time": "21:30:00",
+        "url": "https://www.ticketweb.com/event/deon-cole-does-this-work-hollywood-improv-the-lab-tickets/14411334",
+        "image": "https://s1.ticketm.net/dam/a/253/da895717-c4cd-40dd-9dd4-7130e750f253_RECOMENDATION_16_9.jpg"
+      },
+      {
+        "name": "Lab Work hosted by Andy Benedetti",
+        "date": "2026-12-15",
+        "time": "17:15:00",
+        "url": "https://www.ticketweb.com/event/lab-work-hosted-by-andy-hollywood-improv-the-lab-tickets/14427054",
+        "image": "https://i.ticketweb.com/i/00/13/13/61/54_Edp.jpg?v=4"
       },
       {
         "name": "Tonight at the Improv ft. Sebastian Maniscalco, Nikki Glaser, Ray Romano, Jay Leno, Brian Monarch, Heather Pasternak, and Very Special Guests",
