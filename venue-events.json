@@ -1,14 +1,7 @@
 {
-  "generated": "2026-12-16T07:36:04.686Z",
+  "generated": "2026-12-16T22:51:19.340Z",
   "venues": {
     "Hollywood Palladium": [
-      {
-        "name": "Trippie Redd - The Non-disclosure Agreement Tour",
-        "date": "2026-12-15",
-        "time": "19:00:00",
-        "url": "https://www.ticketmaster.com/trippie-redd-the-nondisclosure-agreement-tour-hollywood-california-12-15-2026/event/090065303EFFBE81",
-        "image": "https://s1.ticketm.net/dam/a/f79/c44c3f4b-390c-47c3-901c-525346cb5f79_RECOMENDATION_16_9.jpg"
-      },
       {
         "name": "Mixed Feelings Presents - Kim Petras: De-Tour",
         "date": "2026-12-17",
@@ -57,6 +50,13 @@
         "time": "20:00:00",
         "url": "https://www.ticketmaster.com/cid-hollywood-california-01-09-2027/event/0900653032FDAFBF",
         "image": "https://s1.ticketm.net/dam/a/e39/c18197c8-f6b5-4cbb-88e2-121dc293de39_RECOMENDATION_16_9.jpg"
+      },
+      {
+        "name": "fakemink: a Terrible Beauty. - The Tour. part 2 ",
+        "date": "2027-01-19",
+        "time": "19:00:00",
+        "url": "https://www.ticketmaster.com/fakemink-a-terrible-beauty-the-tour-hollywood-california-01-19-2027/event/09006513D701D1D2",
+        "image": "https://s1.ticketm.net/dam/a/979/7f842d94-48ac-47cb-bc6c-a6f81b9c8979_RECOMENDATION_16_9.jpg"
       }
     ],
     "El Rey Theatre": [],
@@ -252,13 +252,6 @@
     ],
     "Teragram Ballroom": [
       {
-        "name": "Donovan Melero",
-        "date": "2026-12-15",
-        "time": "18:30:00",
-        "url": "https://www.ticketmaster.com/donovan-melero-los-angeles-california-12-15-2026/event/09006553DE06ED12",
-        "image": "https://s1.ticketm.net/dam/a/0e5/71ccc1fd-9b7e-4b5e-91c8-0203a146f0e5_1575241_RECOMENDATION_16_9.jpg"
-      },
-      {
         "name": "RAMONES X",
         "date": "2026-12-18",
         "time": "19:00:00",
@@ -306,6 +299,13 @@
         "time": "19:00:00",
         "url": "https://www.ticketmaster.com/rin-dearest-diary-tour-los-angeles-california-01-17-2027/event/09006571B86B9730",
         "image": "https://s1.ticketm.net/dam/e/9f5/f4a83efd-3c65-41d8-b456-dc45d89fc9f5_RECOMENDATION_16_9.jpg"
+      },
+      {
+        "name": "Blisspop Presents: Hot In Herre: 2000s Dance Party",
+        "date": "2027-01-22",
+        "time": "20:00:00",
+        "url": "https://www.ticketmaster.com/blisspop-presents-hot-in-herre-2000s-los-angeles-california-01-22-2027/event/0900655BB942C0FA",
+        "image": "https://s1.ticketm.net/dam/e/713/43f73147-05e3-494c-9393-2370517b1713_RECOMENDATION_16_9.jpg"
       }
     ],
     "Alex Theatre": [
@@ -374,9 +374,23 @@
         "time": "20:00:00",
         "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzjk",
         "image": "https://s1.ticketm.net/dam/a/b9b/1bd2e95e-97b2-4db2-b9b2-36c86761cb9b_RECOMENDATION_16_9.jpg"
+      },
+      {
+        "name": "Tinashe",
+        "date": "2027-05-16",
+        "time": "19:00:00",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkkqM",
+        "image": "https://s1.ticketm.net/dam/a/432/d97c1a95-e4ff-43dd-abfc-da4735be1432_RECOMENDATION_16_9.jpg"
       }
     ],
     "Orpheum Theatre": [
+      {
+        "name": "Madoka Magica -Walpurgisnacht: Rising- U.S. Premiere",
+        "date": "2027-01-09",
+        "time": "18:00:00",
+        "url": "https://www.ticketmaster.com/madoka-magica-walpurgisnacht-rising-us-premiere-los-angeles-california-01-09-2027/event/0900659073C82C1F",
+        "image": null
+      },
       {
         "name": "Andrea Gibson's Love Letter From The Afterlife",
         "date": "2027-02-04",
@@ -424,13 +438,6 @@
         "date": "2027-03-12",
         "time": "20:00:00",
         "url": "https://www.ticketmaster.com/two-nights-with-they-might-be-los-angeles-california-03-12-2027/event/09006559CA1B8519",
-        "image": "https://s1.ticketm.net/dam/a/00d/6773c392-9fbc-4702-a25b-aa645fdd000d_RECOMENDATION_16_9.jpg"
-      },
-      {
-        "name": "TWO NIGHTS WITH THEY MIGHT BE GIANTS",
-        "date": "2027-03-13",
-        "time": "20:00:00",
-        "url": "https://www.ticketmaster.com/two-nights-with-they-might-be-los-angeles-california-03-13-2027/event/09006559CA208525",
         "image": "https://s1.ticketm.net/dam/a/00d/6773c392-9fbc-4702-a25b-aa645fdd000d_RECOMENDATION_16_9.jpg"
       }
     ],
@@ -765,13 +772,6 @@
     "The Comedy Store": [],
     "Laugh Factory": [
       {
-        "name": "Rubee Tuesdays 7:45pm",
-        "date": "2026-12-15",
-        "time": "19:45",
-        "url": "https://www.eventbrite.com/e/rubee-tuesdays-745pm-tickets-2002481668576",
-        "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199801236%2F2989400506155%2F1%2Foriginal.20261215-011214?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=c84b309f5ebaf71dfb397dfcad7063a6"
-      },
-      {
         "name": "Ray Lau",
         "date": "2026-12-16",
         "time": "20:00:00",
@@ -807,6 +807,13 @@
         "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196721499%2F2990051982791%2F1%2Foriginal.20261027-210757?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=cb282f6c072a3bdb1ef20788b26e1b39"
       },
       {
+        "name": "Rubee Tuesdays 7:45pm",
+        "date": "2026-12-29",
+        "time": "19:45",
+        "url": "https://www.eventbrite.com/e/rubee-tuesdays-745pm-tickets-2002481941392",
+        "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1173156473%2F2986605123498%2F1%2Foriginal.20251217-200747?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=4d1d7b2ada1d6281149234c1585d9b46"
+      },
+      {
         "name": "Friday Night All-Stars 7:30PM",
         "date": "2027-02-19",
         "time": "19:30",
@@ -830,27 +837,6 @@
     ],
     "Hollywood Improv": [
       {
-        "name": "Lab Work hosted by Andy Benedetti ft. Sam Salem, Clay Newman, Mike Lamar, Arijana Ramic, Rachel Bonnetta",
-        "date": "2026-12-15",
-        "time": "17:15:00",
-        "url": "https://www.ticketweb.com/event/lab-work-hosted-by-andy-hollywood-improv-the-lab-tickets/14427054",
-        "image": "https://i.ticketweb.com/i/00/13/13/61/54_Edp.jpg?v=6"
-      },
-      {
-        "name": "Tonight at the Improv ft. Sebastian Maniscalco, Nikki Glaser, Ray Romano, Jay Leno, Brian Monarch, Heather Pasternak, and Very Special Guests",
-        "date": "2026-12-15",
-        "time": "19:30:00",
-        "url": "https://www.ticketweb.com/event/tonight-at-the-improv-ft-hollywood-improv-the-main-room-tickets/14390444",
-        "image": "https://s1.ticketm.net/dam/a/29b/8c605a75-a663-42a6-9e7f-4ce814d6c29b_RECOMENDATION_16_9.jpg"
-      },
-      {
-        "name": "John Campanelli & Special Guests ft. John Campanelli, Jennie Mintz, Kyle Tomlin, Mary Harris, Aimee Alvarez, Yammo the Yeen, and More TBA",
-        "date": "2026-12-15",
-        "time": "19:30:00",
-        "url": "https://www.ticketweb.com/event/john-campanelli-special-guests-hollywood-improv-the-lab-tickets/15010773",
-        "image": "https://i.ticketweb.com/i/00/13/61/24/93_Edp.jpg?v=10"
-      },
-      {
         "name": "Happy Hour Open Mic",
         "date": "2026-12-16",
         "time": "17:15:00",
@@ -858,7 +844,7 @@
         "image": "https://i.ticketweb.com/i/00/13/13/62/44_Edp.jpg?v=2"
       },
       {
-        "name": "Amir K Headlines The Improv",
+        "name": "Amir K Headlines The Improv ft. Noah Copfer, Mark Hayes, Oliver Polak",
         "date": "2026-12-16",
         "time": "19:30:00",
         "url": "https://www.ticketweb.com/event/amir-k-headlines-the-improv-hollywood-improv-the-main-room-tickets/14287044",
@@ -872,7 +858,7 @@
         "image": "https://s1.ticketm.net/dam/a/253/da895717-c4cd-40dd-9dd4-7130e750f253_RECOMENDATION_16_9.jpg"
       },
       {
-        "name": "Tonight at the Improv ft. Nikki Glaser, Sheng Wang, Rick Ingraham, Jason Cheny, Willie Simon, Nikki Bon and more TBA",
+        "name": "Tonight at the Improv ft. Nikki Glaser, Sheng Wang, Fahim Anwar, Rick Ingraham, Jason Cheny, Willie Simon, Nikki Bon and more TBA",
         "date": "2026-12-16",
         "time": "21:30:00",
         "url": "https://www.ticketweb.com/event/tonight-at-the-improv-ft-hollywood-improv-the-main-room-tickets/15089103",
@@ -907,7 +893,7 @@
         "image": "https://s1.ticketm.net/dam/a/aa7/8d4eeca4-892c-4aa1-a2d1-f7e9032f6aa7_RECOMENDATION_16_9.jpg"
       },
       {
-        "name": "Tonight at the Improv ft. Nikki Glaser, Iliza Shlesinger, Donnell Rawlings, Esther Povitsky, Brian Monarch, Greg Wilson and Very Special Guests",
+        "name": "Tonight at the Improv ft. Nikki Glaser, Jeff Ross, Donnell Rawlings, Esther Povitsky, Brian Monarch, Greg Wilson and Very Special Guests",
         "date": "2026-12-18",
         "time": "19:30:00",
         "url": "https://www.ticketweb.com/event/tonight-at-the-improv-ft-hollywood-improv-the-main-room-tickets/15054723",
@@ -940,6 +926,27 @@
         "time": "19:00:00",
         "url": "https://www.ticketweb.com/event/tonight-at-the-improv-ft-hollywood-improv-the-main-room-tickets/14454644",
         "image": "https://s1.ticketm.net/dam/a/ec6/afc9d927-edfa-499d-9bf2-02257f9b4ec6_890431_RECOMENDATION_16_9.jpg"
+      },
+      {
+        "name": "Tonight at the Lab ft. Ramsey Badawi, Zack Chapaloni, Arijana Ramic, Ellen Harrold, Jenny Johnson, Julian Fernandez, and More TBA",
+        "date": "2026-12-19",
+        "time": "19:30:00",
+        "url": "https://www.ticketweb.com/event/tonight-at-the-lab-ft-hollywood-improv-the-lab-tickets/14430114",
+        "image": "https://i.ticketweb.com/i/00/13/13/90/74_Edp.jpg?v=4"
+      },
+      {
+        "name": "Tonight at the Improv ft. Harland Williams, Jessie \"Jetski\" Johnson, Jay Larson, Lara Beitz, Mark Ellis, Justine Marino and more TBA",
+        "date": "2026-12-19",
+        "time": "21:30:00",
+        "url": "https://www.ticketweb.com/event/tonight-at-the-improv-ft-hollywood-improv-the-main-room-tickets/14454654",
+        "image": "https://s1.ticketm.net/dam/a/520/b928a572-dbf2-43f3-b1a0-b73330456520_1020271_RECOMENDATION_16_9.jpg"
+      },
+      {
+        "name": "Deon Cole: Does This Work?",
+        "date": "2026-12-19",
+        "time": "21:45:00",
+        "url": "https://www.ticketweb.com/event/deon-cole-does-this-work-hollywood-improv-the-lab-tickets/14411274",
+        "image": "https://s1.ticketm.net/dam/a/253/da895717-c4cd-40dd-9dd4-7130e750f253_RECOMENDATION_16_9.jpg"
       }
     ]
   }
