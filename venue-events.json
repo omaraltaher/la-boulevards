@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T22:51:19.340Z",
+  "generated": "2026-12-17T20:13:51.615Z",
   "venues": {
     "Hollywood Palladium": [
       {
@@ -254,7 +254,7 @@
       {
         "name": "RAMONES X",
         "date": "2026-12-18",
-        "time": "19:00:00",
+        "time": "19:30:00",
         "url": "https://www.ticketmaster.com/ramones-x-los-angeles-california-12-18-2026/event/090065319A8F78A8",
         "image": "https://s1.ticketm.net/dam/e/66b/38d3b7f4-c728-4949-bddf-767dd0efc66b_RECOMENDATION_16_9.jpg"
       },
@@ -752,18 +752,18 @@
     "Bob Baker Marionette Theater": [],
     "Miracle Theater": [
       {
-        "name": "Elliott Brothers' COMEDY BLOCK PARTY Hosted by Chris Spencer",
-        "date": "2026-12-16",
-        "time": "20:30:00",
-        "url": "https://www.ticketmaster.com/elliott-brothers-comedy-block-party-hosted-inglewood-california-12-16-2026/event/0B006572B7757843",
-        "image": "https://s1.ticketm.net/dam/e/9b4/5a39a302-5865-442e-9975-6ea403dca9b4_RECOMENDATION_16_9.jpg"
-      },
-      {
         "name": "Cult Classics Cinema Presents FRIDAY AFTER NEXT",
         "date": "2026-12-23",
         "time": "21:00:00",
         "url": "https://www.ticketmaster.com/cult-classics-cinema-presents-friday-after-inglewood-california-12-23-2026/event/0B006582DB423B94",
         "image": "https://s1.ticketm.net/dam/e/7cc/56350f91-a365-42e8-8272-3c598b93d7cc_RECOMENDATION_16_9.jpg"
+      },
+      {
+        "name": "Elliott Brothers' COMEDY BLOCK PARTY Hosted by Chris Spencer",
+        "date": "2027-01-20",
+        "time": "20:30:00",
+        "url": "https://www.ticketmaster.com/elliott-brothers-comedy-block-party-hosted-inglewood-california-01-20-2027/event/0B006591A5BB3175",
+        "image": "https://s1.ticketm.net/dam/e/f88/30025bdc-da70-43fc-96d5-0adaf1a39f88_RECOMENDATION_16_9.jpg"
       }
     ],
     "Barnsdall Gallery Theatre": [],
@@ -772,18 +772,11 @@
     "The Comedy Store": [],
     "Laugh Factory": [
       {
-        "name": "Ray Lau",
-        "date": "2026-12-16",
-        "time": "20:00:00",
-        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7_qb",
-        "image": null
-      },
-      {
         "name": "Toxic Thursday's 9:45 PM",
         "date": "2026-12-17",
         "time": "21:45",
         "url": "https://www.eventbrite.com/e/toxic-thursdays-945-pm-tickets-2002479092872",
-        "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1182604607%2F2990051982791%2F1%2Foriginal.20260420-194813?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=81a640bf33508b2badcc25712d3f8f85"
+        "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199938942%2F2989400506155%2F1%2Foriginal.20261216-232015?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=6684d204f5ac0606da0602ac3fb51e52"
       },
       {
         "name": "Monday All-Star Comedy 8:00PM",
@@ -837,34 +830,6 @@
     ],
     "Hollywood Improv": [
       {
-        "name": "Happy Hour Open Mic",
-        "date": "2026-12-16",
-        "time": "17:15:00",
-        "url": "https://www.ticketweb.com/event/happy-hour-open-mic-hollywood-improv-the-lab-tickets/14427164",
-        "image": "https://i.ticketweb.com/i/00/13/13/62/44_Edp.jpg?v=2"
-      },
-      {
-        "name": "Amir K Headlines The Improv ft. Noah Copfer, Mark Hayes, Oliver Polak",
-        "date": "2026-12-16",
-        "time": "19:30:00",
-        "url": "https://www.ticketweb.com/event/amir-k-headlines-the-improv-hollywood-improv-the-main-room-tickets/14287044",
-        "image": "https://s1.ticketm.net/dam/a/ec6/afc9d927-edfa-499d-9bf2-02257f9b4ec6_890431_RECOMENDATION_16_9.jpg"
-      },
-      {
-        "name": "Deon Cole: Does This Work?",
-        "date": "2026-12-16",
-        "time": "20:30:00",
-        "url": "https://www.ticketweb.com/event/deon-cole-does-this-work-hollywood-improv-the-lab-tickets/14411264",
-        "image": "https://s1.ticketm.net/dam/a/253/da895717-c4cd-40dd-9dd4-7130e750f253_RECOMENDATION_16_9.jpg"
-      },
-      {
-        "name": "Tonight at the Improv ft. Nikki Glaser, Sheng Wang, Fahim Anwar, Rick Ingraham, Jason Cheny, Willie Simon, Nikki Bon and more TBA",
-        "date": "2026-12-16",
-        "time": "21:30:00",
-        "url": "https://www.ticketweb.com/event/tonight-at-the-improv-ft-hollywood-improv-the-main-room-tickets/15089103",
-        "image": "https://s1.ticketm.net/dam/a/aa7/8d4eeca4-892c-4aa1-a2d1-f7e9032f6aa7_RECOMENDATION_16_9.jpg"
-      },
-      {
         "name": "Ian Bagg ft. John Wynn",
         "date": "2026-12-17",
         "time": "19:30:00",
@@ -900,11 +865,11 @@
         "image": "https://s1.ticketm.net/dam/a/aa7/8d4eeca4-892c-4aa1-a2d1-f7e9032f6aa7_RECOMENDATION_16_9.jpg"
       },
       {
-        "name": "Horror Nerd ft. Samantha Hale, Adam Schwartz, Sergio Novoa, Jenna Bleeker, Nick Steiner, Christina Leonard, Angela Dirksen, Sabrina E, Madeleine Lemay, Claire Luisa, Demi York",
+        "name": "Horror Nerd ft. Samantha Hale, Adam Schwartz, Sergio Novoa, Jenna Bleeker, Nick Steiner, Angela Dirksen, Sabrina E, Madeleine Lemay, Claire Luisa, Demi York, Elia Verduzco, David Jay",
         "date": "2026-12-18",
         "time": "19:30:00",
         "url": "https://www.ticketweb.com/event/horror-nerd-ft-samantha-hale-hollywood-improv-the-lab-tickets/14287814",
-        "image": "https://i.ticketweb.com/i/00/13/00/31/84_Edp.jpg?v=6"
+        "image": "https://i.ticketweb.com/i/00/13/00/31/84_Edp.jpg?v=7"
       },
       {
         "name": "Tonight at the Improv ft. Nikki Glaser, Amir K, Greg Fitzsimmons, Dustin Nickerson, Lachlan Patterson, Grant Cotter, and More TBA",
@@ -928,11 +893,11 @@
         "image": "https://s1.ticketm.net/dam/a/ec6/afc9d927-edfa-499d-9bf2-02257f9b4ec6_890431_RECOMENDATION_16_9.jpg"
       },
       {
-        "name": "Tonight at the Lab ft. Ramsey Badawi, Zack Chapaloni, Arijana Ramic, Ellen Harrold, Jenny Johnson, Julian Fernandez, and More TBA",
+        "name": "Tonight at the Lab ft. Ramsey Badawi, Zack Chapaloni, Arijana Ramic, Ellen Harrold, Jenny Johnson, Arzo Dotson, Julian Fernandez, and More TBA",
         "date": "2026-12-19",
         "time": "19:30:00",
         "url": "https://www.ticketweb.com/event/tonight-at-the-lab-ft-hollywood-improv-the-lab-tickets/14430114",
-        "image": "https://i.ticketweb.com/i/00/13/13/90/74_Edp.jpg?v=4"
+        "image": "https://i.ticketweb.com/i/00/13/13/90/74_Edp.jpg?v=6"
       },
       {
         "name": "Tonight at the Improv ft. Harland Williams, Jessie \"Jetski\" Johnson, Jay Larson, Lara Beitz, Mark Ellis, Justine Marino and more TBA",
@@ -947,6 +912,34 @@
         "time": "21:45:00",
         "url": "https://www.ticketweb.com/event/deon-cole-does-this-work-hollywood-improv-the-lab-tickets/14411274",
         "image": "https://s1.ticketm.net/dam/a/253/da895717-c4cd-40dd-9dd4-7130e750f253_RECOMENDATION_16_9.jpg"
+      },
+      {
+        "name": "Tonight at the Improv ft. Nikki Glaser, Kevin Nealon, Ian Fidance, Loni Love, Dan Levy, Kelly Ryan and more TBA",
+        "date": "2026-12-20",
+        "time": "19:00:00",
+        "url": "https://www.ticketweb.com/event/tonight-at-the-improv-ft-hollywood-improv-the-main-room-tickets/15080743",
+        "image": "https://s1.ticketm.net/dam/a/aa7/8d4eeca4-892c-4aa1-a2d1-f7e9032f6aa7_RECOMENDATION_16_9.jpg"
+      },
+      {
+        "name": "Never Ending Comedy with Devyn Perry and Avry Ross ft. Jamie Acevedo, Peter Murphy, Dan Levy, Steven Marcus Releford, Justin Herman, Sweet Dalai Lama, Greg Hoffman, David Jackson, Karen Haber!",
+        "date": "2026-12-20",
+        "time": "19:00:00",
+        "url": "https://www.ticketweb.com/event/never-ending-comedy-with-devyn-hollywood-improv-the-lab-tickets/14317354",
+        "image": "https://s1.ticketm.net/dam/a/b8e/4d787d0d-9a7d-4eb5-94a2-1abd4f39db8e_RECOMENDATION_16_9.jpg"
+      },
+      {
+        "name": "Deon Cole: Does This Work?",
+        "date": "2026-12-20",
+        "time": "21:00:00",
+        "url": "https://www.ticketweb.com/event/deon-cole-does-this-work-hollywood-improv-the-lab-tickets/14411214",
+        "image": "https://s1.ticketm.net/dam/a/253/da895717-c4cd-40dd-9dd4-7130e750f253_RECOMENDATION_16_9.jpg"
+      },
+      {
+        "name": "Tonight at the Improv ft. Nikki Glaser, Anthony Jeselnik, Jay Leno, Kira Soltanovich, Brian Monarch, Leah Knauer, and Very Special Guests",
+        "date": "2026-12-21",
+        "time": "19:15:00",
+        "url": "https://www.ticketweb.com/event/tonight-at-the-improv-ft-hollywood-improv-the-main-room-tickets/14430074",
+        "image": "https://s1.ticketm.net/dam/a/aa7/8d4eeca4-892c-4aa1-a2d1-f7e9032f6aa7_RECOMENDATION_16_9.jpg"
       }
     ]
   }
