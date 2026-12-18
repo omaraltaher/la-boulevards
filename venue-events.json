@@ -1,14 +1,7 @@
 {
-  "generated": "2026-12-17T20:13:51.615Z",
+  "generated": "2026-12-18T20:16:22.607Z",
   "venues": {
     "Hollywood Palladium": [
-      {
-        "name": "Mixed Feelings Presents - Kim Petras: De-Tour",
-        "date": "2026-12-17",
-        "time": "19:00:00",
-        "url": "https://www.ticketmaster.com/mixed-feelings-presents-kim-petras-detour-hollywood-california-12-17-2026/event/090065371323C327",
-        "image": "https://s1.ticketm.net/dam/a/523/cf7599c3-4dda-4a46-83b4-dd32d0dc8523_RECOMENDATION_16_9.jpg"
-      },
       {
         "name": "Beartooth: Pure Ecstasy World Tour",
         "date": "2026-12-18",
@@ -56,6 +49,13 @@
         "date": "2027-01-19",
         "time": "19:00:00",
         "url": "https://www.ticketmaster.com/fakemink-a-terrible-beauty-the-tour-hollywood-california-01-19-2027/event/09006513D701D1D2",
+        "image": "https://s1.ticketm.net/dam/a/979/7f842d94-48ac-47cb-bc6c-a6f81b9c8979_RECOMENDATION_16_9.jpg"
+      },
+      {
+        "name": "fakemink: a Terrible Beauty. - The Tour. part 2 ",
+        "date": "2027-01-20",
+        "time": "19:00:00",
+        "url": "https://www.ticketmaster.com/fakemink-a-terrible-beauty-the-tour-hollywood-california-01-20-2027/event/0900651978D425F7",
         "image": "https://s1.ticketm.net/dam/a/979/7f842d94-48ac-47cb-bc6c-a6f81b9c8979_RECOMENDATION_16_9.jpg"
       }
     ],
@@ -131,7 +131,7 @@
         "date": "2026-12-19",
         "time": "22:00:00",
         "url": "https://www.ticketweb.com/event/fish56octagon-avalon-hollywood-tickets/14377954",
-        "image": "https://i.ticketweb.com/i/00/13/09/36/74_Edp.jpg?v=8"
+        "image": "https://i.ticketweb.com/i/00/13/09/36/74_Edp.jpg?v=9"
       },
       {
         "name": "Trivecta",
@@ -203,7 +203,7 @@
         "date": "2027-01-13",
         "time": "20:00:00",
         "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA64e",
-        "image": null
+        "image": "https://s1.ticketm.net/dam/a/a7a/9ce790fc-3fb3-41ea-953b-7f6840da7a7a_RECOMENDATION_16_9.jpg"
       },
       {
         "name": "Song Dongye - \"Take Another Moment\" World Tour",
@@ -235,13 +235,6 @@
       }
     ],
     "Peacock Theater": [
-      {
-        "name": "Cece Winans",
-        "date": "2026-12-17",
-        "time": "19:00:00",
-        "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7JFjS",
-        "image": "https://s1.ticketm.net/dam/a/327/8fad4fb6-48d4-432c-9e9b-59a2ea470327_RECOMENDATION_16_9.jpg"
-      },
       {
         "name": "Love Actually in Concert",
         "date": "2026-12-18",
@@ -359,7 +352,7 @@
         "date": "2027-02-04",
         "time": "19:30:00",
         "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAVFO",
-        "image": null
+        "image": "https://s1.ticketm.net/dam/a/ee6/b5d2d65c-4d4d-4353-aa70-e6b15409cee6_RECOMENDATION_16_9.jpg"
       },
       {
         "name": "Distant Worlds: Music from Final Fantasy",
@@ -759,6 +752,13 @@
         "image": "https://s1.ticketm.net/dam/e/7cc/56350f91-a365-42e8-8272-3c598b93d7cc_RECOMENDATION_16_9.jpg"
       },
       {
+        "name": "Cult Classics Cinema presents: DREAMGIRLS ",
+        "date": "2027-01-17",
+        "time": "19:00:00",
+        "url": "https://www.ticketmaster.com/cult-classics-cinema-presents-dreamgirls-inglewood-california-01-17-2027/event/0B006591B4703931",
+        "image": "https://s1.ticketm.net/dam/e/3a4/91b9a3db-8119-4a0d-936d-294d462083a4_RECOMENDATION_16_9.jpg"
+      },
+      {
         "name": "Elliott Brothers' COMEDY BLOCK PARTY Hosted by Chris Spencer",
         "date": "2027-01-20",
         "time": "20:30:00",
@@ -772,18 +772,11 @@
     "The Comedy Store": [],
     "Laugh Factory": [
       {
-        "name": "Toxic Thursday's 9:45 PM",
-        "date": "2026-12-17",
-        "time": "21:45",
-        "url": "https://www.eventbrite.com/e/toxic-thursdays-945-pm-tickets-2002479092872",
-        "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199938942%2F2989400506155%2F1%2Foriginal.20261216-232015?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=6684d204f5ac0606da0602ac3fb51e52"
-      },
-      {
         "name": "Monday All-Star Comedy 8:00PM",
         "date": "2026-12-21",
         "time": "20:00",
         "url": "https://www.eventbrite.com/e/monday-all-star-comedy-800pm-tickets-2002480141007",
-        "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195983354%2F2990051982791%2F1%2Foriginal.20261017-000404?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=628e452c2169a4710d7f14ac5bef02fe"
+        "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199999286%2F2989400506155%2F1%2Foriginal.20261217-212418?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=9869fc2e2640f26b9c7c0c78cf9feee8"
       },
       {
         "name": "Rubee Tuesdays 7:45pm",
@@ -791,6 +784,13 @@
         "time": "19:45",
         "url": "https://www.eventbrite.com/e/rubee-tuesdays-745pm-tickets-2002481803981",
         "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1173156473%2F2986605123498%2F1%2Foriginal.20251217-200747?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=4d1d7b2ada1d6281149234c1585d9b46"
+      },
+      {
+        "name": "Tuesday All-Star Comedy 10:00PM",
+        "date": "2026-12-22",
+        "time": "22:00",
+        "url": "https://www.eventbrite.com/e/tuesday-all-star-comedy-1000pm-tickets-2002596440863",
+        "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195983359%2F2990051982791%2F1%2Foriginal.20261017-000407?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=695914c2a0ec4423294e2ded31836d9b"
       },
       {
         "name": "Spotlight Specials 8:00PM",
@@ -830,34 +830,6 @@
     ],
     "Hollywood Improv": [
       {
-        "name": "Ian Bagg ft. John Wynn",
-        "date": "2026-12-17",
-        "time": "19:30:00",
-        "url": "https://www.ticketweb.com/event/ian-bagg-ft-john-wynn-hollywood-improv-the-main-room-tickets/14410014",
-        "image": "https://s1.ticketm.net/dam/a/554/749b612f-0474-4ca7-89dc-0ec429c3d554_RECOMENDATION_16_9.jpg"
-      },
-      {
-        "name": "Deon Cole: Does This Work?",
-        "date": "2026-12-17",
-        "time": "19:30:00",
-        "url": "https://www.ticketweb.com/event/deon-cole-does-this-work-hollywood-improv-the-lab-tickets/15113413",
-        "image": "https://s1.ticketm.net/dam/a/253/da895717-c4cd-40dd-9dd4-7130e750f253_RECOMENDATION_16_9.jpg"
-      },
-      {
-        "name": "Comedy Mayhem ft. Joel Kim Booster, Dana Eagle, Jonathan Kite, Pardis Parker, Andre Kelley and more TBA",
-        "date": "2026-12-17",
-        "time": "21:30:00",
-        "url": "https://www.ticketweb.com/event/comedy-mayhem-ft-joel-kim-hollywood-improv-the-lab-tickets/14374034",
-        "image": "https://s1.ticketm.net/dam/a/8dc/8dc028fe-86e3-406d-888b-f0213de3b8dc_RECOMENDATION_16_9.jpg"
-      },
-      {
-        "name": "Tonight at the Improv ft. Nikki Glaser, Kevin Nealon, Amir K, Dustin Nickerson, Denny Love, Saul Trujillo, Matt Marx and more TBA",
-        "date": "2026-12-17",
-        "time": "21:45:00",
-        "url": "https://www.ticketweb.com/event/tonight-at-the-improv-ft-hollywood-improv-the-main-room-tickets/15113063",
-        "image": "https://s1.ticketm.net/dam/a/aa7/8d4eeca4-892c-4aa1-a2d1-f7e9032f6aa7_RECOMENDATION_16_9.jpg"
-      },
-      {
         "name": "Tonight at the Improv ft. Nikki Glaser, Jeff Ross, Donnell Rawlings, Esther Povitsky, Brian Monarch, Greg Wilson and Very Special Guests",
         "date": "2026-12-18",
         "time": "19:30:00",
@@ -872,7 +844,7 @@
         "image": "https://i.ticketweb.com/i/00/13/00/31/84_Edp.jpg?v=7"
       },
       {
-        "name": "Tonight at the Improv ft. Nikki Glaser, Amir K, Greg Fitzsimmons, Dustin Nickerson, Lachlan Patterson, Grant Cotter, and More TBA",
+        "name": "Tonight at the Improv ft. Nikki Glaser, Amir K, Greg Fitzsimmons, Dustin Nickerson, Dean Delray, Lachlan Patterson, Grant Cotter, and More TBA",
         "date": "2026-12-18",
         "time": "21:30:00",
         "url": "https://www.ticketweb.com/event/tonight-at-the-improv-ft-hollywood-improv-the-main-room-tickets/15064263",
@@ -893,14 +865,14 @@
         "image": "https://s1.ticketm.net/dam/a/ec6/afc9d927-edfa-499d-9bf2-02257f9b4ec6_890431_RECOMENDATION_16_9.jpg"
       },
       {
-        "name": "Tonight at the Lab ft. Ramsey Badawi, Zack Chapaloni, Arijana Ramic, Ellen Harrold, Jenny Johnson, Arzo Dotson, Julian Fernandez, and More TBA",
+        "name": "Tonight at the Lab ft. Ramsey Badawi, Dvontre Coleman, Zack Chapaloni, Arijana Ramic, Ellen Harrold, Jenny Johnson, Arzo Dotson, Julian Fernandez, and More TBA",
         "date": "2026-12-19",
         "time": "19:30:00",
         "url": "https://www.ticketweb.com/event/tonight-at-the-lab-ft-hollywood-improv-the-lab-tickets/14430114",
-        "image": "https://i.ticketweb.com/i/00/13/13/90/74_Edp.jpg?v=6"
+        "image": "https://i.ticketweb.com/i/00/13/13/90/74_Edp.jpg?v=7"
       },
       {
-        "name": "Tonight at the Improv ft. Harland Williams, Jessie \"Jetski\" Johnson, Jay Larson, Lara Beitz, Mark Ellis, Justine Marino and more TBA",
+        "name": "Tonight at the Improv ft. Harland Williams, Donnell Rawlings, Jessie \"Jetski\" Johnson, Jay Larson, Lara Beitz, Mark Ellis, Justine Marino and more TBA",
         "date": "2026-12-19",
         "time": "21:30:00",
         "url": "https://www.ticketweb.com/event/tonight-at-the-improv-ft-hollywood-improv-the-main-room-tickets/14454654",
@@ -914,7 +886,7 @@
         "image": "https://s1.ticketm.net/dam/a/253/da895717-c4cd-40dd-9dd4-7130e750f253_RECOMENDATION_16_9.jpg"
       },
       {
-        "name": "Tonight at the Improv ft. Nikki Glaser, Kevin Nealon, Ian Fidance, Loni Love, Dan Levy, Kelly Ryan and more TBA",
+        "name": "Tonight at the Improv ft. Nikki Glaser, Kevin Nealon, Ian Fidance, Loni Love, Charles Fleischer, Dan Levy, Kelly Ryan and more TBA",
         "date": "2026-12-20",
         "time": "19:00:00",
         "url": "https://www.ticketweb.com/event/tonight-at-the-improv-ft-hollywood-improv-the-main-room-tickets/15080743",
@@ -940,6 +912,34 @@
         "time": "19:15:00",
         "url": "https://www.ticketweb.com/event/tonight-at-the-improv-ft-hollywood-improv-the-main-room-tickets/14430074",
         "image": "https://s1.ticketm.net/dam/a/aa7/8d4eeca4-892c-4aa1-a2d1-f7e9032f6aa7_RECOMENDATION_16_9.jpg"
+      },
+      {
+        "name": "Comedy and Cocktails ft. Bill Devlin, Dwayne Perkins, Murray Valeriano, Michael Gelbart, Jamie Kaler, Jann Karam",
+        "date": "2026-12-21",
+        "time": "19:30:00",
+        "url": "https://www.ticketweb.com/event/comedy-and-cocktails-ft-bill-hollywood-improv-the-lab-tickets/14445744",
+        "image": "https://s1.ticketm.net/dbimages/89390a.jpg"
+      },
+      {
+        "name": "Improv Presents: MONDERAYS with Deray Davis & more",
+        "date": "2026-12-21",
+        "time": "21:30:00",
+        "url": "https://www.ticketweb.com/event/improv-presents-monderays-with-deray-hollywood-improv-the-main-room-tickets/14435874",
+        "image": "https://s1.ticketm.net/dam/a/332/b7e2b245-267c-402a-a78f-c50f46a63332_RECOMENDATION_16_9.jpg"
+      },
+      {
+        "name": "Deon Cole: Does This Work?",
+        "date": "2026-12-21",
+        "time": "21:30:00",
+        "url": "https://www.ticketweb.com/event/deon-cole-does-this-work-hollywood-improv-the-lab-tickets/14411234",
+        "image": "https://s1.ticketm.net/dam/a/253/da895717-c4cd-40dd-9dd4-7130e750f253_RECOMENDATION_16_9.jpg"
+      },
+      {
+        "name": "Tonight at the Improv ft. Sebastian Maniscalco, Jay Leno, Arsenio Hall, Craig Robinson, Brian Monarch, Maxi Witrak and Very Special Guests",
+        "date": "2026-12-22",
+        "time": "19:30:00",
+        "url": "https://www.ticketweb.com/event/tonight-at-the-improv-ft-hollywood-improv-the-main-room-tickets/14390454",
+        "image": "https://s1.ticketm.net/dam/a/29b/8c605a75-a663-42a6-9e7f-4ce814d6c29b_RECOMENDATION_16_9.jpg"
       }
     ]
   }
