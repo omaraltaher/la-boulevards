@@ -1,14 +1,7 @@
 {
-  "generated": "2026-12-18T20:16:22.607Z",
+  "generated": "2026-12-19T19:28:55.744Z",
   "venues": {
     "Hollywood Palladium": [
-      {
-        "name": "Beartooth: Pure Ecstasy World Tour",
-        "date": "2026-12-18",
-        "time": "17:30:00",
-        "url": "https://www.ticketmaster.com/beartooth-pure-ecstasy-world-tour-hollywood-california-12-18-2026/event/090064AB1333BE7A",
-        "image": "https://s1.ticketm.net/dam/a/aa5/5f021378-b93c-460a-b8e8-b32f1fbbeaa5_RECOMENDATION_16_9.jpg"
-      },
       {
         "name": "Earl Sweatshirt & MIKE Home on the Range Tour 2026",
         "date": "2026-12-19",
@@ -57,6 +50,13 @@
         "time": "19:00:00",
         "url": "https://www.ticketmaster.com/fakemink-a-terrible-beauty-the-tour-hollywood-california-01-20-2027/event/0900651978D425F7",
         "image": "https://s1.ticketm.net/dam/a/979/7f842d94-48ac-47cb-bc6c-a6f81b9c8979_RECOMENDATION_16_9.jpg"
+      },
+      {
+        "name": "Rommii",
+        "date": "2027-01-21",
+        "time": "20:00:00",
+        "url": "https://www.ticketmaster.com/rommii-hollywood-california-01-21-2027/event/0900656B03F86875",
+        "image": "https://s1.ticketm.net/dam/a/78e/5d5426a2-6944-4447-af57-2b1a54e0d78e_RECOMENDATION_16_9.jpg"
       }
     ],
     "El Rey Theatre": [],
@@ -120,13 +120,6 @@
     ],
     "Avalon Hollywood": [
       {
-        "name": "Bou",
-        "date": "2026-12-18",
-        "time": "22:00:00",
-        "url": "https://www.ticketweb.com/event/bou-avalon-hollywood-tickets/14360384",
-        "image": "https://i.ticketweb.com/i/00/13/07/40/14_Edp.jpg?v=9"
-      },
-      {
         "name": "Fish56Octagon",
         "date": "2026-12-19",
         "time": "22:00:00",
@@ -174,16 +167,16 @@
         "time": "22:00:00",
         "url": "https://www.ticketweb.com/event/flashback-a-2010s-edm-tribute-avalon-hollywood-tickets/15117083",
         "image": "https://i.ticketweb.com/i/00/13/70/76/03_Edp.jpg?v=4"
+      },
+      {
+        "name": "Chan",
+        "date": "2027-01-15",
+        "time": "22:00:00",
+        "url": "https://www.ticketweb.com/event/chan-avalon-hollywood-tickets/14452224",
+        "image": "https://i.ticketweb.com/i/00/13/15/87/04_Edp.jpg?v=7"
       }
     ],
     "The Novo": [
-      {
-        "name": "Dalvin La Melodia",
-        "date": "2026-12-18",
-        "time": "20:00:00",
-        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAv93Z",
-        "image": "https://s1.ticketm.net/dam/a/53d/ccdc7e7e-1bf7-4805-a88d-a428f516053d_RECOMENDATION_16_9.jpg"
-      },
       {
         "name": "DJ Quik",
         "date": "2026-12-19",
@@ -224,7 +217,7 @@
         "date": "2027-02-17",
         "time": "19:00:00",
         "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAMb-",
-        "image": null
+        "image": "https://s1.ticketm.net/dam/a/bcd/ffbdb47c-3d01-42e2-9586-2b8dfdeaebcd_RECOMENDATION_16_9.jpg"
       },
       {
         "name": "Noga Erez",
@@ -232,25 +225,17 @@
         "time": "20:00:00",
         "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAoFP",
         "image": null
-      }
-    ],
-    "Peacock Theater": [
-      {
-        "name": "Love Actually in Concert",
-        "date": "2026-12-18",
-        "time": "20:00:00",
-        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZF14",
-        "image": "https://s1.ticketm.net/dam/a/aee/862e521c-694d-4ef4-84c3-0fa9b91d1aee_RECOMENDATION_16_9.jpg"
-      }
-    ],
-    "Teragram Ballroom": [
-      {
-        "name": "RAMONES X",
-        "date": "2026-12-18",
-        "time": "19:30:00",
-        "url": "https://www.ticketmaster.com/ramones-x-los-angeles-california-12-18-2026/event/090065319A8F78A8",
-        "image": "https://s1.ticketm.net/dam/e/66b/38d3b7f4-c728-4949-bddf-767dd0efc66b_RECOMENDATION_16_9.jpg"
       },
+      {
+        "name": "Ying Yang Twins",
+        "date": "2027-03-19",
+        "time": "20:00:00",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7z4s",
+        "image": "https://s1.ticketm.net/dam/a/286/1f991465-fde2-4831-a190-3c8f71ea7286_1743971_RECOMENDATION_16_9.jpg"
+      }
+    ],
+    "Peacock Theater": [],
+    "Teragram Ballroom": [
       {
         "name": "Rave Jesus - Rave Revival Fall Tour",
         "date": "2026-12-19",
@@ -299,16 +284,16 @@
         "time": "20:00:00",
         "url": "https://www.ticketmaster.com/blisspop-presents-hot-in-herre-2000s-los-angeles-california-01-22-2027/event/0900655BB942C0FA",
         "image": "https://s1.ticketm.net/dam/e/713/43f73147-05e3-494c-9393-2370517b1713_RECOMENDATION_16_9.jpg"
+      },
+      {
+        "name": "AJJ",
+        "date": "2027-02-05",
+        "time": "19:00:00",
+        "url": "https://www.ticketmaster.com/ajj-los-angeles-california-02-05-2027/event/09006504EA76CFE1",
+        "image": "https://s1.ticketm.net/dam/a/b7c/dd3742e3-e115-473a-a111-05876e110b7c_1211951_RECOMENDATION_16_9.jpg"
       }
     ],
     "Alex Theatre": [
-      {
-        "name": "World Ballet Company: The Nutcracker",
-        "date": "2026-12-18",
-        "time": "19:00:00",
-        "url": "https://www.ticketmaster.com/world-ballet-company-the-nutcracker-glendale-california-12-18-2026/event/0B0064A6D28077FA",
-        "image": "https://s1.ticketm.net/dam/a/ebe/b76ccc52-aee4-40e1-91c3-c44c7110eebe_RECOMENDATION_16_9.jpg"
-      },
       {
         "name": "World Ballet Company: The Nutcracker",
         "date": "2026-12-19",
@@ -494,13 +479,6 @@
       }
     ],
     "Dolby Theatre": [
-      {
-        "name": "Los Angeles Ballet Presents The Nutcracker",
-        "date": "2026-12-18",
-        "time": "19:30:00",
-        "url": "https://www.ticketmaster.com/los-angeles-ballet-presents-the-nutcracker-hollywood-california-12-18-2026/event/09006548CBABEA86",
-        "image": "https://s1.ticketm.net/dam/a/e1b/c69c19db-6190-435a-b3ff-4db8473d6e1b_RECOMENDATION_16_9.jpg"
-      },
       {
         "name": "Los Angeles Ballet Presents The Nutcracker",
         "date": "2026-12-19",
@@ -724,7 +702,15 @@
       }
     ],
     "Bootleg Theater": [],
-    "Coronet Theater": [],
+    "Coronet Theater": [
+      {
+        "name": "Patton Oswalt",
+        "date": "2027-01-25",
+        "time": "20:00:00",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAF4A",
+        "image": "https://s1.ticketm.net/dam/a/bf2/d8cf0bcf-6ebf-4532-9e1d-bda77e33abf2_RECOMENDATION_16_9.jpg"
+      }
+    ],
     "Ivar Theatre": [],
     "Dynasty Typewriter At The Hayworth": [
       {
@@ -783,7 +769,7 @@
         "date": "2026-12-22",
         "time": "19:45",
         "url": "https://www.eventbrite.com/e/rubee-tuesdays-745pm-tickets-2002481803981",
-        "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1173156473%2F2986605123498%2F1%2Foriginal.20251217-200747?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=4d1d7b2ada1d6281149234c1585d9b46"
+        "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200123716%2F3009370122762%2F1%2Foriginal.20261219-191240?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=5745b02f127c1ba376e2ddae136d9408"
       },
       {
         "name": "Tuesday All-Star Comedy 10:00PM",
@@ -829,34 +815,6 @@
       }
     ],
     "Hollywood Improv": [
-      {
-        "name": "Tonight at the Improv ft. Nikki Glaser, Jeff Ross, Donnell Rawlings, Esther Povitsky, Brian Monarch, Greg Wilson and Very Special Guests",
-        "date": "2026-12-18",
-        "time": "19:30:00",
-        "url": "https://www.ticketweb.com/event/tonight-at-the-improv-ft-hollywood-improv-the-main-room-tickets/15054723",
-        "image": "https://s1.ticketm.net/dam/a/aa7/8d4eeca4-892c-4aa1-a2d1-f7e9032f6aa7_RECOMENDATION_16_9.jpg"
-      },
-      {
-        "name": "Horror Nerd ft. Samantha Hale, Adam Schwartz, Sergio Novoa, Jenna Bleeker, Nick Steiner, Angela Dirksen, Sabrina E, Madeleine Lemay, Claire Luisa, Demi York, Elia Verduzco, David Jay",
-        "date": "2026-12-18",
-        "time": "19:30:00",
-        "url": "https://www.ticketweb.com/event/horror-nerd-ft-samantha-hale-hollywood-improv-the-lab-tickets/14287814",
-        "image": "https://i.ticketweb.com/i/00/13/00/31/84_Edp.jpg?v=7"
-      },
-      {
-        "name": "Tonight at the Improv ft. Nikki Glaser, Amir K, Greg Fitzsimmons, Dustin Nickerson, Dean Delray, Lachlan Patterson, Grant Cotter, and More TBA",
-        "date": "2026-12-18",
-        "time": "21:30:00",
-        "url": "https://www.ticketweb.com/event/tonight-at-the-improv-ft-hollywood-improv-the-main-room-tickets/15064263",
-        "image": "https://s1.ticketm.net/dam/a/aa7/8d4eeca4-892c-4aa1-a2d1-f7e9032f6aa7_RECOMENDATION_16_9.jpg"
-      },
-      {
-        "name": "LA vs. TRANSPLANTS ft. Kayla Hardy, Jonesy, Steve Hernandez, Wendy Jean, Jesse Zand, Mike Courchain, Kyle Tomlin, Jake Caddel, Cocky Rocky and more TBA",
-        "date": "2026-12-18",
-        "time": "21:45:00",
-        "url": "https://www.ticketweb.com/event/la-vs-transplants-ft-kayla-hollywood-improv-the-lab-tickets/14410084",
-        "image": "https://i.ticketweb.com/i/00/13/12/30/14_Edp.jpg?v=3"
-      },
       {
         "name": "Tonight at the Improv ft. Rick Glassman, Amir K, Orny Adams, Nika King, Doug Benson, Suli McCullough, Julia Hladkowicz and More TBA",
         "date": "2026-12-19",
@@ -935,11 +893,39 @@
         "image": "https://s1.ticketm.net/dam/a/253/da895717-c4cd-40dd-9dd4-7130e750f253_RECOMENDATION_16_9.jpg"
       },
       {
+        "name": "Lab Work hosted by Andy Benedetti ft. Maxi Witrak and More TBA",
+        "date": "2026-12-22",
+        "time": "17:15:00",
+        "url": "https://www.ticketweb.com/event/lab-work-hosted-by-andy-hollywood-improv-the-lab-tickets/14427104",
+        "image": "https://i.ticketweb.com/i/00/13/13/61/74_Edp.jpg?v=5"
+      },
+      {
         "name": "Tonight at the Improv ft. Sebastian Maniscalco, Jay Leno, Arsenio Hall, Craig Robinson, Brian Monarch, Maxi Witrak and Very Special Guests",
         "date": "2026-12-22",
         "time": "19:30:00",
         "url": "https://www.ticketweb.com/event/tonight-at-the-improv-ft-hollywood-improv-the-main-room-tickets/14390454",
         "image": "https://s1.ticketm.net/dam/a/29b/8c605a75-a663-42a6-9e7f-4ce814d6c29b_RECOMENDATION_16_9.jpg"
+      },
+      {
+        "name": "Deon Cole: Does This Work?",
+        "date": "2026-12-22",
+        "time": "19:30:00",
+        "url": "https://www.ticketweb.com/event/deon-cole-does-this-work-hollywood-improv-the-lab-tickets/14411254",
+        "image": "https://s1.ticketm.net/dam/a/253/da895717-c4cd-40dd-9dd4-7130e750f253_RECOMENDATION_16_9.jpg"
+      },
+      {
+        "name": "Mark Hayes and Friends ft. Nikki Glaser, Earthquake, Trevor Wallace, Craig Conant, Mark Hayes, and more TBA",
+        "date": "2026-12-22",
+        "time": "21:30:00",
+        "url": "https://www.ticketweb.com/event/mark-hayes-and-friends-ft-hollywood-improv-the-main-room-tickets/15080753",
+        "image": "https://s1.ticketm.net/dam/a/aa7/8d4eeca4-892c-4aa1-a2d1-f7e9032f6aa7_RECOMENDATION_16_9.jpg"
+      },
+      {
+        "name": "Tonight at the Improv ft. Iliza Shlesinger, Jeff Dye, Finesse Mitchell, Laurie Kilmartin, Oliver Polak, Saul Trujillo and more TBA",
+        "date": "2026-12-23",
+        "time": "20:00:00",
+        "url": "https://www.ticketweb.com/event/tonight-at-the-improv-ft-hollywood-improv-the-main-room-tickets/15086633",
+        "image": "https://s1.ticketm.net/dam/a/445/90200216-25a1-4dd1-9b82-25c5aad91445_RECOMENDATION_16_9.jpg"
       }
     ]
   }
