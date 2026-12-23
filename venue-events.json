@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T21:13:04.514Z",
+  "generated": "2026-12-23T21:00:23.203Z",
   "venues": {
     "Hollywood Palladium": [
       {
@@ -474,13 +474,6 @@
     "Dolby Theatre": [
       {
         "name": "Los Angeles Ballet Presents The Nutcracker",
-        "date": "2026-12-22",
-        "time": "14:00:00",
-        "url": "https://www.ticketmaster.com/los-angeles-ballet-presents-the-nutcracker-hollywood-california-12-22-2026/event/09006548CBB8EAA4",
-        "image": "https://s1.ticketm.net/dam/a/e1b/c69c19db-6190-435a-b3ff-4db8473d6e1b_RECOMENDATION_16_9.jpg"
-      },
-      {
-        "name": "Los Angeles Ballet Presents The Nutcracker",
         "date": "2026-12-23",
         "time": "14:00:00",
         "url": "https://www.ticketmaster.com/los-angeles-ballet-presents-the-nutcracker-hollywood-california-12-23-2026/event/09006548CBBCEAB1",
@@ -513,6 +506,20 @@
         "time": "14:00:00",
         "url": "https://www.ticketmaster.com/los-angeles-ballet-presents-the-nutcracker-hollywood-california-12-27-2026/event/09006548CBC8EAE1",
         "image": "https://s1.ticketm.net/dam/a/e1b/c69c19db-6190-435a-b3ff-4db8473d6e1b_RECOMENDATION_16_9.jpg"
+      },
+      {
+        "name": "BenDeLaCreme Presents The Jinkx & DeLa Holiday Show",
+        "date": "2026-12-30",
+        "time": "19:00:00",
+        "url": "https://www.ticketmaster.com/bendelacreme-presents-the-jinkx-dela-holiday-hollywood-california-12-30-2026/event/090064DCB68468F4",
+        "image": "https://s1.ticketm.net/dam/a/799/88cd42b1-2e80-4e50-be43-64f1b1ce4799_RECOMENDATION_16_9.jpg"
+      },
+      {
+        "name": "Chris D'Elia",
+        "date": "2026-12-31",
+        "time": "19:30:00",
+        "url": "https://www.ticketmaster.com/chris-delia-hollywood-california-12-31-2026/event/09006556CAB2D5D5",
+        "image": "https://s1.ticketm.net/dam/a/4ec/f4c30093-f419-47e7-8a43-74290435d4ec_RECOMENDATION_16_9.jpg"
       }
     ],
     "Geffen Playhouse": [
@@ -722,13 +729,6 @@
     "Dynasty Typewriter At The Hayworth": [
       {
         "name": "Sarah Silverman - Under 18 must be accompanied by parent or guardian",
-        "date": "2026-12-22",
-        "time": "19:00:00",
-        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAkay",
-        "image": "https://s1.ticketm.net/dam/a/f51/3fa6a666-7d94-4856-b745-5cbb1dfbbf51_RECOMENDATION_16_9.jpg"
-      },
-      {
-        "name": "Sarah Silverman - Under 18 must be accompanied by parent or guardian",
         "date": "2026-12-23",
         "time": "19:00:00",
         "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAk1v",
@@ -765,25 +765,25 @@
     "The Comedy Store": [],
     "Laugh Factory": [
       {
-        "name": "Rubee Tuesdays 7:45pm",
-        "date": "2026-12-22",
-        "time": "19:45",
-        "url": "https://www.eventbrite.com/e/rubee-tuesdays-745pm-tickets-2002481803981",
-        "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200283525%2F2989400506155%2F1%2Foriginal.20261222-204016?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=6c6a85c7739e8ecfbe94a93baae078ac"
-      },
-      {
         "name": "Wednesday All-Star Comedy 7:30PM",
         "date": "2026-12-23",
         "time": "19:30",
         "url": "https://www.eventbrite.com/e/wednesday-all-star-comedy-730pm-tickets-2002761316009",
-        "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200244017%2F2989400506155%2F1%2Foriginal.20261222-015101?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=7776fa8c07fc93e8aff383d298894d98"
+        "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200290993%2F2989400506155%2F1%2Foriginal.20261222-234251?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=680992befa95d26c9f093fb9d006b4bd"
+      },
+      {
+        "name": "Rock The World presents Quan's Birthday Bash Hosted by Tony Rock 9:30PM",
+        "date": "2026-12-23",
+        "time": "21:30",
+        "url": "https://www.eventbrite.com/e/rock-the-world-presents-quans-birthday-bash-hosted-by-tony-rock-930pm-tickets-2002761603870",
+        "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199788234%2F2990051982791%2F1%2Foriginal.20261214-211650?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=42e8b4c465af13fee3b7ed1f1271b845"
       },
       {
         "name": "Spotlight Specials 8:00PM",
         "date": "2026-12-28",
         "time": "20:00",
         "url": "https://www.eventbrite.com/e/spotlight-specials-800pm-tickets-2002480322550",
-        "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196721499%2F2990051982791%2F1%2Foriginal.20261027-210757?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=cb282f6c072a3bdb1ef20788b26e1b39"
+        "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200296098%2F2989400506155%2F1%2Foriginal.20261223-025458?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=70ee1bbc59ef04a3ea92d44e4bd70b13"
       },
       {
         "name": "Rubee Tuesdays 7:45pm",
@@ -823,34 +823,6 @@
     ],
     "Hollywood Improv": [
       {
-        "name": "Lab Work hosted by Andy Benedetti ft. Maxi Witrak and More TBA",
-        "date": "2026-12-22",
-        "time": "17:15:00",
-        "url": "https://www.ticketweb.com/event/lab-work-hosted-by-andy-hollywood-improv-the-lab-tickets/14427104",
-        "image": "https://i.ticketweb.com/i/00/13/13/61/74_Edp.jpg?v=5"
-      },
-      {
-        "name": "Tonight at the Improv ft. Sebastian Maniscalco, Jay Leno, Arsenio Hall, Craig Robinson, Brian Monarch, Maxi Witrak and Very Special Guests",
-        "date": "2026-12-22",
-        "time": "19:30:00",
-        "url": "https://www.ticketweb.com/event/tonight-at-the-improv-ft-hollywood-improv-the-main-room-tickets/14390454",
-        "image": "https://s1.ticketm.net/dam/a/29b/8c605a75-a663-42a6-9e7f-4ce814d6c29b_RECOMENDATION_16_9.jpg"
-      },
-      {
-        "name": "Deon Cole: Does This Work?",
-        "date": "2026-12-22",
-        "time": "19:30:00",
-        "url": "https://www.ticketweb.com/event/deon-cole-does-this-work-hollywood-improv-the-lab-tickets/14411254",
-        "image": "https://s1.ticketm.net/dam/a/253/da895717-c4cd-40dd-9dd4-7130e750f253_RECOMENDATION_16_9.jpg"
-      },
-      {
-        "name": "Mark Hayes and Friends ft. Earthquake, Trevor Wallace, Amir K , Craig Conant, Mark Hayes, and more TBA",
-        "date": "2026-12-22",
-        "time": "21:30:00",
-        "url": "https://www.ticketweb.com/event/mark-hayes-and-friends-ft-hollywood-improv-the-main-room-tickets/15080753",
-        "image": "https://s1.ticketm.net/dam/a/214/d59f99c5-9f93-4cea-806f-6f9733d1b214_RECOMENDATION_16_9.jpg"
-      },
-      {
         "name": "Happy Hour Open Mic",
         "date": "2026-12-23",
         "time": "17:15:00",
@@ -872,7 +844,7 @@
         "image": "https://s1.ticketm.net/dam/a/253/da895717-c4cd-40dd-9dd4-7130e750f253_RECOMENDATION_16_9.jpg"
       },
       {
-        "name": "Christmas Eve with Jay Leno, Donnell Rawlings, Trevor Wallace, Brian Monarch, Eric Freedman, and Very Special Guests",
+        "name": "Christmas Eve with Jay Leno, Donnell Rawlings, Trevor Wallace, Charles Fleischer, Brian Monarch, Eric Freedman, and Very Special Guests",
         "date": "2026-12-24",
         "time": "19:30:00",
         "url": "https://www.ticketweb.com/event/christmas-eve-with-jay-leno-hollywood-improv-the-main-room-tickets/14390464",
@@ -886,25 +858,32 @@
         "image": "https://s1.ticketm.net/dam/a/253/da895717-c4cd-40dd-9dd4-7130e750f253_RECOMENDATION_16_9.jpg"
       },
       {
-        "name": "Tonight at the Improv ft. Nikki Glaser, Ron Funches, Esther Povitsky, Orny Adams, Mary Lynn Rajskub, Bobby Collins and more TBA",
+        "name": "Tonight at the Improv ft. Nikki Glaser, Ron Funches, Esther Povitsky, Orny Adams, Mary Lynn Rajskub, Bobby Collins, Jay Washington and more TBA",
         "date": "2026-12-26",
         "time": "19:00:00",
         "url": "https://www.ticketweb.com/event/tonight-at-the-improv-ft-hollywood-improv-the-main-room-tickets/14454664",
         "image": "https://s1.ticketm.net/dam/a/aa7/8d4eeca4-892c-4aa1-a2d1-f7e9032f6aa7_RECOMENDATION_16_9.jpg"
       },
       {
-        "name": "Tonight at the Lab ft. Omid Singh, Torio Van Grol, Danielle Perez, Andy Benedetti and more TBA",
+        "name": "Tonight at the Lab ft. Brent Weinbach, Omid Singh, Torio Van Grol, Alex Hooper, Danielle Perez, Daniel Moquin, Andy Benedetti and more TBA",
         "date": "2026-12-26",
         "time": "19:30:00",
         "url": "https://www.ticketweb.com/event/tonight-at-the-lab-ft-hollywood-improv-the-lab-tickets/14430124",
-        "image": "https://s1.ticketm.net/dam/a/50b/5fc583a4-8c08-4db8-9afa-5a8c608bc50b_RECOMENDATION_16_9.jpg"
+        "image": "https://s1.ticketm.net/dam/a/b39/78c80946-96f4-4215-bc8d-99c506cf9b39_RECOMENDATION_16_9.jpg"
       },
       {
-        "name": "Tonight at the Improv ft. Nikki Glaser, Amir K, Caroline Rhea, Moses Storm, Owen Smith and more TBA",
+        "name": "Tonight at the Improv ft. Nikki Glaser, Amir K, Caroline Rhea, Moses Storm, Owen Smith, Chris Spencer, Andre Kelley and more TBA",
         "date": "2026-12-26",
         "time": "21:30:00",
         "url": "https://www.ticketweb.com/event/tonight-at-the-improv-ft-hollywood-improv-the-main-room-tickets/14454674",
         "image": "https://s1.ticketm.net/dam/a/aa7/8d4eeca4-892c-4aa1-a2d1-f7e9032f6aa7_RECOMENDATION_16_9.jpg"
+      },
+      {
+        "name": "Deon Cole: Does This Work?",
+        "date": "2026-12-26",
+        "time": "21:45:00",
+        "url": "https://www.ticketweb.com/event/deon-cole-does-this-work-hollywood-improv-the-lab-tickets/14411354",
+        "image": "https://s1.ticketm.net/dam/a/253/da895717-c4cd-40dd-9dd4-7130e750f253_RECOMENDATION_16_9.jpg"
       },
       {
         "name": "The Comedy Spotlight ft. Nikki Glaser, Jesus Trejo, Damon Wayans Jr., Chris Millhouse, Gary Cannon and more TBA",
@@ -914,11 +893,32 @@
         "image": "https://s1.ticketm.net/dam/a/aa7/8d4eeca4-892c-4aa1-a2d1-f7e9032f6aa7_RECOMENDATION_16_9.jpg"
       },
       {
+        "name": "Deon Cole: Does This Work?",
+        "date": "2026-12-27",
+        "time": "19:00:00",
+        "url": "https://www.ticketweb.com/event/deon-cole-does-this-work-hollywood-improv-the-lab-tickets/14411304",
+        "image": "https://s1.ticketm.net/dam/a/253/da895717-c4cd-40dd-9dd4-7130e750f253_RECOMENDATION_16_9.jpg"
+      },
+      {
         "name": "The Comedy Spotlight ft. Nikki Glaser, Ian Edwards, Chris Millhouse, Gary Cannon and more TBA",
         "date": "2026-12-27",
         "time": "21:15:00",
         "url": "https://www.ticketweb.com/event/the-comedy-spotlight-ft-nikki-hollywood-improv-the-main-room-tickets/15137603",
         "image": "https://s1.ticketm.net/dam/a/aa7/8d4eeca4-892c-4aa1-a2d1-f7e9032f6aa7_RECOMENDATION_16_9.jpg"
+      },
+      {
+        "name": "The Comedy Spotlight ft. Nikki Glaser, Iliza Shlesinger, Orny Adams, Mandal, Chris Millhouse",
+        "date": "2026-12-28",
+        "time": "19:15:00",
+        "url": "https://www.ticketweb.com/event/the-comedy-spotlight-ft-nikki-hollywood-improv-the-main-room-tickets/14445954",
+        "image": "https://s1.ticketm.net/dam/a/aa7/8d4eeca4-892c-4aa1-a2d1-f7e9032f6aa7_RECOMENDATION_16_9.jpg"
+      },
+      {
+        "name": "Improv Presents: MONDERAYS with Deray Davis & more",
+        "date": "2026-12-28",
+        "time": "21:30:00",
+        "url": "https://www.ticketweb.com/event/improv-presents-monderays-with-deray-hollywood-improv-the-main-room-tickets/14435854",
+        "image": "https://s1.ticketm.net/dam/a/332/b7e2b245-267c-402a-a78f-c50f46a63332_RECOMENDATION_16_9.jpg"
       }
     ]
   }
