@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T20:58:56.063Z",
+  "generated": "2026-12-25T21:02:50.602Z",
   "venues": {
     "Hollywood Palladium": [
       {
@@ -473,13 +473,6 @@
     ],
     "Dolby Theatre": [
       {
-        "name": "Los Angeles Ballet Presents The Nutcracker",
-        "date": "2026-12-24",
-        "time": "14:00:00",
-        "url": "https://www.ticketmaster.com/los-angeles-ballet-presents-the-nutcracker-hollywood-california-12-24-2026/event/09006548CBC1EAC5",
-        "image": "https://s1.ticketm.net/dam/a/e1b/c69c19db-6190-435a-b3ff-4db8473d6e1b_RECOMENDATION_16_9.jpg"
-      },
-      {
         "name": "Los Angeles Ballet The Nutcracker SENSORY FRIENDLY performance",
         "date": "2026-12-26",
         "time": "14:00:00",
@@ -527,6 +520,13 @@
         "time": "19:30:00",
         "url": "https://www.ticketmaster.com/the-piano-guys-hollywood-california-01-26-2027/event/09006538F7554823",
         "image": "https://s1.ticketm.net/dam/a/3b7/c57db9f9-0e3c-4a64-b817-18a8bc93c3b7_1113571_RECOMENDATION_16_9.jpg"
+      },
+      {
+        "name": "MAXIM GALKIN: CELEBRATING 50",
+        "date": "2027-01-30",
+        "time": "19:00:00",
+        "url": "https://www.ticketmaster.com/maxim-galkin-celebrating-50-hollywood-california-01-30-2027/event/0900647ED874CA5D",
+        "image": "https://s1.ticketm.net/dam/e/b37/55c8a124-a75b-4f70-9182-ca902209bb37_RECOMENDATION_16_9.jpg"
       }
     ],
     "Geffen Playhouse": [
@@ -807,20 +807,6 @@
     ],
     "Hollywood Improv": [
       {
-        "name": "Christmas Eve with Jay Leno, Donnell Rawlings, Trevor Wallace, Charles Fleischer, Brian Monarch, Eric Freedman, and Very Special Guests",
-        "date": "2026-12-24",
-        "time": "19:30:00",
-        "url": "https://www.ticketweb.com/event/christmas-eve-with-jay-leno-hollywood-improv-the-main-room-tickets/14390464",
-        "image": "https://s1.ticketm.net/dam/a/ad4/74a28b3b-2ccd-4685-a453-ea530243dad4_RECOMENDATION_16_9.jpg"
-      },
-      {
-        "name": "Deon Cole: Does This Work?",
-        "date": "2026-12-24",
-        "time": "19:30:00",
-        "url": "https://www.ticketweb.com/event/deon-cole-does-this-work-hollywood-improv-the-lab-tickets/14411294",
-        "image": "https://s1.ticketm.net/dam/a/253/da895717-c4cd-40dd-9dd4-7130e750f253_RECOMENDATION_16_9.jpg"
-      },
-      {
         "name": "Tonight at the Improv ft. Nikki Glaser, Ron Funches, Esther Povitsky, Orny Adams, Mary Lynn Rajskub, Bobby Collins, Jay Washington and more TBA",
         "date": "2026-12-26",
         "time": "19:00:00",
@@ -898,11 +884,32 @@
         "image": "https://s1.ticketm.net/dam/a/253/da895717-c4cd-40dd-9dd4-7130e750f253_RECOMENDATION_16_9.jpg"
       },
       {
+        "name": "Lab Work hosted by Andy Benedetti",
+        "date": "2026-12-29",
+        "time": "17:15:00",
+        "url": "https://www.ticketweb.com/event/lab-work-hosted-by-andy-hollywood-improv-the-lab-tickets/14427094",
+        "image": "https://i.ticketweb.com/i/00/13/13/61/84_Edp.jpg?v=4"
+      },
+      {
         "name": "Tonight at the Improv ft. Sebastian Maniscalco, Nikki Glaser, David Spade, Jay Leno, Brian Monarch, Julia Jasunas and more TBD",
         "date": "2026-12-29",
         "time": "19:30:00",
         "url": "https://www.ticketweb.com/event/tonight-at-the-improv-ft-hollywood-improv-the-main-room-tickets/14390474",
         "image": "https://s1.ticketm.net/dam/a/29b/8c605a75-a663-42a6-9e7f-4ce814d6c29b_RECOMENDATION_16_9.jpg"
+      },
+      {
+        "name": "John Campanelli & Special Guests ft. Jennie Mintz, Bob Kushell, Alex Hult, Nick Reed",
+        "date": "2026-12-29",
+        "time": "19:30:00",
+        "url": "https://www.ticketweb.com/event/john-campanelli-special-guests-hollywood-improv-the-lab-tickets/15010803",
+        "image": "https://i.ticketweb.com/i/00/13/61/25/23_Edp.jpg?v=8"
+      },
+      {
+        "name": "Set Me Up ft. Vinny Fasline, Tony Pape and more TBA",
+        "date": "2026-12-29",
+        "time": "21:45:00",
+        "url": "https://www.ticketweb.com/event/set-me-up-ft-vinny-hollywood-improv-the-main-room-tickets/15127173",
+        "image": "https://i.ticketweb.com/i/00/13/71/51/43_Edp.jpg?v=3"
       }
     ]
   }
