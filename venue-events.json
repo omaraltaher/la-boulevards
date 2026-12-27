@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T19:52:49.400Z",
+  "generated": "2026-12-27T20:18:13.819Z",
   "venues": {
     "Hollywood Palladium": [
       {
@@ -120,13 +120,6 @@
     ],
     "Avalon Hollywood": [
       {
-        "name": "Trivecta",
-        "date": "2026-12-26",
-        "time": "22:00:00",
-        "url": "https://www.ticketweb.com/event/trivecta-avalon-hollywood-tickets/14421544",
-        "image": "https://s1.ticketm.net/dam/a/437/87a4fcb1-ffd5-4d48-9857-a43bba2b7437_RECOMENDATION_16_9.jpg"
-      },
-      {
         "name": "SVDDEN DEATH",
         "date": "2026-12-30",
         "time": "22:00:00",
@@ -174,6 +167,13 @@
         "time": "22:00:00",
         "url": "https://www.ticketweb.com/event/subculture-x-kearnage-one-night-avalon-hollywood-tickets/15067823",
         "image": "https://i.ticketweb.com/i/00/13/66/49/83_Edp.jpg?v=11"
+      },
+      {
+        "name": "Rommii",
+        "date": "2027-01-22",
+        "time": "22:00:00",
+        "url": "https://www.ticketweb.com/event/rommii-avalon-hollywood-tickets/14422604",
+        "image": "https://s1.ticketm.net/dam/a/78e/5d5426a2-6944-4447-af57-2b1a54e0d78e_RECOMENDATION_16_9.jpg"
       }
     ],
     "The Novo": [
@@ -473,20 +473,6 @@
     ],
     "Dolby Theatre": [
       {
-        "name": "Los Angeles Ballet The Nutcracker SENSORY FRIENDLY performance",
-        "date": "2026-12-26",
-        "time": "14:00:00",
-        "url": "https://www.ticketmaster.com/los-angeles-ballet-the-nutcracker-sensory-hollywood-california-12-26-2026/event/09006548CBC4EACD",
-        "image": "https://s1.ticketm.net/dam/a/e1b/c69c19db-6190-435a-b3ff-4db8473d6e1b_RECOMENDATION_16_9.jpg"
-      },
-      {
-        "name": "Los Angeles Ballet Presents The Nutcracker",
-        "date": "2026-12-26",
-        "time": "19:30:00",
-        "url": "https://www.ticketmaster.com/los-angeles-ballet-presents-the-nutcracker-hollywood-california-12-26-2026/event/09006548CBC6EAD1",
-        "image": "https://s1.ticketm.net/dam/a/e1b/c69c19db-6190-435a-b3ff-4db8473d6e1b_RECOMENDATION_16_9.jpg"
-      },
-      {
         "name": "Los Angeles Ballet Presents The Nutcracker",
         "date": "2026-12-27",
         "time": "14:00:00",
@@ -527,6 +513,20 @@
         "time": "19:00:00",
         "url": "https://www.ticketmaster.com/maxim-galkin-celebrating-50-hollywood-california-01-30-2027/event/0900647ED874CA5D",
         "image": "https://s1.ticketm.net/dam/e/b37/55c8a124-a75b-4f70-9182-ca902209bb37_RECOMENDATION_16_9.jpg"
+      },
+      {
+        "name": "Banda El Recodo",
+        "date": "2027-02-05",
+        "time": "20:30:00",
+        "url": "https://www.ticketmaster.com/banda-el-recodo-hollywood-california-02-05-2027/event/0900652BAF548BB9",
+        "image": "https://s1.ticketm.net/dam/a/51d/eb1ca153-d0a4-4f18-855e-c8e8c796f51d_1545371_RECOMENDATION_16_9.jpg"
+      },
+      {
+        "name": "Arkadi Dumikyan",
+        "date": "2027-02-06",
+        "time": "20:00:00",
+        "url": "https://www.ticketmaster.com/arkadi-dumikyan-hollywood-california-02-06-2027/event/090064D8851146ED",
+        "image": "https://s1.ticketm.net/dam/e/32e/b38f9a4c-d4ff-4bab-98b3-dc7fce53632e_RECOMENDATION_16_9.jpg"
       }
     ],
     "Geffen Playhouse": [
@@ -749,20 +749,6 @@
     "The Comedy Store": [],
     "Laugh Factory": [
       {
-        "name": "Saturday Night All-Stars 7:30PM",
-        "date": "2026-12-26",
-        "time": "19:30",
-        "url": "https://www.eventbrite.com/e/saturday-night-all-stars-730pm-tickets-2002825375613",
-        "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200284858%2F2989400506155%2F1%2Foriginal.20261222-210731?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=98fb6ea165eca84d50be0b31d46e5327"
-      },
-      {
-        "name": "Saturday Night All-Stars 9:45PM",
-        "date": "2026-12-26",
-        "time": "21:45",
-        "url": "https://www.eventbrite.com/e/saturday-night-all-stars-945pm-tickets-2002826195064",
-        "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200328960%2F2989400506155%2F1%2Foriginal.20261223-203726?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=3473f61f461fa7f76aa31b20868c0380"
-      },
-      {
         "name": "Spotlight Specials 8:00PM",
         "date": "2026-12-28",
         "time": "20:00",
@@ -782,6 +768,20 @@
         "time": "19:30",
         "url": "https://www.eventbrite.com/e/wednesday-all-star-comedy-730pm-tickets-2002832800822",
         "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195983068%2F2990051982791%2F1%2Foriginal.20261016-235918?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=44e90ccc223e20fdd03c9c64ea4f5664"
+      },
+      {
+        "name": "Saturday Night All-Stars 7:30PM",
+        "date": "2027-01-02",
+        "time": "19:30",
+        "url": "https://www.eventbrite.com/e/saturday-night-all-stars-730pm-tickets-2002834372523",
+        "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195982969%2F2990051982791%2F1%2Foriginal.20261016-235709?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=f669793871c60d288e8bcb9628d00c3f"
+      },
+      {
+        "name": "Saturday Night All-Stars 9:45PM",
+        "date": "2027-01-02",
+        "time": "21:45",
+        "url": "https://www.eventbrite.com/e/saturday-night-all-stars-945pm-tickets-2002834856972",
+        "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195982963%2F2990051982791%2F1%2Foriginal.20261016-235707?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=06b8523fa34fe345bd49fa87de6f19fb"
       },
       {
         "name": "Friday Night All-Stars 7:30PM",
@@ -806,34 +806,6 @@
       }
     ],
     "Hollywood Improv": [
-      {
-        "name": "Tonight at the Improv ft. Nikki Glaser, Ron Funches, Esther Povitsky, Orny Adams, Mary Lynn Rajskub, Bobby Collins, Jay Washington and more TBA",
-        "date": "2026-12-26",
-        "time": "19:00:00",
-        "url": "https://www.ticketweb.com/event/tonight-at-the-improv-ft-hollywood-improv-the-main-room-tickets/14454664",
-        "image": "https://s1.ticketm.net/dam/a/aa7/8d4eeca4-892c-4aa1-a2d1-f7e9032f6aa7_RECOMENDATION_16_9.jpg"
-      },
-      {
-        "name": "Tonight at the Lab ft. Brent Weinbach, Omid Singh, Torio Van Grol, Alex Hooper, Danielle Perez, Jackson Banks, Daniel Moquin, Andy Benedetti and more TBA",
-        "date": "2026-12-26",
-        "time": "19:30:00",
-        "url": "https://www.ticketweb.com/event/tonight-at-the-lab-ft-hollywood-improv-the-lab-tickets/14430124",
-        "image": "https://s1.ticketm.net/dam/a/b39/78c80946-96f4-4215-bc8d-99c506cf9b39_RECOMENDATION_16_9.jpg"
-      },
-      {
-        "name": "Tonight at the Improv ft. Nikki Glaser, Amir K, Caroline Rhea, Moses Storm, Owen Smith, Chris Spencer, Andre Kelley and more TBA",
-        "date": "2026-12-26",
-        "time": "21:30:00",
-        "url": "https://www.ticketweb.com/event/tonight-at-the-improv-ft-hollywood-improv-the-main-room-tickets/14454674",
-        "image": "https://s1.ticketm.net/dam/a/aa7/8d4eeca4-892c-4aa1-a2d1-f7e9032f6aa7_RECOMENDATION_16_9.jpg"
-      },
-      {
-        "name": "Deon Cole: Does This Work?",
-        "date": "2026-12-26",
-        "time": "21:45:00",
-        "url": "https://www.ticketweb.com/event/deon-cole-does-this-work-hollywood-improv-the-lab-tickets/14411354",
-        "image": "https://s1.ticketm.net/dam/a/253/da895717-c4cd-40dd-9dd4-7130e750f253_RECOMENDATION_16_9.jpg"
-      },
       {
         "name": "The Comedy Spotlight ft. Nikki Glaser, Jesus Trejo, Damon Wayans Jr., Chris Millhouse, Gary Cannon and more TBA",
         "date": "2026-12-27",
@@ -905,11 +877,39 @@
         "image": "https://i.ticketweb.com/i/00/13/61/25/23_Edp.jpg?v=8"
       },
       {
+        "name": "Deon Cole: Does This Work?",
+        "date": "2026-12-29",
+        "time": "21:30:00",
+        "url": "https://www.ticketweb.com/event/deon-cole-does-this-work-hollywood-improv-the-lab-tickets/14411324",
+        "image": "https://s1.ticketm.net/dam/a/253/da895717-c4cd-40dd-9dd4-7130e750f253_RECOMENDATION_16_9.jpg"
+      },
+      {
         "name": "Set Me Up ft. Vinny Fasline, Tony Pape and more TBA",
         "date": "2026-12-29",
         "time": "21:45:00",
         "url": "https://www.ticketweb.com/event/set-me-up-ft-vinny-hollywood-improv-the-main-room-tickets/15127173",
         "image": "https://i.ticketweb.com/i/00/13/71/51/43_Edp.jpg?v=3"
+      },
+      {
+        "name": "Happy Hour Open Mic",
+        "date": "2026-12-30",
+        "time": "17:15:00",
+        "url": "https://www.ticketweb.com/event/happy-hour-open-mic-hollywood-improv-the-lab-tickets/14427174",
+        "image": "https://i.ticketweb.com/i/00/13/13/62/64_Edp.jpg?v=2"
+      },
+      {
+        "name": "The Comedy Spotlight ft. Nikki Glaser, Iliza Shlesinger, Chris Millhouse and more TBA",
+        "date": "2026-12-30",
+        "time": "19:30:00",
+        "url": "https://www.ticketweb.com/event/the-comedy-spotlight-ft-nikki-hollywood-improv-the-main-room-tickets/15080763",
+        "image": "https://s1.ticketm.net/dam/a/aa7/8d4eeca4-892c-4aa1-a2d1-f7e9032f6aa7_RECOMENDATION_16_9.jpg"
+      },
+      {
+        "name": "Tonight at the Improv ft. Nikki Glaser, Iliza Shlesinger, Bassem Youssef, Brittany Furlan, Faysal Lawrence, Jay Washington, and more TBA",
+        "date": "2026-12-30",
+        "time": "21:30:00",
+        "url": "https://www.ticketweb.com/event/tonight-at-the-improv-ft-hollywood-improv-the-main-room-tickets/15086473",
+        "image": "https://s1.ticketm.net/dam/a/aa7/8d4eeca4-892c-4aa1-a2d1-f7e9032f6aa7_RECOMENDATION_16_9.jpg"
       }
     ]
   }
