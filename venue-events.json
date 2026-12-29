@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27T20:18:13.819Z",
+  "generated": "2026-12-29T00:23:52.411Z",
   "venues": {
     "Hollywood Palladium": [
       {
@@ -473,13 +473,6 @@
     ],
     "Dolby Theatre": [
       {
-        "name": "Los Angeles Ballet Presents The Nutcracker",
-        "date": "2026-12-27",
-        "time": "14:00:00",
-        "url": "https://www.ticketmaster.com/los-angeles-ballet-presents-the-nutcracker-hollywood-california-12-27-2026/event/09006548CBC8EAE1",
-        "image": "https://s1.ticketm.net/dam/a/e1b/c69c19db-6190-435a-b3ff-4db8473d6e1b_RECOMENDATION_16_9.jpg"
-      },
-      {
         "name": "BenDeLaCreme Presents The Jinkx & DeLa Holiday Show",
         "date": "2026-12-30",
         "time": "19:00:00",
@@ -527,6 +520,13 @@
         "time": "20:00:00",
         "url": "https://www.ticketmaster.com/arkadi-dumikyan-hollywood-california-02-06-2027/event/090064D8851146ED",
         "image": "https://s1.ticketm.net/dam/e/32e/b38f9a4c-d4ff-4bab-98b3-dc7fce53632e_RECOMENDATION_16_9.jpg"
+      },
+      {
+        "name": "Natalia Jimenez - La Jimenez 2027",
+        "date": "2027-02-11",
+        "time": "20:00:00",
+        "url": "https://www.ticketmaster.com/natalia-jimenez-la-jimenez-2027-hollywood-california-02-11-2027/event/09006565D99E146A",
+        "image": "https://s1.ticketm.net/dam/a/ad5/c571b714-7218-409c-b182-8b63340dbad5_RECOMENDATION_16_9.jpg"
       }
     ],
     "Geffen Playhouse": [
@@ -767,7 +767,7 @@
         "date": "2026-12-30",
         "time": "19:30",
         "url": "https://www.eventbrite.com/e/wednesday-all-star-comedy-730pm-tickets-2002832800822",
-        "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195983068%2F2990051982791%2F1%2Foriginal.20261016-235918?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=44e90ccc223e20fdd03c9c64ea4f5664"
+        "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200500360%2F2989400506155%2F1%2Foriginal.20261228-233043?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=f1db0d90572ee041f057159ef5b907c7"
       },
       {
         "name": "Saturday Night All-Stars 7:30PM",
@@ -781,7 +781,7 @@
         "date": "2027-01-02",
         "time": "21:45",
         "url": "https://www.eventbrite.com/e/saturday-night-all-stars-945pm-tickets-2002834856972",
-        "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195982963%2F2990051982791%2F1%2Foriginal.20261016-235707?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=06b8523fa34fe345bd49fa87de6f19fb"
+        "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200502636%2F2989400506155%2F1%2Foriginal.20261229-002016?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=94bddeb75053f3a6e0f10d9721d6b819"
       },
       {
         "name": "Friday Night All-Stars 7:30PM",
@@ -807,42 +807,21 @@
     ],
     "Hollywood Improv": [
       {
-        "name": "The Comedy Spotlight ft. Nikki Glaser, Jesus Trejo, Damon Wayans Jr., Chris Millhouse, Gary Cannon and more TBA",
-        "date": "2026-12-27",
-        "time": "19:00:00",
-        "url": "https://www.ticketweb.com/event/the-comedy-spotlight-ft-nikki-hollywood-improv-the-main-room-tickets/14384584",
-        "image": "https://s1.ticketm.net/dam/a/aa7/8d4eeca4-892c-4aa1-a2d1-f7e9032f6aa7_RECOMENDATION_16_9.jpg"
-      },
-      {
-        "name": "Deon Cole: Does This Work?",
-        "date": "2026-12-27",
-        "time": "19:00:00",
-        "url": "https://www.ticketweb.com/event/deon-cole-does-this-work-hollywood-improv-the-lab-tickets/14411304",
-        "image": "https://s1.ticketm.net/dam/a/253/da895717-c4cd-40dd-9dd4-7130e750f253_RECOMENDATION_16_9.jpg"
-      },
-      {
-        "name": "The Comedy Spotlight ft. Nikki Glaser, Ian Edwards, Laurie Kilmartin, Chris Millhouse, Gary Cannon and more TBA",
-        "date": "2026-12-27",
-        "time": "21:15:00",
-        "url": "https://www.ticketweb.com/event/the-comedy-spotlight-ft-nikki-hollywood-improv-the-main-room-tickets/15137603",
-        "image": "https://s1.ticketm.net/dam/a/aa7/8d4eeca4-892c-4aa1-a2d1-f7e9032f6aa7_RECOMENDATION_16_9.jpg"
-      },
-      {
-        "name": "The Comedy Spotlight ft. Nikki Glaser, Iliza Shlesinger, Orny Adams, Mandal, Chris Millhouse",
+        "name": "The Comedy Spotlight ft. Nikki Glaser, Iliza Shlesinger, Preacher Lawson, Dean Delray, Orny Adams, Chris Millhouse",
         "date": "2026-12-28",
         "time": "19:15:00",
         "url": "https://www.ticketweb.com/event/the-comedy-spotlight-ft-nikki-hollywood-improv-the-main-room-tickets/14445954",
         "image": "https://s1.ticketm.net/dam/a/aa7/8d4eeca4-892c-4aa1-a2d1-f7e9032f6aa7_RECOMENDATION_16_9.jpg"
       },
       {
-        "name": "The OTHER Show ft. Adam Barnhardt, Lizzie Rose, Karen Haber, Daniel Lobell, Max Kestenbaum, America Hill, Yudhi Sharma, Lina Green, Ryan Clagg",
+        "name": "The OTHER Show ft. Adam Barnhardt, Lizzie Rose, Karen Haber, Daniel Lobell, Amy Ashton, America Hill, Yudhi Sharma, Lina Green, Ryan Clagg",
         "date": "2026-12-28",
         "time": "19:30:00",
         "url": "https://www.ticketweb.com/event/the-other-show-ft-adam-hollywood-improv-the-lab-tickets/14452124",
-        "image": "https://i.ticketweb.com/i/00/13/15/86/04_Edp.jpg?v=5"
+        "image": "https://i.ticketweb.com/i/00/13/15/86/04_Edp.jpg?v=7"
       },
       {
-        "name": "Improv Presents: MONDERAYS with Deray Davis & more",
+        "name": "Improv Presents: MONDERAYS with Deray Davis ft. G Thang, Jeff Horste, Na'im Lynn, Jamario McClain, James Davis  & more",
         "date": "2026-12-28",
         "time": "21:30:00",
         "url": "https://www.ticketweb.com/event/improv-presents-monderays-with-deray-hollywood-improv-the-main-room-tickets/14435854",
@@ -884,11 +863,11 @@
         "image": "https://s1.ticketm.net/dam/a/253/da895717-c4cd-40dd-9dd4-7130e750f253_RECOMENDATION_16_9.jpg"
       },
       {
-        "name": "Set Me Up ft. Vinny Fasline, Tony Pape and more TBA",
+        "name": "Set Me Up ft. Vinny Fasline, Tony Pape, Danny Jolles, Kira Soltanovich, James Davis and more TBA",
         "date": "2026-12-29",
         "time": "21:45:00",
         "url": "https://www.ticketweb.com/event/set-me-up-ft-vinny-hollywood-improv-the-main-room-tickets/15127173",
-        "image": "https://i.ticketweb.com/i/00/13/71/51/43_Edp.jpg?v=3"
+        "image": "https://i.ticketweb.com/i/00/13/71/51/43_Edp.jpg?v=4"
       },
       {
         "name": "Happy Hour Open Mic",
@@ -905,11 +884,39 @@
         "image": "https://s1.ticketm.net/dam/a/aa7/8d4eeca4-892c-4aa1-a2d1-f7e9032f6aa7_RECOMENDATION_16_9.jpg"
       },
       {
-        "name": "Tonight at the Improv ft. Nikki Glaser, Iliza Shlesinger, Bassem Youssef, Brittany Furlan, Faysal Lawrence, Jay Washington, and more TBA",
+        "name": "Hardy Party ft. Nikki Glaser, Shannon Hardy, Julia Li, Juliet Daniel, Barry Under Your Bed, Mimi Landru, Peter Kim, Kate Lav, Carmen Christopher and more TBA",
+        "date": "2026-12-30",
+        "time": "20:30:00",
+        "url": "https://www.ticketweb.com/event/hardy-party-ft-nikki-glaser-hollywood-improv-the-lab-tickets/14421624",
+        "image": "https://s1.ticketm.net/dam/a/aa7/8d4eeca4-892c-4aa1-a2d1-f7e9032f6aa7_RECOMENDATION_16_9.jpg"
+      },
+      {
+        "name": "Tonight at the Improv ft. Nikki Glaser, Tiffany Haddish, Bassem Youssef, Brittany Furlan, Faysal Lawrence, Jay Washington, and more TBA",
         "date": "2026-12-30",
         "time": "21:30:00",
         "url": "https://www.ticketweb.com/event/tonight-at-the-improv-ft-hollywood-improv-the-main-room-tickets/15086473",
         "image": "https://s1.ticketm.net/dam/a/aa7/8d4eeca4-892c-4aa1-a2d1-f7e9032f6aa7_RECOMENDATION_16_9.jpg"
+      },
+      {
+        "name": "New Year's Eve At The Improv ft. Nikki Glaser, Pete Holmes, Ron Funches, Eddie Pepitone, Kira Soltanovich, Andre Kelley and more TBA",
+        "date": "2026-12-31",
+        "time": "19:30:00",
+        "url": "https://www.ticketweb.com/event/new-years-eve-at-the-hollywood-improv-the-main-room-tickets/15114003",
+        "image": "https://s1.ticketm.net/dam/a/aa7/8d4eeca4-892c-4aa1-a2d1-f7e9032f6aa7_RECOMENDATION_16_9.jpg"
+      },
+      {
+        "name": "New Year's Eve At The Improv ft. Nikki Glaser, Iliza Shlesinger, Craig Conant, Natasha Leggero, Moshe Kasher, Frankie Quinones, Julia Hladkowicz and more TBA",
+        "date": "2026-12-31",
+        "time": "21:30:00",
+        "url": "https://www.ticketweb.com/event/new-years-eve-at-the-hollywood-improv-the-main-room-tickets/15114013",
+        "image": "https://s1.ticketm.net/dam/a/aa7/8d4eeca4-892c-4aa1-a2d1-f7e9032f6aa7_RECOMENDATION_16_9.jpg"
+      },
+      {
+        "name": "Lewis Belt",
+        "date": "2027-01-01",
+        "time": "20:00:00",
+        "url": "https://www.ticketweb.com/event/lewis-belt-hollywood-improv-the-lab-tickets/15124883",
+        "image": "https://i.ticketweb.com/i/00/13/71/28/03_Edp.jpg?v=2"
       }
     ]
   }
