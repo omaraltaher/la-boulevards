@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T23:48:53.483Z",
+  "generated": "2026-12-31T21:41:03.179Z",
   "venues": {
     "Hollywood Palladium": [
       {
@@ -120,13 +120,6 @@
     ],
     "Avalon Hollywood": [
       {
-        "name": "SVDDEN DEATH",
-        "date": "2026-12-30",
-        "time": "22:00:00",
-        "url": "https://www.ticketweb.com/event/svdden-death-avalon-hollywood-tickets/14373574",
-        "image": "https://s1.ticketm.net/dam/a/fe0/d182ebdd-f35f-49c0-ac03-c1f9b28d8fe0_1842761_RECOMENDATION_16_9.jpg"
-      },
-      {
         "name": "Oliver Heldens",
         "date": "2026-12-31",
         "time": "21:00:00",
@@ -174,6 +167,13 @@
         "time": "22:00:00",
         "url": "https://www.ticketweb.com/event/rommii-avalon-hollywood-tickets/14422604",
         "image": "https://s1.ticketm.net/dam/a/78e/5d5426a2-6944-4447-af57-2b1a54e0d78e_RECOMENDATION_16_9.jpg"
+      },
+      {
+        "name": "Joyryde",
+        "date": "2027-01-23",
+        "time": "22:00:00",
+        "url": "https://www.ticketweb.com/event/joyryde-avalon-hollywood-tickets/14443444",
+        "image": "https://s1.ticketm.net/dam/a/27e/3ac6e77a-02f9-4ec8-a2f7-36b54ecd527e_558821_RECOMENDATION_16_9.jpg"
       }
     ],
     "The Novo": [
@@ -473,13 +473,6 @@
     ],
     "Dolby Theatre": [
       {
-        "name": "BenDeLaCreme Presents The Jinkx & DeLa Holiday Show",
-        "date": "2026-12-30",
-        "time": "19:00:00",
-        "url": "https://www.ticketmaster.com/bendelacreme-presents-the-jinkx-dela-holiday-hollywood-california-12-30-2026/event/090064DCB68468F4",
-        "image": "https://s1.ticketm.net/dam/a/799/88cd42b1-2e80-4e50-be43-64f1b1ce4799_RECOMENDATION_16_9.jpg"
-      },
-      {
         "name": "Chris D'Elia",
         "date": "2026-12-31",
         "time": "19:30:00",
@@ -527,6 +520,13 @@
         "time": "20:00:00",
         "url": "https://www.ticketmaster.com/natalia-jimenez-la-jimenez-2027-hollywood-california-02-11-2027/event/09006565D99E146A",
         "image": "https://s1.ticketm.net/dam/a/ad5/c571b714-7218-409c-b182-8b63340dbad5_RECOMENDATION_16_9.jpg"
+      },
+      {
+        "name": "Sleepless In Seattle Live In Concert",
+        "date": "2027-02-12",
+        "time": "20:00:00",
+        "url": "https://www.ticketmaster.com/sleepless-in-seattle-live-in-concert-hollywood-california-02-12-2027/event/090065659EB897E9",
+        "image": null
       }
     ],
     "Geffen Playhouse": [
@@ -749,18 +749,11 @@
     "The Comedy Store": [],
     "Laugh Factory": [
       {
-        "name": "Wednesday All-Star Comedy 7:30PM",
-        "date": "2026-12-30",
-        "time": "19:30",
-        "url": "https://www.eventbrite.com/e/wednesday-all-star-comedy-730pm-tickets-2002832800822",
-        "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200500360%2F2989400506155%2F1%2Foriginal.20261228-233043?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=f1db0d90572ee041f057159ef5b907c7"
-      },
-      {
         "name": "Saturday Night All-Stars 7:30PM",
         "date": "2027-01-02",
         "time": "19:30",
         "url": "https://www.eventbrite.com/e/saturday-night-all-stars-730pm-tickets-2002834372523",
-        "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200551445%2F2989400506155%2F1%2Foriginal.20261229-215649?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=6ad60b8e355ed51f9e6ee0a9288dd3b0"
+        "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200627304%2F2986605123498%2F1%2Foriginal.20261231-082514?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=c5f3c8fd28f33bcf307065e858ae6936"
       },
       {
         "name": "Saturday Night All-Stars 9:45PM",
@@ -774,7 +767,7 @@
         "date": "2027-01-05",
         "time": "19:45",
         "url": "https://www.eventbrite.com/e/rubee-tuesdays-745pm-tickets-2003685384924",
-        "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1173156473%2F2986605123498%2F1%2Foriginal.20251217-200747?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=4d1d7b2ada1d6281149234c1585d9b46"
+        "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200620351%2F2989400506155%2F1%2Foriginal.20261231-031848?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=20406e26b8fb2eb2b312e84221686049"
       },
       {
         "name": "Tuesday All-Star Comedy 10:00PM",
@@ -782,6 +775,13 @@
         "time": "22:00",
         "url": "https://www.eventbrite.com/e/tuesday-all-star-comedy-1000pm-tickets-2003685610599",
         "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195983071%2F2990051982791%2F1%2Foriginal.20261016-235920?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=1b1a788a6bb360dc2d8ce5abe50c5d54"
+      },
+      {
+        "name": "Full Cup No Filter 7:30PM",
+        "date": "2027-01-06",
+        "time": "19:30",
+        "url": "https://www.eventbrite.com/e/full-cup-no-filter-730pm-tickets-2003685674791",
+        "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199796798%2F3009370122762%2F1%2Foriginal.20261214-234518?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=b8edbef55602fac5380e09514259b087"
       },
       {
         "name": "Friday Night All-Stars 7:30PM",
@@ -807,35 +807,7 @@
     ],
     "Hollywood Improv": [
       {
-        "name": "Happy Hour Open Mic",
-        "date": "2026-12-30",
-        "time": "17:15:00",
-        "url": "https://www.ticketweb.com/event/happy-hour-open-mic-hollywood-improv-the-lab-tickets/14427174",
-        "image": "https://i.ticketweb.com/i/00/13/13/62/64_Edp.jpg?v=4"
-      },
-      {
-        "name": "The Comedy Spotlight ft. Nikki Glaser, Iliza Shlesinger, Preacher Lawson, Orny Adams, Chris Millhouse, Jay Washington, and more TBA",
-        "date": "2026-12-30",
-        "time": "19:30:00",
-        "url": "https://www.ticketweb.com/event/the-comedy-spotlight-ft-nikki-hollywood-improv-the-main-room-tickets/15080763",
-        "image": "https://s1.ticketm.net/dam/a/aa7/8d4eeca4-892c-4aa1-a2d1-f7e9032f6aa7_RECOMENDATION_16_9.jpg"
-      },
-      {
-        "name": "Hardy Party ft. Nikki Glaser, Shannon Hardy, Julia Li, Juliet Daniel, Barry Under Your Bed, Mimi Landru, Peter Kim, Kate Lav, Carmen Christopher and more TBA",
-        "date": "2026-12-30",
-        "time": "20:30:00",
-        "url": "https://www.ticketweb.com/event/hardy-party-ft-nikki-glaser-hollywood-improv-the-lab-tickets/14421624",
-        "image": "https://s1.ticketm.net/dam/a/aa7/8d4eeca4-892c-4aa1-a2d1-f7e9032f6aa7_RECOMENDATION_16_9.jpg"
-      },
-      {
-        "name": "Tonight at the Improv ft. Nikki Glaser, Tiffany Haddish, Bassem Youssef, Brittany Furlan, Faysal Lawrence, Jay Washington, and more TBA",
-        "date": "2026-12-30",
-        "time": "21:30:00",
-        "url": "https://www.ticketweb.com/event/tonight-at-the-improv-ft-hollywood-improv-the-main-room-tickets/15086473",
-        "image": "https://s1.ticketm.net/dam/a/aa7/8d4eeca4-892c-4aa1-a2d1-f7e9032f6aa7_RECOMENDATION_16_9.jpg"
-      },
-      {
-        "name": "New Year's Eve At The Improv ft. Nikki Glaser, Ron Funches, Eddie Pepitone, Kira Soltanovich, Doug Benson, Andre Kelley and more TBA",
+        "name": "New Year's Eve At The Improv ft. Nikki Glaser, Ron Funches, Francisco Ramos, Kira Soltanovich, Doug Benson, Andre Kelley and more TBA",
         "date": "2026-12-31",
         "time": "19:30:00",
         "url": "https://www.ticketweb.com/event/new-years-eve-at-the-hollywood-improv-the-main-room-tickets/15114003",
@@ -856,21 +828,21 @@
         "image": "https://s1.ticketm.net/dam/a/aa7/8d4eeca4-892c-4aa1-a2d1-f7e9032f6aa7_RECOMENDATION_16_9.jpg"
       },
       {
-        "name": "Lewis Belt",
+        "name": "Lewis Belt ft. Precious Hall",
         "date": "2027-01-01",
         "time": "20:00:00",
-        "url": "https://www.ticketweb.com/event/lewis-belt-hollywood-improv-the-lab-tickets/15124883",
-        "image": "https://i.ticketweb.com/i/00/13/71/28/03_Edp.jpg?v=2"
+        "url": "https://www.ticketweb.com/event/lewis-belt-ft-precious-hall-hollywood-improv-the-lab-tickets/15124883",
+        "image": "https://i.ticketweb.com/i/00/13/71/28/03_Edp.jpg?v=3"
       },
       {
-        "name": "Tonight at the Improv ft. Megan Gailey, Simon Gibson, Katherine Blanford, Mike Estime, Jay Washington, and More TBA",
+        "name": "Tonight at the Improv ft. Katherine Blanford, Rachel Scanlon, Megan Gailey, Simon Gibson, Mike Estime, Brent Weinbach, Jay Washington and More TBA",
         "date": "2027-01-01",
         "time": "21:30:00",
         "url": "https://www.ticketweb.com/event/tonight-at-the-improv-ft-hollywood-improv-the-main-room-tickets/15091533",
-        "image": "https://i.ticketweb.com/i/00/13/72/23/43_Edp.jpg?v=7"
+        "image": "https://i.ticketweb.com/i/00/13/72/23/43_Edp.jpg?v=11"
       },
       {
-        "name": "Tonight at the Improv ft. Nikki Glaser, Melissa Villasenor, Ian Bagg, Orny Adams, Frazer Smith and more TBA",
+        "name": "Tonight at the Improv ft. Nikki Glaser, Melissa Villasenor, Ian Bagg, Orny Adams, Jay Larson, Frazer Smith and more TBA",
         "date": "2027-01-02",
         "time": "19:00:00",
         "url": "https://www.ticketweb.com/event/tonight-at-the-improv-ft-hollywood-improv-the-main-room-tickets/15091623",
@@ -891,6 +863,13 @@
         "image": "https://s1.ticketm.net/dam/a/aa7/8d4eeca4-892c-4aa1-a2d1-f7e9032f6aa7_RECOMENDATION_16_9.jpg"
       },
       {
+        "name": "Tonight at the Improv ft. Nikki Glaser, Brett Gelman, Amir K, Jessie Jetski Johnson, Kevin Sullivan, Cid Williams, and more TBA",
+        "date": "2027-01-03",
+        "time": "19:00:00",
+        "url": "https://www.ticketweb.com/event/tonight-at-the-improv-ft-hollywood-improv-the-main-room-tickets/15091773",
+        "image": "https://s1.ticketm.net/dam/a/aa7/8d4eeca4-892c-4aa1-a2d1-f7e9032f6aa7_RECOMENDATION_16_9.jpg"
+      },
+      {
         "name": "Deon Cole: Does This Work?",
         "date": "2027-01-03",
         "time": "19:00:00",
@@ -898,11 +877,32 @@
         "image": "https://s1.ticketm.net/dam/a/253/da895717-c4cd-40dd-9dd4-7130e750f253_RECOMENDATION_16_9.jpg"
       },
       {
+        "name": "Tonight at the Improv ft.Nikki Glaser, Anthony Jeselnik, Tiffany Haddish, Jay Leno, Brian Monarch, Heather Pasternak and More TBA",
+        "date": "2027-01-04",
+        "time": "19:15:00",
+        "url": "https://www.ticketweb.com/event/tonight-at-the-improv-ftnikki-hollywood-improv-the-main-room-tickets/15091873",
+        "image": "https://s1.ticketm.net/dam/a/aa7/8d4eeca4-892c-4aa1-a2d1-f7e9032f6aa7_RECOMENDATION_16_9.jpg"
+      },
+      {
         "name": "New Joke Night ft. J.F. Harris, Mike Falzone and more TBA",
         "date": "2027-01-04",
         "time": "19:30:00",
         "url": "https://www.ticketweb.com/event/new-joke-night-ft-jf-hollywood-improv-the-lab-tickets/15058633",
         "image": "https://s1.ticketm.net/dam/a/e8a/094e4fb5-6947-45cc-a457-852c04fa1e8a_1526661_RECOMENDATION_16_9.jpg"
+      },
+      {
+        "name": "Deon Cole: Does This Work?",
+        "date": "2027-01-04",
+        "time": "21:30:00",
+        "url": "https://www.ticketweb.com/event/deon-cole-does-this-work-hollywood-improv-the-lab-tickets/15106603",
+        "image": "https://s1.ticketm.net/dam/a/253/da895717-c4cd-40dd-9dd4-7130e750f253_RECOMENDATION_16_9.jpg"
+      },
+      {
+        "name": "Lab Work hosted by Andy Benedetti ft. Andy Benedetti",
+        "date": "2027-01-05",
+        "time": "17:15:00",
+        "url": "https://www.ticketweb.com/event/lab-work-hosted-by-andy-hollywood-improv-the-lab-tickets/15122773",
+        "image": "https://i.ticketweb.com/i/00/13/73/01/03_Edp.jpg?v=2"
       }
     ]
   }
