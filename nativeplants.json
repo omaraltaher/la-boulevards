@@ -1,6 +1,198 @@
 {
-  "generated": "2026-12-02T10:02:10.165Z",
+  "generated": "2027-01-01T19:25:23.859Z",
   "plants": [
+    {
+      "lat": 33.8403,
+      "lon": -117.7347,
+      "species": "California Poppy",
+      "date": "2026-12-28",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/779610727/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422687177"
+    },
+    {
+      "lat": 34.1244,
+      "lon": -118.2884,
+      "species": "California Poppy",
+      "date": "2026-12-28",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/779019744/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422389116"
+    },
+    {
+      "lat": 33.9269,
+      "lon": -117.7028,
+      "species": "California Poppy",
+      "date": "2026-12-28",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/778910660/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422337438"
+    },
+    {
+      "lat": 34.0669,
+      "lon": -117.79,
+      "species": "California Poppy",
+      "date": "2026-12-27",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/778492419/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422133677"
+    },
+    {
+      "lat": 34.4424,
+      "lon": -118.2168,
+      "species": "California Poppy",
+      "date": "2026-12-27",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/778440345/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422107784"
+    },
+    {
+      "lat": 33.9277,
+      "lon": -117.7129,
+      "species": "California Poppy",
+      "date": "2026-12-26",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/778285978/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422030979"
+    },
+    {
+      "lat": 34.3108,
+      "lon": -118.529,
+      "species": "California Poppy",
+      "date": "2026-12-24",
+      "photo": "https://static.inaturalist.org/photos/777567586/small.jpg",
+      "url": "https://www.inaturalist.org/observations/421680150"
+    },
+    {
+      "lat": 34.1196,
+      "lon": -118.2952,
+      "species": "California Poppy",
+      "date": "2026-12-23",
+      "photo": "https://static.inaturalist.org/photos/777281337/small.jpg",
+      "url": "https://www.inaturalist.org/observations/421539160"
+    },
+    {
+      "lat": 33.805,
+      "lon": -117.7636,
+      "species": "California Poppy",
+      "date": "2026-12-22",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/776985172/small.jpg",
+      "url": "https://www.inaturalist.org/observations/421397126"
+    },
+    {
+      "lat": 33.852,
+      "lon": -118.3718,
+      "species": "California Poppy",
+      "date": "2026-12-21",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/776673483/small.jpg",
+      "url": "https://www.inaturalist.org/observations/421247114"
+    },
+    {
+      "lat": 33.7376,
+      "lon": -117.6693,
+      "species": "California Poppy",
+      "date": "2026-12-20",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/776428447/small.jpg",
+      "url": "https://www.inaturalist.org/observations/421129638"
+    },
+    {
+      "lat": 33.886,
+      "lon": -118.0934,
+      "species": "California Poppy",
+      "date": "2026-12-19",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/775961464/small.jpg",
+      "url": "https://www.inaturalist.org/observations/420899763"
+    },
+    {
+      "lat": 33.8282,
+      "lon": -118.3427,
+      "species": "California Poppy",
+      "date": "2026-12-17",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/775535200/small.jpg",
+      "url": "https://www.inaturalist.org/observations/420675855"
+    },
+    {
+      "lat": 34.2012,
+      "lon": -118.2106,
+      "species": "California Poppy",
+      "date": "2026-12-14",
+      "photo": "https://static.inaturalist.org/photos/774617366/small.jpg",
+      "url": "https://www.inaturalist.org/observations/420238432"
+    },
+    {
+      "lat": 33.823,
+      "lon": -118.3902,
+      "species": "California Poppy",
+      "date": "2026-12-13",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/774285800/small.jpg",
+      "url": "https://www.inaturalist.org/observations/420073426"
+    },
+    {
+      "lat": 34.1412,
+      "lon": -118.0829,
+      "species": "California Poppy",
+      "date": "2026-12-13",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/774210050/small.jpg",
+      "url": "https://www.inaturalist.org/observations/420037891"
+    },
+    {
+      "lat": 34.2455,
+      "lon": -117.9065,
+      "species": "California Poppy",
+      "date": "2026-12-12",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/774057376/small.jpg",
+      "url": "https://www.inaturalist.org/observations/419962242"
+    },
+    {
+      "lat": 33.8526,
+      "lon": -117.7125,
+      "species": "California Poppy",
+      "date": "2026-12-12",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/774392660/small.jpg",
+      "url": "https://www.inaturalist.org/observations/420126044"
+    },
+    {
+      "lat": 34.0033,
+      "lon": -118.3859,
+      "species": "California Poppy",
+      "date": "2026-12-12",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/773904891/small.jpg",
+      "url": "https://www.inaturalist.org/observations/419888771"
+    },
+    {
+      "lat": 33.8558,
+      "lon": -117.7089,
+      "species": "California Poppy",
+      "date": "2026-12-12",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/774407938/small.jpg",
+      "url": "https://www.inaturalist.org/observations/420133295"
+    },
+    {
+      "lat": 33.9453,
+      "lon": -118.1714,
+      "species": "California Poppy",
+      "date": "2026-12-11",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/773562705/small.jpg",
+      "url": "https://www.inaturalist.org/observations/419719308"
+    },
+    {
+      "lat": 34.0196,
+      "lon": -118.4918,
+      "species": "California Poppy",
+      "date": "2026-12-08",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/772748404/small.jpg",
+      "url": "https://www.inaturalist.org/observations/419322423"
+    },
+    {
+      "lat": 34.2051,
+      "lon": -118.3097,
+      "species": "California Poppy",
+      "date": "2026-12-08",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/772743374/small.jpg",
+      "url": "https://www.inaturalist.org/observations/419319707"
+    },
+    {
+      "lat": 33.831,
+      "lon": -118.374,
+      "species": "California Poppy",
+      "date": "2026-12-05",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/771695030/small.jpg",
+      "url": "https://www.inaturalist.org/observations/418812812"
+    },
     {
       "lat": 33.9629,
       "lon": -117.6755,
@@ -18,20 +210,20 @@
       "url": "https://www.inaturalist.org/observations/417140415"
     },
     {
+      "lat": 34.1271,
+      "lon": -118.2118,
+      "species": "California Poppy",
+      "date": "2026-11-26",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/779907087/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422834984"
+    },
+    {
       "lat": 34.1793,
       "lon": -117.9893,
       "species": "California Poppy",
       "date": "2026-11-26",
       "photo": "https://static.inaturalist.org/photos/768318579/small.jpg",
       "url": "https://www.inaturalist.org/observations/417127601"
-    },
-    {
-      "lat": 33.8155,
-      "lon": -118.3909,
-      "species": "California Poppy",
-      "date": "2026-11-25",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/767960906/small.jpg",
-      "url": "https://www.inaturalist.org/observations/416948594"
     },
     {
       "lat": 34.1743,
@@ -90,12 +282,12 @@
       "url": "https://www.inaturalist.org/observations/414227753"
     },
     {
-      "lat": 33.9453,
-      "lon": -118.1714,
+      "lat": 33.8322,
+      "lon": -118.3904,
       "species": "California Poppy",
       "date": "2026-11-06",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/760652168/small.jpg",
-      "url": "https://www.inaturalist.org/observations/413299852"
+      "photo": "https://static.inaturalist.org/photos/780231992/small.jpg",
+      "url": "https://www.inaturalist.org/observations/423006258"
     },
     {
       "lat": 34.4038,
@@ -240,14 +432,6 @@
       "date": "2026-09-17",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/736189667/small.jpg",
       "url": "https://www.inaturalist.org/observations/401117896"
-    },
-    {
-      "lat": 33.8251,
-      "lon": -118.342,
-      "species": "California Poppy",
-      "date": "2026-09-12",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/733765737/small.jpg",
-      "url": "https://www.inaturalist.org/observations/399907955"
     },
     {
       "lat": 34.0907,
@@ -552,14 +736,6 @@
       "date": "2026-07-04",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/691781278/small.jpg",
       "url": "https://www.inaturalist.org/observations/378252592"
-    },
-    {
-      "lat": 33.7955,
-      "lon": -117.7563,
-      "species": "California Poppy",
-      "date": "2026-07-04",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/691735917/small.jpg",
-      "url": "https://www.inaturalist.org/observations/378229943"
     },
     {
       "lat": 33.921,
@@ -1074,14 +1250,6 @@
       "url": "https://www.inaturalist.org/observations/365233881"
     },
     {
-      "lat": 33.8539,
-      "lon": -118.3716,
-      "species": "California Poppy",
-      "date": "2026-05-24",
-      "photo": "https://static.inaturalist.org/photos/666130900/small.jpg",
-      "url": "https://www.inaturalist.org/observations/364878063"
-    },
-    {
       "lat": 34.0341,
       "lon": -118.8084,
       "species": "California Poppy",
@@ -1112,14 +1280,6 @@
       "date": "2026-05-23",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/665327767/small.jpg",
       "url": "https://www.inaturalist.org/observations/364453979"
-    },
-    {
-      "lat": 34.2451,
-      "lon": -117.9065,
-      "species": "California Poppy",
-      "date": "2026-05-23",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/665473288/small.jpg",
-      "url": "https://www.inaturalist.org/observations/364528027"
     },
     {
       "lat": 34.2145,
@@ -1224,14 +1384,6 @@
       "date": "2026-05-18",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/680575081/small.jpg",
       "url": "https://www.inaturalist.org/observations/372444547"
-    },
-    {
-      "lat": 34.1152,
-      "lon": -118.2836,
-      "species": "California Poppy",
-      "date": "2026-05-17",
-      "photo": "https://static.inaturalist.org/photos/662387472/small.jpg",
-      "url": "https://www.inaturalist.org/observations/362897463"
     },
     {
       "lat": 34.15,
@@ -1466,12 +1618,12 @@
       "url": "https://www.inaturalist.org/observations/360721372"
     },
     {
-      "lat": 34.0032,
-      "lon": -118.3856,
+      "lat": 34.3613,
+      "lon": -118.5572,
       "species": "California Poppy",
       "date": "2026-05-09",
-      "photo": "https://static.inaturalist.org/photos/657591481/small.jpg",
-      "url": "https://www.inaturalist.org/observations/360382774"
+      "photo": "https://static.inaturalist.org/photos/779540954/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422649580"
     },
     {
       "lat": 34.1109,
@@ -1538,14 +1690,6 @@
       "url": "https://www.inaturalist.org/observations/359553597"
     },
     {
-      "lat": 34.2021,
-      "lon": -118.3091,
-      "species": "California Poppy",
-      "date": "2026-05-06",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/655093478/small.jpg",
-      "url": "https://www.inaturalist.org/observations/359069144"
-    },
-    {
       "lat": 34.1733,
       "lon": -118.4573,
       "species": "California Poppy",
@@ -1560,14 +1704,6 @@
       "date": "2026-05-04",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/653895378/small.jpg",
       "url": "https://www.inaturalist.org/observations/358445626"
-    },
-    {
-      "lat": 34.2013,
-      "lon": -118.211,
-      "species": "California Poppy",
-      "date": "2026-05-04",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/653890024/small.jpg",
-      "url": "https://www.inaturalist.org/observations/358444525"
     },
     {
       "lat": 34.1078,
@@ -1680,14 +1816,6 @@
       "date": "2026-05-01",
       "photo": "https://static.inaturalist.org/photos/651694906/small.jpg",
       "url": "https://www.inaturalist.org/observations/357316663"
-    },
-    {
-      "lat": 34.0118,
-      "lon": -118.4924,
-      "species": "California Poppy",
-      "date": "2026-05-01",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/651904868/small.jpg",
-      "url": "https://www.inaturalist.org/observations/357418622"
     },
     {
       "lat": 34.1617,
@@ -1816,14 +1944,6 @@
       "date": "2026-04-26",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/656106111/small.jpg",
       "url": "https://www.inaturalist.org/observations/359597024"
-    },
-    {
-      "lat": 34.3657,
-      "lon": -118.563,
-      "species": "California Poppy",
-      "date": "2026-04-26",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/647163822/small.jpg",
-      "url": "https://www.inaturalist.org/observations/354781403"
     },
     {
       "lat": 33.9935,
@@ -2050,6 +2170,14 @@
       "url": "https://www.inaturalist.org/observations/352396267"
     },
     {
+      "lat": 34.6608,
+      "lon": -118.3527,
+      "species": "California Poppy",
+      "date": "2026-04-23",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/779757118/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422758550"
+    },
+    {
       "lat": 34.0029,
       "lon": -118.3912,
       "species": "California Poppy",
@@ -2098,6 +2226,14 @@
       "url": "https://www.inaturalist.org/observations/353775891"
     },
     {
+      "lat": 34.2071,
+      "lon": -118.7407,
+      "species": "California Poppy",
+      "date": "2026-04-19",
+      "photo": "https://static.inaturalist.org/photos/778204280/small.jpg",
+      "url": "https://www.inaturalist.org/observations/421991123"
+    },
+    {
       "lat": 34.1984,
       "lon": -118.1688,
       "species": "California Poppy",
@@ -2114,12 +2250,20 @@
       "url": "https://www.inaturalist.org/observations/351184443"
     },
     {
-      "lat": 33.8436,
-      "lon": -118.3711,
+      "lat": 34.3183,
+      "lon": -118.8733,
       "species": "California Poppy",
       "date": "2026-04-18",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/640237233/small.jpg",
-      "url": "https://www.inaturalist.org/observations/350870116"
+      "photo": "https://static.inaturalist.org/photos/777971361/small.jpg",
+      "url": "https://www.inaturalist.org/observations/421876884"
+    },
+    {
+      "lat": 34.3359,
+      "lon": -118.8528,
+      "species": "California Poppy",
+      "date": "2026-04-18",
+      "photo": "https://static.inaturalist.org/photos/777961000/small.jpg",
+      "url": "https://www.inaturalist.org/observations/421871984"
     },
     {
       "lat": 34.4287,
@@ -2210,14 +2354,6 @@
       "url": "https://www.inaturalist.org/observations/350175570"
     },
     {
-      "lat": 34.1268,
-      "lon": -118.2108,
-      "species": "California Poppy",
-      "date": "2026-04-15",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/638744883/small.jpg",
-      "url": "https://www.inaturalist.org/observations/350104013"
-    },
-    {
       "lat": 34.7957,
       "lon": -118.5675,
       "species": "California Poppy",
@@ -2232,14 +2368,6 @@
       "date": "2026-04-15",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/638879639/small.jpg",
       "url": "https://www.inaturalist.org/observations/350072000"
-    },
-    {
-      "lat": 34.317,
-      "lon": -118.8738,
-      "species": "California Poppy",
-      "date": "2026-04-14",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/652809946/small.jpg",
-      "url": "https://www.inaturalist.org/observations/357889529"
     },
     {
       "lat": 34.0494,
@@ -2394,14 +2522,6 @@
       "url": "https://www.inaturalist.org/observations/347989614"
     },
     {
-      "lat": 33.8417,
-      "lon": -117.735,
-      "species": "California Poppy",
-      "date": "2026-04-06",
-      "photo": "https://static.inaturalist.org/photos/634489879/small.jpg",
-      "url": "https://www.inaturalist.org/observations/347943486"
-    },
-    {
       "lat": 34.2388,
       "lon": -118.5272,
       "species": "California Poppy",
@@ -2440,14 +2560,6 @@
       "date": "2026-04-04",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/637499792/small.jpg",
       "url": "https://www.inaturalist.org/observations/349464112"
-    },
-    {
-      "lat": 33.9219,
-      "lon": -117.6942,
-      "species": "California Poppy",
-      "date": "2026-04-04",
-      "photo": "https://static.inaturalist.org/photos/633488467/small.jpg",
-      "url": "https://www.inaturalist.org/observations/347437361"
     },
     {
       "lat": 33.9349,
@@ -2560,6 +2672,14 @@
       "date": "2026-03-30",
       "photo": "https://static.inaturalist.org/photos/631143108/small.jpg",
       "url": "https://www.inaturalist.org/observations/346254972"
+    },
+    {
+      "lat": 34.4128,
+      "lon": -117.8587,
+      "species": "California Poppy",
+      "date": "2026-03-29",
+      "photo": "https://static.inaturalist.org/photos/777647311/small.jpg",
+      "url": "https://www.inaturalist.org/observations/421719827"
     },
     {
       "lat": 34.7752,
@@ -2680,14 +2800,6 @@
       "date": "2026-03-25",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/628918427/small.jpg",
       "url": "https://www.inaturalist.org/observations/345127636"
-    },
-    {
-      "lat": 33.8333,
-      "lon": -118.3903,
-      "species": "California Poppy",
-      "date": "2026-03-25",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/628904094/small.jpg",
-      "url": "https://www.inaturalist.org/observations/345119594"
     },
     {
       "lat": 34.0861,
@@ -2834,12 +2946,12 @@
       "url": "https://www.inaturalist.org/observations/344325465"
     },
     {
-      "lat": 34.4137,
-      "lon": -117.8586,
+      "lat": 34.7384,
+      "lon": -118.5135,
       "species": "California Poppy",
       "date": "2026-03-21",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/627339779/small.jpg",
-      "url": "https://www.inaturalist.org/observations/344313514"
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/779364954/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422561982"
     },
     {
       "lat": 34.1913,
@@ -3146,6 +3258,14 @@
       "url": "https://www.inaturalist.org/observations/341959066"
     },
     {
+      "lat": 34.0781,
+      "lon": -118.6808,
+      "species": "California Poppy",
+      "date": "2026-03-07",
+      "photo": "https://static.inaturalist.org/photos/775477811/small.jpg",
+      "url": "https://www.inaturalist.org/observations/420667474"
+    },
+    {
       "lat": 34.6065,
       "lon": -118.5083,
       "species": "California Poppy",
@@ -3192,14 +3312,6 @@
       "date": "2026-03-05",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/621576511/small.jpg",
       "url": "https://www.inaturalist.org/observations/341440697"
-    },
-    {
-      "lat": 33.859,
-      "lon": -117.6906,
-      "species": "California Poppy",
-      "date": "2026-03-04",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/621358178/small.jpg",
-      "url": "https://www.inaturalist.org/observations/341334702"
     },
     {
       "lat": 33.9765,
@@ -3288,14 +3400,6 @@
       "date": "2026-03-01",
       "photo": "https://static.inaturalist.org/photos/620337717/small.jpg",
       "url": "https://www.inaturalist.org/observations/340840263"
-    },
-    {
-      "lat": 33.7363,
-      "lon": -117.6677,
-      "species": "California Poppy",
-      "date": "2026-03-01",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/620717211/small.jpg",
-      "url": "https://www.inaturalist.org/observations/341025572"
     },
     {
       "lat": 34.2206,
@@ -3482,14 +3586,6 @@
       "url": "https://www.inaturalist.org/observations/338813709"
     },
     {
-      "lat": 34.2054,
-      "lon": -118.7494,
-      "species": "California Poppy",
-      "date": "2026-02-15",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/616229335/small.jpg",
-      "url": "https://www.inaturalist.org/observations/338815230"
-    },
-    {
       "lat": 34.206,
       "lon": -118.7513,
       "species": "California Poppy",
@@ -3512,14 +3608,6 @@
       "date": "2026-02-15",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/619710215/small.jpg",
       "url": "https://www.inaturalist.org/observations/340528820"
-    },
-    {
-      "lat": 33.8581,
-      "lon": -117.7265,
-      "species": "California Poppy",
-      "date": "2026-02-14",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/615923957/small.jpg",
-      "url": "https://www.inaturalist.org/observations/338662087"
     },
     {
       "lat": 34.5012,
@@ -3634,6 +3722,14 @@
       "url": "https://www.inaturalist.org/observations/337019243"
     },
     {
+      "lat": 34.0827,
+      "lon": -118.7171,
+      "species": "California Poppy",
+      "date": "2026-01-30",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/777619063/small.jpg",
+      "url": "https://www.inaturalist.org/observations/421706047"
+    },
+    {
       "lat": 34.7942,
       "lon": -118.5807,
       "species": "California Poppy",
@@ -3658,20 +3754,20 @@
       "url": "https://www.inaturalist.org/observations/404113737"
     },
     {
+      "lat": 34.0621,
+      "lon": -118.6714,
+      "species": "California Poppy",
+      "date": "2026-01-23",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/777616546/small.jpg",
+      "url": "https://www.inaturalist.org/observations/421704694"
+    },
+    {
       "lat": 34.2642,
       "lon": -118.9076,
       "species": "California Poppy",
       "date": "2026-01-23",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/610216119/small.jpg",
       "url": "https://www.inaturalist.org/observations/335855785"
-    },
-    {
-      "lat": 33.9276,
-      "lon": -117.7128,
-      "species": "California Poppy",
-      "date": "2026-01-19",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/610099041/small.jpg",
-      "url": "https://www.inaturalist.org/observations/335798230"
     },
     {
       "lat": 34.2056,
@@ -3696,14 +3792,6 @@
       "date": "2026-01-11",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/607269719/small.jpg",
       "url": "https://www.inaturalist.org/observations/334404256"
-    },
-    {
-      "lat": 34.3357,
-      "lon": -118.8532,
-      "species": "California Poppy",
-      "date": "2026-01-08",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/607832903/small.jpg",
-      "url": "https://www.inaturalist.org/observations/334681807"
     },
     {
       "lat": 33.7989,
@@ -4192,14 +4280,6 @@
       "date": "2025-05-27",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/511695642/small.jpg",
       "url": "https://www.inaturalist.org/observations/284707263"
-    },
-    {
-      "lat": 34.1376,
-      "lon": -118.0845,
-      "species": "California Poppy",
-      "date": "2025-05-25",
-      "photo": "https://static.inaturalist.org/photos/510627398/small.jpg",
-      "url": "https://www.inaturalist.org/observations/284144749"
     },
     {
       "lat": 33.8536,
@@ -4720,14 +4800,6 @@
       "date": "2025-04-26",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/492876765/small.jpg",
       "url": "https://www.inaturalist.org/observations/274132419"
-    },
-    {
-      "lat": 34.129,
-      "lon": -118.3088,
-      "species": "California Poppy",
-      "date": "2025-04-25",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/491841540/small.jpeg",
-      "url": "https://www.inaturalist.org/observations/273411094"
     },
     {
       "lat": 34.0981,
@@ -5282,14 +5354,6 @@
       "url": "https://www.inaturalist.org/observations/262185036"
     },
     {
-      "lat": 33.8867,
-      "lon": -118.098,
-      "species": "California Poppy",
-      "date": "2025-02-18",
-      "photo": "https://static.inaturalist.org/photos/471065076/small.jpg",
-      "url": "https://www.inaturalist.org/observations/262183384"
-    },
-    {
       "lat": 34.198,
       "lon": -118.4799,
       "species": "California Poppy",
@@ -5600,6 +5664,14 @@
       "date": "2024-05-12",
       "photo": "https://static.inaturalist.org/photos/380753954/small.jpeg",
       "url": "https://www.inaturalist.org/observations/215366152"
+    },
+    {
+      "lat": 34.2252,
+      "lon": -118.331,
+      "species": "California Poppy",
+      "date": "2024-05-12",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/386116977/small.jpg",
+      "url": "https://www.inaturalist.org/observations/218212703"
     },
     {
       "lat": 34.3702,
@@ -6330,14 +6402,6 @@
       "url": "https://www.inaturalist.org/observations/171125607"
     },
     {
-      "lat": 34.3121,
-      "lon": -118.5212,
-      "species": "California Poppy",
-      "date": "2023-06-28",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/311983605/small.jpg",
-      "url": "https://www.inaturalist.org/observations/179219453"
-    },
-    {
       "lat": 34.1946,
       "lon": -118.1025,
       "species": "California Poppy",
@@ -6440,14 +6504,6 @@
       "date": "2023-05-30",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/284982671/small.jpg",
       "url": "https://www.inaturalist.org/observations/164691235"
-    },
-    {
-      "lat": 34.2245,
-      "lon": -118.3336,
-      "species": "California Poppy",
-      "date": "2023-05-29",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/284779547/small.jpg",
-      "url": "https://www.inaturalist.org/observations/164580038"
     },
     {
       "lat": 33.9898,
@@ -7104,14 +7160,6 @@
       "date": "2023-04-07",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/275731245/small.jpg",
       "url": "https://www.inaturalist.org/observations/159584623"
-    },
-    {
-      "lat": 34.0636,
-      "lon": -117.8064,
-      "species": "California Poppy",
-      "date": "2023-04-07",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/265769856/small.jpeg",
-      "url": "https://www.inaturalist.org/observations/153847949"
     },
     {
       "lat": 34.1335,
@@ -8058,14 +8106,6 @@
       "url": "https://www.inaturalist.org/observations/109289166"
     },
     {
-      "lat": 34.0771,
-      "lon": -118.6827,
-      "species": "California Poppy",
-      "date": "2022-03-20",
-      "photo": "https://static.inaturalist.org/photos/598418119/small.jpg",
-      "url": "https://www.inaturalist.org/observations/330057527"
-    },
-    {
       "lat": 34.7765,
       "lon": -118.2895,
       "species": "California Poppy",
@@ -8338,60 +8378,804 @@
       "url": "https://www.inaturalist.org/observations/77155260"
     },
     {
-      "lat": 34.1844,
-      "lon": -118.348,
-      "species": "California Poppy",
-      "date": "2021-05-02",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/127212723/small.jpg",
-      "url": "https://www.inaturalist.org/observations/77769149"
-    },
-    {
-      "lat": 34.1264,
-      "lon": -118.0202,
-      "species": "California Poppy",
-      "date": "2021-05-02",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/126691032/small.jpeg",
-      "url": "https://www.inaturalist.org/observations/77466526"
-    },
-    {
-      "lat": 33.8745,
-      "lon": -117.8128,
-      "species": "California Poppy",
-      "date": "2021-05-01",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/124994844/small.jpeg",
-      "url": "https://www.inaturalist.org/observations/76411396"
-    },
-    {
-      "lat": 33.7069,
-      "lon": -118.2885,
-      "species": "California Poppy",
-      "date": "2021-05-01",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/124747634/small.jpg",
-      "url": "https://www.inaturalist.org/observations/76257312"
-    },
-    {
-      "lat": 34.0401,
-      "lon": -118.3969,
-      "species": "California Poppy",
-      "date": "2021-05-01",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/124672577/small.jpg",
-      "url": "https://www.inaturalist.org/observations/76210232"
-    },
-    {
-      "lat": 34.121,
-      "lon": -118.0476,
-      "species": "California Poppy",
-      "date": "2021-04-30",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/124408934/small.jpeg",
-      "url": "https://www.inaturalist.org/observations/76036137"
-    },
-    {
-      "lat": 34.2134,
-      "lon": -118.3067,
+      "lat": 34.1266,
+      "lon": -117.852,
       "species": "Toyon",
-      "date": "2026-11-30",
-      "photo": "https://static.inaturalist.org/photos/770034906/small.jpg",
-      "url": "https://www.inaturalist.org/observations/417986918"
+      "date": "2026-12-30",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/780105463/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422931064"
+    },
+    {
+      "lat": 34.1527,
+      "lon": -117.7387,
+      "species": "Toyon",
+      "date": "2026-12-29",
+      "photo": "https://static.inaturalist.org/photos/779934643/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422848211"
+    },
+    {
+      "lat": 34.131,
+      "lon": -118.325,
+      "species": "Toyon",
+      "date": "2026-12-29",
+      "photo": "https://static.inaturalist.org/photos/779333892/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422547104"
+    },
+    {
+      "lat": 34.1809,
+      "lon": -117.8818,
+      "species": "Toyon",
+      "date": "2026-12-29",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/779273690/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422519231"
+    },
+    {
+      "lat": 34.125,
+      "lon": -118.3018,
+      "species": "Toyon",
+      "date": "2026-12-29",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/779253829/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422509582"
+    },
+    {
+      "lat": 34.091,
+      "lon": -118.7215,
+      "species": "Toyon",
+      "date": "2026-12-29",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/779306602/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422534805"
+    },
+    {
+      "lat": 34.2097,
+      "lon": -117.7768,
+      "species": "Toyon",
+      "date": "2026-12-28",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/780199527/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422978737"
+    },
+    {
+      "lat": 34.1956,
+      "lon": -118.7753,
+      "species": "Toyon",
+      "date": "2026-12-28",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/778986643/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422373525"
+    },
+    {
+      "lat": 34.2089,
+      "lon": -118.1691,
+      "species": "Toyon",
+      "date": "2026-12-28",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/778885966/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422325622"
+    },
+    {
+      "lat": 34.1768,
+      "lon": -118.7659,
+      "species": "Toyon",
+      "date": "2026-12-28",
+      "photo": "https://static.inaturalist.org/photos/778863054/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422313772"
+    },
+    {
+      "lat": 34.215,
+      "lon": -118.9106,
+      "species": "Toyon",
+      "date": "2026-12-28",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/778982091/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422371138"
+    },
+    {
+      "lat": 34.1818,
+      "lon": -118.1724,
+      "species": "Toyon",
+      "date": "2026-12-27",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/778800606/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422283673"
+    },
+    {
+      "lat": 34.0883,
+      "lon": -118.24,
+      "species": "Toyon",
+      "date": "2026-12-27",
+      "photo": "https://static.inaturalist.org/photos/778994533/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422377421"
+    },
+    {
+      "lat": 33.7388,
+      "lon": -118.3943,
+      "species": "Toyon",
+      "date": "2026-12-27",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/778486420/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422130905"
+    },
+    {
+      "lat": 34.0178,
+      "lon": -118.3816,
+      "species": "Toyon",
+      "date": "2026-12-27",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/778457516/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422115868"
+    },
+    {
+      "lat": 34.2176,
+      "lon": -118.127,
+      "species": "Toyon",
+      "date": "2026-12-27",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/778692032/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422230019"
+    },
+    {
+      "lat": 34.4596,
+      "lon": -118.4444,
+      "species": "Toyon",
+      "date": "2026-12-27",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/778640855/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422205312"
+    },
+    {
+      "lat": 34.6688,
+      "lon": -118.7648,
+      "species": "Toyon",
+      "date": "2026-12-26",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/778197942/small.jpg",
+      "url": "https://www.inaturalist.org/observations/421988244"
+    },
+    {
+      "lat": 34.2299,
+      "lon": -118.304,
+      "species": "Toyon",
+      "date": "2026-12-26",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/779736904/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422748212"
+    },
+    {
+      "lat": 34.1629,
+      "lon": -117.8178,
+      "species": "Toyon",
+      "date": "2026-12-26",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/778301177/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422038355"
+    },
+    {
+      "lat": 34.2324,
+      "lon": -118.3091,
+      "species": "Toyon",
+      "date": "2026-12-26",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/779743395/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422753241"
+    },
+    {
+      "lat": 34.2325,
+      "lon": -118.311,
+      "species": "Toyon",
+      "date": "2026-12-26",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/779728879/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422747204"
+    },
+    {
+      "lat": 34.2037,
+      "lon": -118.2112,
+      "species": "Toyon",
+      "date": "2026-12-26",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/778112237/small.jpg",
+      "url": "https://www.inaturalist.org/observations/421947415"
+    },
+    {
+      "lat": 34.0919,
+      "lon": -118.6154,
+      "species": "Toyon",
+      "date": "2026-12-26",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/778426831/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422101040"
+    },
+    {
+      "lat": 34.0908,
+      "lon": -118.2426,
+      "species": "Toyon",
+      "date": "2026-12-25",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/778140079/small.jpg",
+      "url": "https://www.inaturalist.org/observations/421834468"
+    },
+    {
+      "lat": 34.1687,
+      "lon": -118.8036,
+      "species": "Toyon",
+      "date": "2026-12-25",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/777892804/small.jpg",
+      "url": "https://www.inaturalist.org/observations/421838630"
+    },
+    {
+      "lat": 34.1543,
+      "lon": -118.5661,
+      "species": "Toyon",
+      "date": "2026-12-25",
+      "photo": "https://static.inaturalist.org/photos/777861357/small.jpg",
+      "url": "https://www.inaturalist.org/observations/421830615"
+    },
+    {
+      "lat": 33.7939,
+      "lon": -117.7509,
+      "species": "Toyon",
+      "date": "2026-12-25",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/777763066/small.jpg",
+      "url": "https://www.inaturalist.org/observations/421776072"
+    },
+    {
+      "lat": 34.1433,
+      "lon": -118.5809,
+      "species": "Toyon",
+      "date": "2026-12-24",
+      "photo": "https://static.inaturalist.org/photos/777552631/small.jpg",
+      "url": "https://www.inaturalist.org/observations/421672734"
+    },
+    {
+      "lat": 34.1571,
+      "lon": -118.1813,
+      "species": "Toyon",
+      "date": "2026-12-24",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/779732490/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422746115"
+    },
+    {
+      "lat": 33.9699,
+      "lon": -118.4345,
+      "species": "Toyon",
+      "date": "2026-12-24",
+      "photo": "https://static.inaturalist.org/photos/777548336/small.jpg",
+      "url": "https://www.inaturalist.org/observations/421670595"
+    },
+    {
+      "lat": 34.2045,
+      "lon": -117.8664,
+      "species": "Toyon",
+      "date": "2026-12-24",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/777580924/small.jpg",
+      "url": "https://www.inaturalist.org/observations/421686329"
+    },
+    {
+      "lat": 34.122,
+      "lon": -118.4113,
+      "species": "Toyon",
+      "date": "2026-12-23",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/777263810/small.jpg",
+      "url": "https://www.inaturalist.org/observations/421531087"
+    },
+    {
+      "lat": 34.3499,
+      "lon": -118.5678,
+      "species": "Toyon",
+      "date": "2026-12-23",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/777305934/small.jpg",
+      "url": "https://www.inaturalist.org/observations/421551570"
+    },
+    {
+      "lat": 34.0942,
+      "lon": -118.1954,
+      "species": "Toyon",
+      "date": "2026-12-23",
+      "photo": "https://static.inaturalist.org/photos/777250473/small.jpg",
+      "url": "https://www.inaturalist.org/observations/421524649"
+    },
+    {
+      "lat": 34.1501,
+      "lon": -118.5871,
+      "species": "Toyon",
+      "date": "2026-12-23",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/777256191/small.jpg",
+      "url": "https://www.inaturalist.org/observations/421527542"
+    },
+    {
+      "lat": 34.2561,
+      "lon": -118.2483,
+      "species": "Toyon",
+      "date": "2026-12-22",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/776976062/small.jpg",
+      "url": "https://www.inaturalist.org/observations/421392226"
+    },
+    {
+      "lat": 34.1814,
+      "lon": -118.4985,
+      "species": "Toyon",
+      "date": "2026-12-22",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/776939555/small.jpg",
+      "url": "https://www.inaturalist.org/observations/421374871"
+    },
+    {
+      "lat": 34.0147,
+      "lon": -118.3689,
+      "species": "Toyon",
+      "date": "2026-12-22",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/777062229/small.jpg",
+      "url": "https://www.inaturalist.org/observations/421434901"
+    },
+    {
+      "lat": 34.2018,
+      "lon": -118.8543,
+      "species": "Toyon",
+      "date": "2026-12-21",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/777492123/small.jpg",
+      "url": "https://www.inaturalist.org/observations/421643774"
+    },
+    {
+      "lat": 34.0334,
+      "lon": -118.7719,
+      "species": "Toyon",
+      "date": "2026-12-21",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/778453378/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422113846"
+    },
+    {
+      "lat": 34.3138,
+      "lon": -118.2558,
+      "species": "Toyon",
+      "date": "2026-12-21",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/776667701/small.jpg",
+      "url": "https://www.inaturalist.org/observations/421244659"
+    },
+    {
+      "lat": 33.9268,
+      "lon": -117.8023,
+      "species": "Toyon",
+      "date": "2026-12-20",
+      "photo": "https://static.inaturalist.org/photos/776438672/small.jpg",
+      "url": "https://www.inaturalist.org/observations/421134553"
+    },
+    {
+      "lat": 34.2185,
+      "lon": -118.7941,
+      "species": "Toyon",
+      "date": "2026-12-20",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/777209322/small.jpg",
+      "url": "https://www.inaturalist.org/observations/421505310"
+    },
+    {
+      "lat": 34.0959,
+      "lon": -118.5856,
+      "species": "Toyon",
+      "date": "2026-12-20",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/776381283/small.jpg",
+      "url": "https://www.inaturalist.org/observations/421109082"
+    },
+    {
+      "lat": 33.9683,
+      "lon": -118.4278,
+      "species": "Toyon",
+      "date": "2026-12-20",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/776334173/small.jpg",
+      "url": "https://www.inaturalist.org/observations/421086289"
+    },
+    {
+      "lat": 34.2224,
+      "lon": -118.2596,
+      "species": "Toyon",
+      "date": "2026-12-20",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/776355426/small.jpg",
+      "url": "https://www.inaturalist.org/observations/421096397"
+    },
+    {
+      "lat": 34.0789,
+      "lon": -118.6551,
+      "species": "Toyon",
+      "date": "2026-12-19",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/776102114/small.jpg",
+      "url": "https://www.inaturalist.org/observations/420972977"
+    },
+    {
+      "lat": 34.3784,
+      "lon": -118.467,
+      "species": "Toyon",
+      "date": "2026-12-19",
+      "photo": "https://static.inaturalist.org/photos/776340375/small.jpg",
+      "url": "https://www.inaturalist.org/observations/421089640"
+    },
+    {
+      "lat": 33.9055,
+      "lon": -117.9664,
+      "species": "Toyon",
+      "date": "2026-12-19",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/776085325/small.jpg",
+      "url": "https://www.inaturalist.org/observations/420965757"
+    },
+    {
+      "lat": 34.1295,
+      "lon": -118.2468,
+      "species": "Toyon",
+      "date": "2026-12-18",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/775825144/small.jpg",
+      "url": "https://www.inaturalist.org/observations/420832766"
+    },
+    {
+      "lat": 34.1313,
+      "lon": -118.2453,
+      "species": "Toyon",
+      "date": "2026-12-18",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/775825906/small.jpg",
+      "url": "https://www.inaturalist.org/observations/420833104"
+    },
+    {
+      "lat": 34.3064,
+      "lon": -118.7204,
+      "species": "Toyon",
+      "date": "2026-12-18",
+      "photo": "https://static.inaturalist.org/photos/775695644/small.jpg",
+      "url": "https://www.inaturalist.org/observations/420771142"
+    },
+    {
+      "lat": 34.1419,
+      "lon": -118.5411,
+      "species": "Toyon",
+      "date": "2026-12-17",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/775533296/small.jpg",
+      "url": "https://www.inaturalist.org/observations/420692652"
+    },
+    {
+      "lat": 34.1077,
+      "lon": -118.9124,
+      "species": "Toyon",
+      "date": "2026-12-17",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/780075773/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422916228"
+    },
+    {
+      "lat": 34.1268,
+      "lon": -118.281,
+      "species": "Toyon",
+      "date": "2026-12-17",
+      "photo": "https://static.inaturalist.org/photos/775415150/small.jpg",
+      "url": "https://www.inaturalist.org/observations/420636714"
+    },
+    {
+      "lat": 34.2267,
+      "lon": -118.4042,
+      "species": "Toyon",
+      "date": "2026-12-17",
+      "photo": "https://static.inaturalist.org/photos/775453353/small.jpg",
+      "url": "https://www.inaturalist.org/observations/420657443"
+    },
+    {
+      "lat": 34.1611,
+      "lon": -117.8897,
+      "species": "Toyon",
+      "date": "2026-12-16",
+      "photo": "https://static.inaturalist.org/photos/775405419/small.jpg",
+      "url": "https://www.inaturalist.org/observations/420632151"
+    },
+    {
+      "lat": 34.191,
+      "lon": -118.108,
+      "species": "Toyon",
+      "date": "2026-12-15",
+      "photo": "https://static.inaturalist.org/photos/774905903/small.jpg",
+      "url": "https://www.inaturalist.org/observations/420375145"
+    },
+    {
+      "lat": 34.3553,
+      "lon": -118.5725,
+      "species": "Toyon",
+      "date": "2026-12-15",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/775154365/small.jpg",
+      "url": "https://www.inaturalist.org/observations/420508611"
+    },
+    {
+      "lat": 34.276,
+      "lon": -118.1328,
+      "species": "Toyon",
+      "date": "2026-12-14",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/776636349/small.jpg",
+      "url": "https://www.inaturalist.org/observations/421230339"
+    },
+    {
+      "lat": 34.1838,
+      "lon": -118.2125,
+      "species": "Toyon",
+      "date": "2026-12-13",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/774383242/small.jpg",
+      "url": "https://www.inaturalist.org/observations/420121509"
+    },
+    {
+      "lat": 34.1431,
+      "lon": -118.1842,
+      "species": "Toyon",
+      "date": "2026-12-13",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/774349741/small.jpg",
+      "url": "https://www.inaturalist.org/observations/420104678"
+    },
+    {
+      "lat": 34.06,
+      "lon": -117.9202,
+      "species": "Toyon",
+      "date": "2026-12-13",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/774665662/small.jpg",
+      "url": "https://www.inaturalist.org/observations/420257766"
+    },
+    {
+      "lat": 33.9569,
+      "lon": -118.0273,
+      "species": "Toyon",
+      "date": "2026-12-12",
+      "photo": "https://static.inaturalist.org/photos/774321722/small.jpg",
+      "url": "https://www.inaturalist.org/observations/420090859"
+    },
+    {
+      "lat": 33.7452,
+      "lon": -118.3807,
+      "species": "Toyon",
+      "date": "2026-12-12",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/774156920/small.jpg",
+      "url": "https://www.inaturalist.org/observations/420012720"
+    },
+    {
+      "lat": 34.035,
+      "lon": -118.4478,
+      "species": "Toyon",
+      "date": "2026-12-12",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/773921580/small.jpg",
+      "url": "https://www.inaturalist.org/observations/419896683"
+    },
+    {
+      "lat": 33.8098,
+      "lon": -118.3704,
+      "species": "Toyon",
+      "date": "2026-12-12",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/773904063/small.jpg",
+      "url": "https://www.inaturalist.org/observations/419888304"
+    },
+    {
+      "lat": 33.8539,
+      "lon": -117.7111,
+      "species": "Toyon",
+      "date": "2026-12-12",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/774405530/small.jpg",
+      "url": "https://www.inaturalist.org/observations/420132165"
+    },
+    {
+      "lat": 34.2872,
+      "lon": -118.8125,
+      "species": "Toyon",
+      "date": "2026-12-12",
+      "photo": "https://static.inaturalist.org/photos/773893569/small.jpg",
+      "url": "https://www.inaturalist.org/observations/419883410"
+    },
+    {
+      "lat": 34.2194,
+      "lon": -118.3123,
+      "species": "Toyon",
+      "date": "2026-12-10",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/773580246/small.jpg",
+      "url": "https://www.inaturalist.org/observations/419728113"
+    },
+    {
+      "lat": 34.377,
+      "lon": -118.6126,
+      "species": "Toyon",
+      "date": "2026-12-09",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/773104335/small.jpg",
+      "url": "https://www.inaturalist.org/observations/419493561"
+    },
+    {
+      "lat": 34.0982,
+      "lon": -117.7097,
+      "species": "Toyon",
+      "date": "2026-12-09",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/773084290/small.jpg",
+      "url": "https://www.inaturalist.org/observations/419484403"
+    },
+    {
+      "lat": 33.9126,
+      "lon": -117.7804,
+      "species": "Toyon",
+      "date": "2026-12-09",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/773047654/small.jpg",
+      "url": "https://www.inaturalist.org/observations/419462674"
+    },
+    {
+      "lat": 34.1362,
+      "lon": -118.1996,
+      "species": "Toyon",
+      "date": "2026-12-08",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/772744772/small.jpg",
+      "url": "https://www.inaturalist.org/observations/419320402"
+    },
+    {
+      "lat": 34.2613,
+      "lon": -118.2047,
+      "species": "Toyon",
+      "date": "2026-12-07",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/772452431/small.jpg",
+      "url": "https://www.inaturalist.org/observations/419179002"
+    },
+    {
+      "lat": 33.9578,
+      "lon": -117.9845,
+      "species": "Toyon",
+      "date": "2026-12-06",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/772073979/small.jpg",
+      "url": "https://www.inaturalist.org/observations/418998082"
+    },
+    {
+      "lat": 34.2175,
+      "lon": -118.162,
+      "species": "Toyon",
+      "date": "2026-12-06",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/772172321/small.jpg",
+      "url": "https://www.inaturalist.org/observations/419045418"
+    },
+    {
+      "lat": 34.0753,
+      "lon": -118.8117,
+      "species": "Toyon",
+      "date": "2026-12-06",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/772093602/small.jpg",
+      "url": "https://www.inaturalist.org/observations/419008459"
+    },
+    {
+      "lat": 34.2091,
+      "lon": -118.1815,
+      "species": "Toyon",
+      "date": "2026-12-06",
+      "photo": "https://static.inaturalist.org/photos/771983272/small.jpg",
+      "url": "https://www.inaturalist.org/observations/418953320"
+    },
+    {
+      "lat": 34.1411,
+      "lon": -118.9492,
+      "species": "Toyon",
+      "date": "2026-12-06",
+      "photo": "https://static.inaturalist.org/photos/772453908/small.jpg",
+      "url": "https://www.inaturalist.org/observations/419179850"
+    },
+    {
+      "lat": 33.8312,
+      "lon": -118.3743,
+      "species": "Toyon",
+      "date": "2026-12-05",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/771701260/small.jpg",
+      "url": "https://www.inaturalist.org/observations/418815937"
+    },
+    {
+      "lat": 34.1242,
+      "lon": -118.3891,
+      "species": "Toyon",
+      "date": "2026-12-05",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/771698719/small.jpg",
+      "url": "https://www.inaturalist.org/observations/418814644"
+    },
+    {
+      "lat": 34.0934,
+      "lon": -117.7952,
+      "species": "Toyon",
+      "date": "2026-12-05",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/772179574/small.jpg",
+      "url": "https://www.inaturalist.org/observations/419048838"
+    },
+    {
+      "lat": 33.8025,
+      "lon": -118.396,
+      "species": "Toyon",
+      "date": "2026-12-05",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/771683789/small.jpg",
+      "url": "https://www.inaturalist.org/observations/418807337"
+    },
+    {
+      "lat": 34.1368,
+      "lon": -118.3985,
+      "species": "Toyon",
+      "date": "2026-12-05",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/771616184/small.jpg",
+      "url": "https://www.inaturalist.org/observations/418773114"
+    },
+    {
+      "lat": 34.2114,
+      "lon": -118.1439,
+      "species": "Toyon",
+      "date": "2026-12-05",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/771666890/small.jpg",
+      "url": "https://www.inaturalist.org/observations/418799430"
+    },
+    {
+      "lat": 34.3181,
+      "lon": -118.3333,
+      "species": "Toyon",
+      "date": "2026-12-04",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/772218851/small.jpg",
+      "url": "https://www.inaturalist.org/observations/419066079"
+    },
+    {
+      "lat": 33.8367,
+      "lon": -117.8657,
+      "species": "Toyon",
+      "date": "2026-12-04",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/771332001/small.jpg",
+      "url": "https://www.inaturalist.org/observations/418632365"
+    },
+    {
+      "lat": 34.0338,
+      "lon": -117.7948,
+      "species": "Toyon",
+      "date": "2026-12-04",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/771291611/small.jpg",
+      "url": "https://www.inaturalist.org/observations/418612120"
+    },
+    {
+      "lat": 34.2348,
+      "lon": -118.1942,
+      "species": "Toyon",
+      "date": "2026-12-04",
+      "photo": "https://static.inaturalist.org/photos/771355688/small.jpg",
+      "url": "https://www.inaturalist.org/observations/418644075"
+    },
+    {
+      "lat": 34.0956,
+      "lon": -117.785,
+      "species": "Toyon",
+      "date": "2026-12-04",
+      "photo": "https://static.inaturalist.org/photos/771216932/small.jpg",
+      "url": "https://www.inaturalist.org/observations/418574281"
+    },
+    {
+      "lat": 34.3007,
+      "lon": -118.8326,
+      "species": "Toyon",
+      "date": "2026-12-03",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/771062888/small.jpg",
+      "url": "https://www.inaturalist.org/observations/418497338"
+    },
+    {
+      "lat": 34.217,
+      "lon": -118.8156,
+      "species": "Toyon",
+      "date": "2026-12-03",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/771055944/small.jpg",
+      "url": "https://www.inaturalist.org/observations/418494227"
+    },
+    {
+      "lat": 34.0035,
+      "lon": -117.983,
+      "species": "Toyon",
+      "date": "2026-12-03",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/771002070/small.jpg",
+      "url": "https://www.inaturalist.org/observations/418468168"
+    },
+    {
+      "lat": 33.7798,
+      "lon": -117.9093,
+      "species": "Toyon",
+      "date": "2026-12-03",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/771293982/small.jpg",
+      "url": "https://www.inaturalist.org/observations/418613266"
+    },
+    {
+      "lat": 33.8978,
+      "lon": -117.8946,
+      "species": "Toyon",
+      "date": "2026-12-02",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/770718489/small.jpg",
+      "url": "https://www.inaturalist.org/observations/418328276"
+    },
+    {
+      "lat": 33.9064,
+      "lon": -117.9384,
+      "species": "Toyon",
+      "date": "2026-12-02",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/770760532/small.jpg",
+      "url": "https://www.inaturalist.org/observations/418348450"
+    },
+    {
+      "lat": 34.0549,
+      "lon": -118.2426,
+      "species": "Toyon",
+      "date": "2026-12-02",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/770705307/small.jpg",
+      "url": "https://www.inaturalist.org/observations/418322228"
+    },
+    {
+      "lat": 33.8887,
+      "lon": -117.9265,
+      "species": "Toyon",
+      "date": "2026-12-02",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/770746811/small.jpg",
+      "url": "https://www.inaturalist.org/observations/418342152"
     },
     {
       "lat": 34.2042,
@@ -8410,36 +9194,12 @@
       "url": "https://www.inaturalist.org/observations/417919802"
     },
     {
-      "lat": 34.3763,
-      "lon": -118.4567,
-      "species": "Toyon",
-      "date": "2026-11-30",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/769899625/small.jpg",
-      "url": "https://www.inaturalist.org/observations/417919048"
-    },
-    {
-      "lat": 34.2054,
-      "lon": -117.862,
-      "species": "Toyon",
-      "date": "2026-11-30",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/769878061/small.jpg",
-      "url": "https://www.inaturalist.org/observations/417908248"
-    },
-    {
-      "lat": 33.7931,
-      "lon": -117.7507,
+      "lat": 34.3445,
+      "lon": -118.5431,
       "species": "Toyon",
       "date": "2026-11-29",
-      "photo": "https://static.inaturalist.org/photos/769619372/small.jpg",
-      "url": "https://www.inaturalist.org/observations/417781654"
-    },
-    {
-      "lat": 34.1501,
-      "lon": -117.7427,
-      "species": "Toyon",
-      "date": "2026-11-29",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/769638247/small.jpg",
-      "url": "https://www.inaturalist.org/observations/417790792"
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/770795833/small.jpg",
+      "url": "https://www.inaturalist.org/observations/418365684"
     },
     {
       "lat": 33.7756,
@@ -8450,12 +9210,12 @@
       "url": "https://www.inaturalist.org/observations/417794529"
     },
     {
-      "lat": 34.0761,
-      "lon": -118.2306,
+      "lat": 34.3077,
+      "lon": -118.4294,
       "species": "Toyon",
       "date": "2026-11-29",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/769511641/small.jpg",
-      "url": "https://www.inaturalist.org/observations/417726271"
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/770634755/small.jpg",
+      "url": "https://www.inaturalist.org/observations/417734373"
     },
     {
       "lat": 34.5064,
@@ -8490,14 +9250,6 @@
       "url": "https://www.inaturalist.org/observations/417684753"
     },
     {
-      "lat": 34.1218,
-      "lon": -118.2736,
-      "species": "Toyon",
-      "date": "2026-11-29",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/769657814/small.jpg",
-      "url": "https://www.inaturalist.org/observations/417800667"
-    },
-    {
       "lat": 34.1109,
       "lon": -117.7144,
       "species": "Toyon",
@@ -8518,7 +9270,7 @@
       "lon": -117.8486,
       "species": "Toyon",
       "date": "2026-11-28",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/769047836/small.jpg",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/772537627/small.jpg",
       "url": "https://www.inaturalist.org/observations/417491320"
     },
     {
@@ -8538,12 +9290,12 @@
       "url": "https://www.inaturalist.org/observations/417677477"
     },
     {
-      "lat": 33.7434,
-      "lon": -118.3787,
+      "lat": 34.2175,
+      "lon": -118.9053,
       "species": "Toyon",
       "date": "2026-11-28",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/768977476/small.jpg",
-      "url": "https://www.inaturalist.org/observations/417456018"
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/773701298/small.jpg",
+      "url": "https://www.inaturalist.org/observations/419788517"
     },
     {
       "lat": 34.2972,
@@ -8554,12 +9306,12 @@
       "url": "https://www.inaturalist.org/observations/417357825"
     },
     {
-      "lat": 34.0141,
-      "lon": -118.372,
+      "lat": 34.1202,
+      "lon": -118.5059,
       "species": "Toyon",
       "date": "2026-11-27",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/768697390/small.jpg",
-      "url": "https://www.inaturalist.org/observations/417316013"
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/772907925/small.jpg",
+      "url": "https://www.inaturalist.org/observations/419399627"
     },
     {
       "lat": 34.2294,
@@ -8578,14 +9330,6 @@
       "url": "https://www.inaturalist.org/observations/418022615"
     },
     {
-      "lat": 33.9699,
-      "lon": -118.4344,
-      "species": "Toyon",
-      "date": "2026-11-27",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/770495888/small.jpg",
-      "url": "https://www.inaturalist.org/observations/418215632"
-    },
-    {
       "lat": 34.1348,
       "lon": -118.2903,
       "species": "Toyon",
@@ -8600,14 +9344,6 @@
       "date": "2026-11-26",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/768254447/small.jpg",
       "url": "https://www.inaturalist.org/observations/417094032"
-    },
-    {
-      "lat": 34.2121,
-      "lon": -118.9004,
-      "species": "Toyon",
-      "date": "2026-11-26",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/768286020/small.jpg",
-      "url": "https://www.inaturalist.org/observations/417110724"
     },
     {
       "lat": 33.8194,
@@ -8626,28 +9362,12 @@
       "url": "https://www.inaturalist.org/observations/417077184"
     },
     {
-      "lat": 34.1525,
-      "lon": -118.5866,
-      "species": "Toyon",
-      "date": "2026-11-25",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/767957208/small.jpg",
-      "url": "https://www.inaturalist.org/observations/416946754"
-    },
-    {
       "lat": 34.0104,
       "lon": -118.0463,
       "species": "Toyon",
       "date": "2026-11-24",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/767682465/small.jpg",
       "url": "https://www.inaturalist.org/observations/416812445"
-    },
-    {
-      "lat": 34.099,
-      "lon": -118.1978,
-      "species": "Toyon",
-      "date": "2026-11-24",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/767670377/small.jpg",
-      "url": "https://www.inaturalist.org/observations/416806288"
     },
     {
       "lat": 34.0137,
@@ -8664,14 +9384,6 @@
       "date": "2026-11-24",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/767575853/small.jpg",
       "url": "https://www.inaturalist.org/observations/416759422"
-    },
-    {
-      "lat": 34.3401,
-      "lon": -118.5402,
-      "species": "Toyon",
-      "date": "2026-11-23",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/767349495/small.jpg",
-      "url": "https://www.inaturalist.org/observations/416646886"
     },
     {
       "lat": 34.1423,
@@ -8722,36 +9434,12 @@
       "url": "https://www.inaturalist.org/observations/416402373"
     },
     {
-      "lat": 34.3184,
-      "lon": -118.3334,
-      "species": "Toyon",
-      "date": "2026-11-22",
-      "photo": "https://static.inaturalist.org/photos/766903932/small.jpg",
-      "url": "https://www.inaturalist.org/observations/416420779"
-    },
-    {
       "lat": 33.9701,
       "lon": -118.4341,
       "species": "Toyon",
       "date": "2026-11-22",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/766835559/small.jpg",
       "url": "https://www.inaturalist.org/observations/416386270"
-    },
-    {
-      "lat": 33.9679,
-      "lon": -118.4281,
-      "species": "Toyon",
-      "date": "2026-11-22",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/766800652/small.jpg",
-      "url": "https://www.inaturalist.org/observations/416368948"
-    },
-    {
-      "lat": 34.2104,
-      "lon": -118.8035,
-      "species": "Toyon",
-      "date": "2026-11-21",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/766589990/small.jpg",
-      "url": "https://www.inaturalist.org/observations/416264489"
     },
     {
       "lat": 34.3737,
@@ -8770,12 +9458,12 @@
       "url": "https://www.inaturalist.org/observations/416340864"
     },
     {
-      "lat": 34.1057,
-      "lon": -118.5888,
+      "lat": 34.1578,
+      "lon": -118.6513,
       "species": "Toyon",
       "date": "2026-11-21",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/766490521/small.jpg",
-      "url": "https://www.inaturalist.org/observations/416215591"
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/770838699/small.jpg",
+      "url": "https://www.inaturalist.org/observations/418386293"
     },
     {
       "lat": 33.8251,
@@ -8826,14 +9514,6 @@
       "url": "https://www.inaturalist.org/observations/415752115"
     },
     {
-      "lat": 34.1413,
-      "lon": -118.9483,
-      "species": "Toyon",
-      "date": "2026-11-19",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/765684688/small.jpg",
-      "url": "https://www.inaturalist.org/observations/415798099"
-    },
-    {
       "lat": 34.0619,
       "lon": -117.8537,
       "species": "Toyon",
@@ -8842,12 +9522,12 @@
       "url": "https://www.inaturalist.org/observations/415527951"
     },
     {
-      "lat": 34.0925,
-      "lon": -117.7949,
+      "lat": 34.1781,
+      "lon": -118.4744,
       "species": "Toyon",
       "date": "2026-11-18",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/765205706/small.jpg",
-      "url": "https://www.inaturalist.org/observations/415551865"
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/777829876/small.jpg",
+      "url": "https://www.inaturalist.org/observations/421808453"
     },
     {
       "lat": 34.0874,
@@ -8882,22 +9562,6 @@
       "url": "https://www.inaturalist.org/observations/415201815"
     },
     {
-      "lat": 34.2247,
-      "lon": -118.8134,
-      "species": "Toyon",
-      "date": "2026-11-16",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/764378657/small.jpg",
-      "url": "https://www.inaturalist.org/observations/415143472"
-    },
-    {
-      "lat": 34.2494,
-      "lon": -118.2533,
-      "species": "Toyon",
-      "date": "2026-11-16",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/764492189/small.jpg",
-      "url": "https://www.inaturalist.org/observations/415198067"
-    },
-    {
       "lat": 34.1075,
       "lon": -118.3559,
       "species": "Toyon",
@@ -8928,14 +9592,6 @@
       "date": "2026-11-15",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/763941976/small.jpg",
       "url": "https://www.inaturalist.org/observations/414930254"
-    },
-    {
-      "lat": 33.8996,
-      "lon": -117.9418,
-      "species": "Toyon",
-      "date": "2026-11-14",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/763762213/small.jpg",
-      "url": "https://www.inaturalist.org/observations/414840948"
     },
     {
       "lat": 34.1285,
@@ -8986,6 +9642,22 @@
       "url": "https://www.inaturalist.org/observations/414806504"
     },
     {
+      "lat": 34.1387,
+      "lon": -117.7015,
+      "species": "Toyon",
+      "date": "2026-11-13",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/775195414/small.jpg",
+      "url": "https://www.inaturalist.org/observations/420528214"
+    },
+    {
+      "lat": 34.1383,
+      "lon": -118.7283,
+      "species": "Toyon",
+      "date": "2026-11-12",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/777588019/small.jpg",
+      "url": "https://www.inaturalist.org/observations/421691107"
+    },
+    {
       "lat": 34.0584,
       "lon": -117.8266,
       "species": "Toyon",
@@ -9002,20 +9674,12 @@
       "url": "https://www.inaturalist.org/observations/414952225"
     },
     {
-      "lat": 33.9124,
-      "lon": -117.7804,
-      "species": "Toyon",
-      "date": "2026-11-12",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/762958304/small.jpg",
-      "url": "https://www.inaturalist.org/observations/414443280"
-    },
-    {
-      "lat": 33.8977,
-      "lon": -117.8949,
+      "lat": 34.1421,
+      "lon": -118.0954,
       "species": "Toyon",
       "date": "2026-11-11",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/769697701/small.jpg",
-      "url": "https://www.inaturalist.org/observations/417819209"
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/775700618/small.jpg",
+      "url": "https://www.inaturalist.org/observations/420773512"
     },
     {
       "lat": 33.9201,
@@ -9074,14 +9738,6 @@
       "url": "https://www.inaturalist.org/observations/413854663"
     },
     {
-      "lat": 34.1268,
-      "lon": -117.8527,
-      "species": "Toyon",
-      "date": "2026-11-08",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/762433803/small.jpg",
-      "url": "https://www.inaturalist.org/observations/414185387"
-    },
-    {
       "lat": 34.2211,
       "lon": -117.6664,
       "species": "Toyon",
@@ -9114,14 +9770,6 @@
       "url": "https://www.inaturalist.org/observations/413609087"
     },
     {
-      "lat": 34.1333,
-      "lon": -118.3935,
-      "species": "Toyon",
-      "date": "2026-11-08",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/761290661/small.jpg",
-      "url": "https://www.inaturalist.org/observations/413615003"
-    },
-    {
       "lat": 33.8882,
       "lon": -117.883,
       "species": "Toyon",
@@ -9146,14 +9794,6 @@
       "url": "https://www.inaturalist.org/observations/413262492"
     },
     {
-      "lat": 34.1609,
-      "lon": -117.8254,
-      "species": "Toyon",
-      "date": "2026-11-06",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/760634642/small.jpg",
-      "url": "https://www.inaturalist.org/observations/413290806"
-    },
-    {
       "lat": 33.7425,
       "lon": -118.3429,
       "species": "Toyon",
@@ -9162,20 +9802,20 @@
       "url": "https://www.inaturalist.org/observations/413253391"
     },
     {
+      "lat": 34.4343,
+      "lon": -118.4329,
+      "species": "Toyon",
+      "date": "2026-11-06",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/772421515/small.jpg",
+      "url": "https://www.inaturalist.org/observations/419163218"
+    },
+    {
       "lat": 33.9821,
       "lon": -118.399,
       "species": "Toyon",
       "date": "2026-11-05",
       "photo": "https://static.inaturalist.org/photos/760243051/small.jpg",
       "url": "https://www.inaturalist.org/observations/413098748"
-    },
-    {
-      "lat": 34.2215,
-      "lon": -118.26,
-      "species": "Toyon",
-      "date": "2026-11-05",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/760137372/small.jpg",
-      "url": "https://www.inaturalist.org/observations/413046407"
     },
     {
       "lat": 33.9792,
@@ -9210,28 +9850,12 @@
       "url": "https://www.inaturalist.org/observations/412897921"
     },
     {
-      "lat": 34.1963,
-      "lon": -118.1722,
-      "species": "Toyon",
-      "date": "2026-11-04",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/761478627/small.jpg",
-      "url": "https://www.inaturalist.org/observations/413707530"
-    },
-    {
       "lat": 34.3732,
       "lon": -118.5262,
       "species": "Toyon",
       "date": "2026-11-03",
       "photo": "https://static.inaturalist.org/photos/759491879/small.jpg",
       "url": "https://www.inaturalist.org/observations/412725490"
-    },
-    {
-      "lat": 34.1998,
-      "lon": -118.2131,
-      "species": "Toyon",
-      "date": "2026-11-03",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/759977566/small.jpg",
-      "url": "https://www.inaturalist.org/observations/412965117"
     },
     {
       "lat": 34.0185,
@@ -9266,6 +9890,14 @@
       "url": "https://www.inaturalist.org/observations/412479479"
     },
     {
+      "lat": 34.0189,
+      "lon": -117.9019,
+      "species": "Toyon",
+      "date": "2026-11-01",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/775752562/small.jpg",
+      "url": "https://www.inaturalist.org/observations/420798792"
+    },
+    {
       "lat": 33.715,
       "lon": -117.7421,
       "species": "Toyon",
@@ -9280,14 +9912,6 @@
       "date": "2026-11-01",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/758566334/small.jpg",
       "url": "https://www.inaturalist.org/observations/412269653"
-    },
-    {
-      "lat": 34.2469,
-      "lon": -118.3076,
-      "species": "Toyon",
-      "date": "2026-11-01",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/758642388/small.jpg",
-      "url": "https://www.inaturalist.org/observations/412306875"
     },
     {
       "lat": 34.266,
@@ -9312,14 +9936,6 @@
       "date": "2026-10-31",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/757991468/small.jpg",
       "url": "https://www.inaturalist.org/observations/411987227"
-    },
-    {
-      "lat": 34.0339,
-      "lon": -117.7949,
-      "species": "Toyon",
-      "date": "2026-10-30",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/768589251/small.jpg",
-      "url": "https://www.inaturalist.org/observations/417261732"
     },
     {
       "lat": 34.0944,
@@ -9354,14 +9970,6 @@
       "url": "https://www.inaturalist.org/observations/412249292"
     },
     {
-      "lat": 34.2992,
-      "lon": -118.8445,
-      "species": "Toyon",
-      "date": "2026-10-28",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/756943137/small.jpg",
-      "url": "https://www.inaturalist.org/observations/411462999"
-    },
-    {
       "lat": 33.9903,
       "lon": -118.246,
       "species": "Toyon",
@@ -9376,14 +9984,6 @@
       "date": "2026-10-28",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/756809319/small.jpg",
       "url": "https://www.inaturalist.org/observations/411396877"
-    },
-    {
-      "lat": 34.1312,
-      "lon": -118.5448,
-      "species": "Toyon",
-      "date": "2026-10-27",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/756640975/small.jpg",
-      "url": "https://www.inaturalist.org/observations/411312481"
     },
     {
       "lat": 33.9689,
@@ -9408,14 +10008,6 @@
       "date": "2026-10-27",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/756433426/small.jpg",
       "url": "https://www.inaturalist.org/observations/411211235"
-    },
-    {
-      "lat": 34.2066,
-      "lon": -118.167,
-      "species": "Toyon",
-      "date": "2026-10-26",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/756132643/small.jpg",
-      "url": "https://www.inaturalist.org/observations/411062969"
     },
     {
       "lat": 34.1006,
@@ -9474,14 +10066,6 @@
       "url": "https://www.inaturalist.org/observations/410569940"
     },
     {
-      "lat": 34.1861,
-      "lon": -118.1774,
-      "species": "Toyon",
-      "date": "2026-10-24",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/755602141/small.jpg",
-      "url": "https://www.inaturalist.org/observations/410802119"
-    },
-    {
       "lat": 34.0878,
       "lon": -118.2056,
       "species": "Toyon",
@@ -9498,28 +10082,12 @@
       "url": "https://www.inaturalist.org/observations/410827852"
     },
     {
-      "lat": 33.7455,
-      "lon": -118.4089,
-      "species": "Toyon",
-      "date": "2026-10-23",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/754782498/small.jpg",
-      "url": "https://www.inaturalist.org/observations/410401658"
-    },
-    {
       "lat": 34.0057,
       "lon": -117.8105,
       "species": "Toyon",
       "date": "2026-10-22",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/754609848/small.jpg",
       "url": "https://www.inaturalist.org/observations/410319194"
-    },
-    {
-      "lat": 34.2611,
-      "lon": -118.206,
-      "species": "Toyon",
-      "date": "2026-10-20",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/756132135/small.jpg",
-      "url": "https://www.inaturalist.org/observations/411062738"
     },
     {
       "lat": 34.2028,
@@ -9578,14 +10146,6 @@
       "url": "https://www.inaturalist.org/observations/410127977"
     },
     {
-      "lat": 34.1073,
-      "lon": -117.7093,
-      "species": "Toyon",
-      "date": "2026-10-14",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/750633831/small.jpg",
-      "url": "https://www.inaturalist.org/observations/408362033"
-    },
-    {
       "lat": 34.2729,
       "lon": -118.6123,
       "species": "Toyon",
@@ -9634,14 +10194,6 @@
       "url": "https://www.inaturalist.org/observations/415494680"
     },
     {
-      "lat": 34.0124,
-      "lon": -118.3683,
-      "species": "Toyon",
-      "date": "2026-10-11",
-      "photo": "https://static.inaturalist.org/photos/749104578/small.jpg",
-      "url": "https://www.inaturalist.org/observations/407619149"
-    },
-    {
       "lat": 34.2708,
       "lon": -118.3565,
       "species": "Toyon",
@@ -9656,14 +10208,6 @@
       "date": "2026-10-08",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/747580343/small.jpg",
       "url": "https://www.inaturalist.org/observations/406862488"
-    },
-    {
-      "lat": 33.7998,
-      "lon": -118.3716,
-      "species": "Toyon",
-      "date": "2026-10-08",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/747513830/small.jpg",
-      "url": "https://www.inaturalist.org/observations/406829059"
     },
     {
       "lat": 33.7463,
@@ -9682,28 +10226,12 @@
       "url": "https://www.inaturalist.org/observations/405112560"
     },
     {
-      "lat": 34.2707,
-      "lon": -118.1365,
-      "species": "Toyon",
-      "date": "2026-10-01",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/744056422/small.jpg",
-      "url": "https://www.inaturalist.org/observations/405111773"
-    },
-    {
       "lat": 34.0033,
       "lon": -118.0528,
       "species": "Toyon",
       "date": "2026-10-01",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/744141074/small.jpg",
       "url": "https://www.inaturalist.org/observations/405152978"
-    },
-    {
-      "lat": 34.2183,
-      "lon": -118.1585,
-      "species": "Toyon",
-      "date": "2026-10-01",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/745667364/small.jpg",
-      "url": "https://www.inaturalist.org/observations/405913053"
     },
     {
       "lat": 33.9969,
@@ -9744,14 +10272,6 @@
       "date": "2026-09-27",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/753631912/small.jpg",
       "url": "https://www.inaturalist.org/observations/409836171"
-    },
-    {
-      "lat": 33.831,
-      "lon": -118.3742,
-      "species": "Toyon",
-      "date": "2026-09-27",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/741757949/small.jpg",
-      "url": "https://www.inaturalist.org/observations/403955669"
     },
     {
       "lat": 33.794,
@@ -9826,14 +10346,6 @@
       "url": "https://www.inaturalist.org/observations/402655647"
     },
     {
-      "lat": 34.1723,
-      "lon": -118.4715,
-      "species": "Toyon",
-      "date": "2026-09-20",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/737972880/small.jpg",
-      "url": "https://www.inaturalist.org/observations/402027234"
-    },
-    {
       "lat": 34.1922,
       "lon": -118.8874,
       "species": "Toyon",
@@ -9858,14 +10370,6 @@
       "url": "https://www.inaturalist.org/observations/401738001"
     },
     {
-      "lat": 34.1223,
-      "lon": -118.2981,
-      "species": "Toyon",
-      "date": "2026-09-17",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/735990571/small.jpg",
-      "url": "https://www.inaturalist.org/observations/401017604"
-    },
-    {
       "lat": 34.0657,
       "lon": -118.8955,
       "species": "Toyon",
@@ -9880,14 +10384,6 @@
       "date": "2026-09-15",
       "photo": "https://static.inaturalist.org/photos/742858183/small.jpg",
       "url": "https://www.inaturalist.org/observations/400501192"
-    },
-    {
-      "lat": 34.1075,
-      "lon": -118.2469,
-      "species": "Toyon",
-      "date": "2026-09-12",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/733384602/small.jpg",
-      "url": "https://www.inaturalist.org/observations/399717110"
     },
     {
       "lat": 34.0198,
@@ -9936,14 +10432,6 @@
       "date": "2026-09-08",
       "photo": "https://static.inaturalist.org/photos/731240935/small.jpg",
       "url": "https://www.inaturalist.org/observations/398609356"
-    },
-    {
-      "lat": 33.7913,
-      "lon": -118.4026,
-      "species": "Toyon",
-      "date": "2026-09-07",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/730531062/small.jpg",
-      "url": "https://www.inaturalist.org/observations/398247973"
     },
     {
       "lat": 34.3697,
@@ -10066,6 +10554,14 @@
       "url": "https://www.inaturalist.org/observations/391859564"
     },
     {
+      "lat": 33.9193,
+      "lon": -118.2628,
+      "species": "Toyon",
+      "date": "2026-08-14",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/773930956/small.jpg",
+      "url": "https://www.inaturalist.org/observations/419902057"
+    },
+    {
       "lat": 33.9836,
       "lon": -117.9285,
       "species": "Toyon",
@@ -10080,14 +10576,6 @@
       "date": "2026-08-12",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/715861155/small.jpg",
       "url": "https://www.inaturalist.org/observations/390725496"
-    },
-    {
-      "lat": 34.092,
-      "lon": -118.6129,
-      "species": "Toyon",
-      "date": "2026-08-11",
-      "photo": "https://static.inaturalist.org/photos/715281061/small.jpg",
-      "url": "https://www.inaturalist.org/observations/390426469"
     },
     {
       "lat": 33.7222,
@@ -10106,14 +10594,6 @@
       "url": "https://www.inaturalist.org/observations/389440839"
     },
     {
-      "lat": 34.0843,
-      "lon": -118.6583,
-      "species": "Toyon",
-      "date": "2026-08-05",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/712654504/small.jpg",
-      "url": "https://www.inaturalist.org/observations/388951753"
-    },
-    {
       "lat": 34.035,
       "lon": -118.6882,
       "species": "Toyon",
@@ -10128,22 +10608,6 @@
       "date": "2026-08-05",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/712099745/small.jpg",
       "url": "https://www.inaturalist.org/observations/388787459"
-    },
-    {
-      "lat": 34.1272,
-      "lon": -118.411,
-      "species": "Toyon",
-      "date": "2026-08-03",
-      "photo": "https://static.inaturalist.org/photos/710473897/small.jpg",
-      "url": "https://www.inaturalist.org/observations/387969904"
-    },
-    {
-      "lat": 33.8689,
-      "lon": -117.7272,
-      "species": "Toyon",
-      "date": "2026-08-03",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/710353526/small.jpg",
-      "url": "https://www.inaturalist.org/observations/387896195"
     },
     {
       "lat": 34.2215,
@@ -10176,14 +10640,6 @@
       "date": "2026-07-26",
       "photo": "https://static.inaturalist.org/photos/705496290/small.jpg",
       "url": "https://www.inaturalist.org/observations/385369127"
-    },
-    {
-      "lat": 33.9578,
-      "lon": -117.9829,
-      "species": "Toyon",
-      "date": "2026-07-26",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/705348806/small.jpg",
-      "url": "https://www.inaturalist.org/observations/385293139"
     },
     {
       "lat": 34.1703,
@@ -10290,14 +10746,6 @@
       "url": "https://www.inaturalist.org/observations/380837930"
     },
     {
-      "lat": 34.0363,
-      "lon": -118.7778,
-      "species": "Toyon",
-      "date": "2026-07-11",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/696257713/small.jpg",
-      "url": "https://www.inaturalist.org/observations/380567799"
-    },
-    {
       "lat": 34.0097,
       "lon": -118.4727,
       "species": "Toyon",
@@ -10306,28 +10754,12 @@
       "url": "https://www.inaturalist.org/observations/380482138"
     },
     {
-      "lat": 34.1382,
-      "lon": -118.7288,
-      "species": "Toyon",
-      "date": "2026-07-08",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/694182690/small.jpg",
-      "url": "https://www.inaturalist.org/observations/379497790"
-    },
-    {
       "lat": 33.81,
       "lon": -118.0751,
       "species": "Toyon",
       "date": "2026-07-07",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/693450253/small.jpg",
       "url": "https://www.inaturalist.org/observations/379117978"
-    },
-    {
-      "lat": 34.6628,
-      "lon": -118.761,
-      "species": "Toyon",
-      "date": "2026-07-06",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/693059185/small.jpg",
-      "url": "https://www.inaturalist.org/observations/378917319"
     },
     {
       "lat": 34.1301,
@@ -10442,14 +10874,6 @@
       "url": "https://www.inaturalist.org/observations/374471524"
     },
     {
-      "lat": 34.2266,
-      "lon": -118.4043,
-      "species": "Toyon",
-      "date": "2026-06-21",
-      "photo": "https://static.inaturalist.org/photos/683692345/small.jpg",
-      "url": "https://www.inaturalist.org/observations/374079186"
-    },
-    {
       "lat": 34.1218,
       "lon": -118.9247,
       "species": "Toyon",
@@ -10530,14 +10954,6 @@
       "url": "https://www.inaturalist.org/observations/370420498"
     },
     {
-      "lat": 34.2156,
-      "lon": -118.1493,
-      "species": "Toyon",
-      "date": "2026-06-08",
-      "photo": "https://static.inaturalist.org/photos/675966925/small.jpg",
-      "url": "https://www.inaturalist.org/observations/370033870"
-    },
-    {
       "lat": 34.4688,
       "lon": -118.5372,
       "species": "Toyon",
@@ -10562,14 +10978,6 @@
       "url": "https://www.inaturalist.org/observations/369567707"
     },
     {
-      "lat": 33.9059,
-      "lon": -117.9605,
-      "species": "Toyon",
-      "date": "2026-06-06",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/674310582/small.jpg",
-      "url": "https://www.inaturalist.org/observations/369162771"
-    },
-    {
       "lat": 34.0774,
       "lon": -118.6975,
       "species": "Toyon",
@@ -10592,14 +11000,6 @@
       "date": "2026-06-06",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/680674963/small.jpg",
       "url": "https://www.inaturalist.org/observations/372494957"
-    },
-    {
-      "lat": 34.1303,
-      "lon": -118.3225,
-      "species": "Toyon",
-      "date": "2026-06-05",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/674919173/small.jpg",
-      "url": "https://www.inaturalist.org/observations/369487675"
     },
     {
       "lat": 33.7167,
@@ -10640,14 +11040,6 @@
       "date": "2026-05-30",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/669741950/small.jpg",
       "url": "https://www.inaturalist.org/observations/366775631"
-    },
-    {
-      "lat": 34.0968,
-      "lon": -118.727,
-      "species": "Toyon",
-      "date": "2026-05-30",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/669944269/small.jpg",
-      "url": "https://www.inaturalist.org/observations/366880922"
     },
     {
       "lat": 34.348,
@@ -10730,14 +11122,6 @@
       "url": "https://www.inaturalist.org/observations/363257729"
     },
     {
-      "lat": 33.8833,
-      "lon": -117.9242,
-      "species": "Toyon",
-      "date": "2026-05-19",
-      "photo": "https://static.inaturalist.org/photos/663453730/small.jpg",
-      "url": "https://www.inaturalist.org/observations/363457578"
-    },
-    {
       "lat": 34.0121,
       "lon": -118.4623,
       "species": "Toyon",
@@ -10762,14 +11146,6 @@
       "url": "https://www.inaturalist.org/observations/362146893"
     },
     {
-      "lat": 34.1108,
-      "lon": -118.3838,
-      "species": "Toyon",
-      "date": "2026-05-15",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/660279846/small.jpg",
-      "url": "https://www.inaturalist.org/observations/361784478"
-    },
-    {
       "lat": 33.7504,
       "lon": -118.3033,
       "species": "Toyon",
@@ -10792,14 +11168,6 @@
       "date": "2026-05-15",
       "photo": "https://static.inaturalist.org/photos/660522927/small.jpg",
       "url": "https://www.inaturalist.org/observations/361910771"
-    },
-    {
-      "lat": 34.1533,
-      "lon": -117.8846,
-      "species": "Toyon",
-      "date": "2026-05-14",
-      "photo": "https://static.inaturalist.org/photos/659951025/small.jpg",
-      "url": "https://www.inaturalist.org/observations/361606601"
     },
     {
       "lat": 34.036,
@@ -10890,14 +11258,6 @@
       "url": "https://www.inaturalist.org/observations/359281694"
     },
     {
-      "lat": 34.2272,
-      "lon": -118.928,
-      "species": "Toyon",
-      "date": "2026-05-05",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/655367403/small.jpg",
-      "url": "https://www.inaturalist.org/observations/359213274"
-    },
-    {
       "lat": 33.8311,
       "lon": -117.6916,
       "species": "Toyon",
@@ -10912,6 +11272,14 @@
       "date": "2026-05-04",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/654034715/small.jpg",
       "url": "https://www.inaturalist.org/observations/358517304"
+    },
+    {
+      "lat": 33.8327,
+      "lon": -117.7401,
+      "species": "Toyon",
+      "date": "2026-05-03",
+      "photo": "https://static.inaturalist.org/photos/779274554/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422519592"
     },
     {
       "lat": 34.1943,
@@ -10944,14 +11312,6 @@
       "date": "2026-04-29",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/650623181/small.jpg",
       "url": "https://www.inaturalist.org/observations/356757499"
-    },
-    {
-      "lat": 34.4357,
-      "lon": -118.431,
-      "species": "Toyon",
-      "date": "2026-04-29",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/650230933/small.jpg",
-      "url": "https://www.inaturalist.org/observations/356556299"
     },
     {
       "lat": 33.9777,
@@ -11024,14 +11384,6 @@
       "date": "2026-04-26",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/649853249/small.jpg",
       "url": "https://www.inaturalist.org/observations/356350166"
-    },
-    {
-      "lat": 34.1822,
-      "lon": -118.7691,
-      "species": "Toyon",
-      "date": "2026-04-25",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/645858363/small.jpg",
-      "url": "https://www.inaturalist.org/observations/354006526"
     },
     {
       "lat": 34.0371,
@@ -11130,14 +11482,6 @@
       "url": "https://www.inaturalist.org/observations/351386494"
     },
     {
-      "lat": 34.0561,
-      "lon": -118.2465,
-      "species": "Toyon",
-      "date": "2026-04-18",
-      "photo": "https://static.inaturalist.org/photos/640822290/small.jpg",
-      "url": "https://www.inaturalist.org/observations/351180728"
-    },
-    {
       "lat": 34.1657,
       "lon": -118.3842,
       "species": "Toyon",
@@ -11202,14 +11546,6 @@
       "url": "https://www.inaturalist.org/observations/348219624"
     },
     {
-      "lat": 34.1075,
-      "lon": -118.9136,
-      "species": "Toyon",
-      "date": "2026-04-07",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/634943133/small.jpg",
-      "url": "https://www.inaturalist.org/observations/348171699"
-    },
-    {
       "lat": 34.1493,
       "lon": -117.9302,
       "species": "Toyon",
@@ -11232,14 +11568,6 @@
       "date": "2026-04-03",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/635442083/small.jpg",
       "url": "https://www.inaturalist.org/observations/348422418"
-    },
-    {
-      "lat": 34.3078,
-      "lon": -118.4137,
-      "species": "Toyon",
-      "date": "2026-04-02",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/632262509/small.jpg",
-      "url": "https://www.inaturalist.org/observations/346821788"
     },
     {
       "lat": 33.8252,
@@ -11272,14 +11600,6 @@
       "date": "2026-03-31",
       "photo": "https://static.inaturalist.org/photos/631564418/small.jpg",
       "url": "https://www.inaturalist.org/observations/346468974"
-    },
-    {
-      "lat": 34.1436,
-      "lon": -118.1939,
-      "species": "Toyon",
-      "date": "2026-03-30",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/630982602/small.jpg",
-      "url": "https://www.inaturalist.org/observations/346174916"
     },
     {
       "lat": 33.8878,
@@ -11346,14 +11666,6 @@
       "url": "https://www.inaturalist.org/observations/341589169"
     },
     {
-      "lat": 34.0952,
-      "lon": -117.7852,
-      "species": "Toyon",
-      "date": "2026-03-04",
-      "photo": "https://static.inaturalist.org/photos/621186657/small.jpg",
-      "url": "https://www.inaturalist.org/observations/341252864"
-    },
-    {
       "lat": 34.0819,
       "lon": -118.2516,
       "species": "Toyon",
@@ -11376,14 +11688,6 @@
       "date": "2026-03-01",
       "photo": "https://static.inaturalist.org/photos/620330850/small.jpg",
       "url": "https://www.inaturalist.org/observations/340836402"
-    },
-    {
-      "lat": 34.1437,
-      "lon": -117.7052,
-      "species": "Toyon",
-      "date": "2026-03-01",
-      "photo": "https://static.inaturalist.org/photos/620405804/small.jpg",
-      "url": "https://www.inaturalist.org/observations/340873197"
     },
     {
       "lat": 34.0238,
@@ -11448,14 +11752,6 @@
       "date": "2026-02-21",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/617956046/small.jpg",
       "url": "https://www.inaturalist.org/observations/339669793"
-    },
-    {
-      "lat": 34.1863,
-      "lon": -118.2145,
-      "species": "Toyon",
-      "date": "2026-02-20",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/618142646/small.jpg",
-      "url": "https://www.inaturalist.org/observations/339762757"
     },
     {
       "lat": 33.8293,
@@ -11602,14 +11898,6 @@
       "url": "https://www.inaturalist.org/observations/336144046"
     },
     {
-      "lat": 34.0764,
-      "lon": -118.8168,
-      "species": "Toyon",
-      "date": "2026-01-20",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/609621556/small.jpg",
-      "url": "https://www.inaturalist.org/observations/335561017"
-    },
-    {
       "lat": 34.0317,
       "lon": -118.284,
       "species": "Toyon",
@@ -11666,14 +11954,6 @@
       "url": "https://www.inaturalist.org/observations/334236020"
     },
     {
-      "lat": 33.9197,
-      "lon": -118.2639,
-      "species": "Toyon",
-      "date": "2026-01-09",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/607229059/small.jpg",
-      "url": "https://www.inaturalist.org/observations/334384206"
-    },
-    {
       "lat": 34.1071,
       "lon": -118.3844,
       "species": "Toyon",
@@ -11728,6 +12008,14 @@
       "date": "2025-12-28",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/603614790/small.jpg",
       "url": "https://www.inaturalist.org/observations/332585724"
+    },
+    {
+      "lat": 34.249,
+      "lon": -118.2539,
+      "species": "Toyon",
+      "date": "2025-12-28",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/603483497/small.jpg",
+      "url": "https://www.inaturalist.org/observations/332521853"
     },
     {
       "lat": 34.0373,
@@ -11986,22 +12274,6 @@
       "url": "https://www.inaturalist.org/observations/329887344"
     },
     {
-      "lat": 34.172,
-      "lon": -118.5039,
-      "species": "Toyon",
-      "date": "2025-11-30",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/596219835/small.jpg",
-      "url": "https://www.inaturalist.org/observations/328966650"
-    },
-    {
-      "lat": 34.3753,
-      "lon": -118.6139,
-      "species": "Toyon",
-      "date": "2025-11-30",
-      "photo": "https://static.inaturalist.org/photos/596484816/small.jpg",
-      "url": "https://www.inaturalist.org/observations/329099047"
-    },
-    {
       "lat": 33.7712,
       "lon": -117.7104,
       "species": "Toyon",
@@ -12048,14 +12320,6 @@
       "date": "2025-11-22",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/594274627/small.jpg",
       "url": "https://www.inaturalist.org/observations/327697773"
-    },
-    {
-      "lat": 34.2017,
-      "lon": -118.8542,
-      "species": "Toyon",
-      "date": "2025-11-18",
-      "photo": "https://static.inaturalist.org/photos/592947240/small.jpg",
-      "url": "https://www.inaturalist.org/observations/327305525"
     },
     {
       "lat": 34.0293,
@@ -12136,14 +12400,6 @@
       "date": "2025-10-22",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/583661170/small.jpg",
       "url": "https://www.inaturalist.org/observations/322621788"
-    },
-    {
-      "lat": 34.129,
-      "lon": -118.5064,
-      "species": "Toyon",
-      "date": "2025-10-22",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/583729801/small.jpg",
-      "url": "https://www.inaturalist.org/observations/322656186"
     },
     {
       "lat": 34.5083,
@@ -12642,14 +12898,6 @@
       "url": "https://www.inaturalist.org/observations/319419235"
     },
     {
-      "lat": 33.8323,
-      "lon": -117.7363,
-      "species": "Toyon",
-      "date": "2025-06-12",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/522760961/small.jpg",
-      "url": "https://www.inaturalist.org/observations/290584557"
-    },
-    {
       "lat": 34.0195,
       "lon": -118.3029,
       "species": "Toyon",
@@ -12776,14 +13024,6 @@
       "date": "2025-04-27",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/494612047/small.jpeg",
       "url": "https://www.inaturalist.org/observations/275227644"
-    },
-    {
-      "lat": 34.1801,
-      "lon": -117.882,
-      "species": "Toyon",
-      "date": "2025-04-27",
-      "photo": "https://static.inaturalist.org/photos/494738730/small.jpg",
-      "url": "https://www.inaturalist.org/observations/275304653"
     },
     {
       "lat": 33.8187,
@@ -12978,14 +13218,6 @@
       "url": "https://www.inaturalist.org/observations/265345681"
     },
     {
-      "lat": 34.0391,
-      "lon": -118.442,
-      "species": "Toyon",
-      "date": "2025-03-13",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/476372371/small.jpg",
-      "url": "https://www.inaturalist.org/observations/265229128"
-    },
-    {
       "lat": 34.6743,
       "lon": -118.7309,
       "species": "Toyon",
@@ -13074,14 +13306,6 @@
       "url": "https://www.inaturalist.org/observations/262598289"
     },
     {
-      "lat": 34.3553,
-      "lon": -118.5725,
-      "species": "Toyon",
-      "date": "2025-02-20",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/471470371/small.jpg",
-      "url": "https://www.inaturalist.org/observations/262457262"
-    },
-    {
       "lat": 34.628,
       "lon": -118.6647,
       "species": "Toyon",
@@ -13130,14 +13354,6 @@
       "url": "https://www.inaturalist.org/observations/261051373"
     },
     {
-      "lat": 34.1292,
-      "lon": -118.2463,
-      "species": "Toyon",
-      "date": "2025-02-05",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/468282019/small.jpg",
-      "url": "https://www.inaturalist.org/observations/260731619"
-    },
-    {
       "lat": 33.9635,
       "lon": -118.1841,
       "species": "Toyon",
@@ -13176,14 +13392,6 @@
       "date": "2025-01-29",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/466786868/small.jpg",
       "url": "https://www.inaturalist.org/observations/259975870"
-    },
-    {
-      "lat": 34.1434,
-      "lon": -118.1839,
-      "species": "Toyon",
-      "date": "2025-01-25",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/465996827/small.jpg",
-      "url": "https://www.inaturalist.org/observations/259579538"
     },
     {
       "lat": 34.2943,
@@ -13304,22 +13512,6 @@
       "date": "2024-12-28",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/460000504/small.jpg",
       "url": "https://www.inaturalist.org/observations/256546260"
-    },
-    {
-      "lat": 34.2193,
-      "lon": -118.3116,
-      "species": "Toyon",
-      "date": "2024-12-24",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/459486306/small.jpg",
-      "url": "https://www.inaturalist.org/observations/256086452"
-    },
-    {
-      "lat": 34.3492,
-      "lon": -118.5626,
-      "species": "Toyon",
-      "date": "2024-12-22",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/458751345/small.jpeg",
-      "url": "https://www.inaturalist.org/observations/255933313"
     },
     {
       "lat": 33.9985,
@@ -13456,14 +13648,6 @@
       "date": "2024-11-26",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/453588988/small.jpeg",
       "url": "https://www.inaturalist.org/observations/253175323"
-    },
-    {
-      "lat": 34.193,
-      "lon": -118.1038,
-      "species": "Toyon",
-      "date": "2024-11-25",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/453198774/small.jpeg",
-      "url": "https://www.inaturalist.org/observations/253134593"
     },
     {
       "lat": 34.0281,
@@ -13722,14 +13906,6 @@
       "url": "https://www.inaturalist.org/observations/241703465"
     },
     {
-      "lat": 34.2788,
-      "lon": -118.818,
-      "species": "Toyon",
-      "date": "2024-09-14",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/430795454/small.jpeg",
-      "url": "https://www.inaturalist.org/observations/241699720"
-    },
-    {
       "lat": 33.761,
       "lon": -117.7735,
       "species": "Toyon",
@@ -13776,14 +13952,6 @@
       "date": "2024-08-14",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/419681544/small.jpeg",
       "url": "https://www.inaturalist.org/observations/235943038"
-    },
-    {
-      "lat": 33.7799,
-      "lon": -117.9085,
-      "species": "Toyon",
-      "date": "2024-08-07",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/416809857/small.jpeg",
-      "url": "https://www.inaturalist.org/observations/234456907"
     },
     {
       "lat": 34.2992,
@@ -13920,14 +14088,6 @@
       "date": "2024-04-29",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/375491464/small.jpeg",
       "url": "https://www.inaturalist.org/observations/212482998"
-    },
-    {
-      "lat": 34.1524,
-      "lon": -118.5667,
-      "species": "Toyon",
-      "date": "2024-04-27",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/375997975/small.jpeg",
-      "url": "https://www.inaturalist.org/observations/212771080"
     },
     {
       "lat": 34.0852,
@@ -14514,14 +14674,6 @@
       "url": "https://www.inaturalist.org/observations/192130150"
     },
     {
-      "lat": 34.1598,
-      "lon": -118.8063,
-      "species": "Toyon",
-      "date": "2023-11-23",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/336740347/small.jpg",
-      "url": "https://www.inaturalist.org/observations/191887036"
-    },
-    {
       "lat": 34.1261,
       "lon": -118.8599,
       "species": "Toyon",
@@ -14688,14 +14840,6 @@
       "date": "2023-10-13",
       "photo": "https://static.inaturalist.org/photos/327811353/small.jpg",
       "url": "https://www.inaturalist.org/observations/187448085"
-    },
-    {
-      "lat": 34.1534,
-      "lon": -118.1746,
-      "species": "Toyon",
-      "date": "2023-10-12",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/327479863/small.jpg",
-      "url": "https://www.inaturalist.org/observations/187281830"
     },
     {
       "lat": 33.8773,
@@ -14874,36 +15018,12 @@
       "url": "https://www.inaturalist.org/observations/233237861"
     },
     {
-      "lat": 33.9159,
-      "lon": -117.8067,
-      "species": "Toyon",
-      "date": "2023-04-30",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/407685334/small.jpeg",
-      "url": "https://www.inaturalist.org/observations/229658286"
-    },
-    {
       "lat": 33.9272,
       "lon": -117.7613,
       "species": "Toyon",
       "date": "2023-04-09",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/266319726/small.jpeg",
       "url": "https://www.inaturalist.org/observations/154149270"
-    },
-    {
-      "lat": 33.8335,
-      "lon": -117.8666,
-      "species": "Toyon",
-      "date": "2023-04-07",
-      "photo": "https://static.inaturalist.org/photos/267271800/small.jpg",
-      "url": "https://www.inaturalist.org/observations/154666860"
-    },
-    {
-      "lat": 34.2326,
-      "lon": -118.311,
-      "species": "Toyon",
-      "date": "2023-03-25",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/265419538/small.jpg",
-      "url": "https://www.inaturalist.org/observations/152634322"
     },
     {
       "lat": 34.05,
@@ -14994,14 +15114,6 @@
       "url": "https://www.inaturalist.org/observations/146504271"
     },
     {
-      "lat": 34.2158,
-      "lon": -118.1226,
-      "species": "Toyon",
-      "date": "2023-01-13",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/252009139/small.jpg",
-      "url": "https://www.inaturalist.org/observations/146565544"
-    },
-    {
       "lat": 33.8028,
       "lon": -118.0962,
       "species": "Toyon",
@@ -15058,60 +15170,876 @@
       "url": "https://www.inaturalist.org/observations/144475313"
     },
     {
-      "lat": 33.7181,
-      "lon": -117.6776,
-      "species": "Toyon",
-      "date": "2022-12-10",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/247305209/small.jpeg",
-      "url": "https://www.inaturalist.org/observations/144126119"
+      "lat": 34.0875,
+      "lon": -118.4897,
+      "species": "Ceanothus",
+      "date": "2026-12-29",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/779246692/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422506451"
     },
     {
-      "lat": 34.1538,
-      "lon": -118.2327,
-      "species": "Toyon",
-      "date": "2022-12-08",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/246998962/small.jpeg",
-      "url": "https://www.inaturalist.org/observations/143966784"
+      "lat": 34.1788,
+      "lon": -117.8821,
+      "species": "Ceanothus",
+      "date": "2026-12-29",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/779660919/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422713203"
     },
     {
-      "lat": 34.19,
-      "lon": -118.841,
-      "species": "Toyon",
-      "date": "2022-11-30",
-      "photo": "https://static.inaturalist.org/photos/245880006/small.jpeg",
-      "url": "https://www.inaturalist.org/observations/143358739"
+      "lat": 34.0835,
+      "lon": -118.8942,
+      "species": "Ceanothus",
+      "date": "2026-12-29",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/780076453/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422916550"
     },
     {
-      "lat": 34.0504,
-      "lon": -118.6879,
-      "species": "Toyon",
-      "date": "2022-11-26",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/245541722/small.jpg",
-      "url": "https://www.inaturalist.org/observations/143186460"
+      "lat": 34.1257,
+      "lon": -118.3022,
+      "species": "Ceanothus",
+      "date": "2026-12-29",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/779253673/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422509511"
     },
     {
-      "lat": 33.9893,
-      "lon": -117.7413,
-      "species": "Toyon",
-      "date": "2022-11-25",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/245010604/small.jpeg",
-      "url": "https://www.inaturalist.org/observations/142870664"
+      "lat": 34.0621,
+      "lon": -118.5352,
+      "species": "Ceanothus",
+      "date": "2026-12-29",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/779405173/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422580962"
     },
     {
-      "lat": 34.0677,
-      "lon": -118.6423,
-      "species": "Toyon",
-      "date": "2022-11-25",
-      "photo": "https://static.inaturalist.org/photos/245227060/small.jpeg",
-      "url": "https://www.inaturalist.org/observations/142998159"
+      "lat": 33.8403,
+      "lon": -117.7359,
+      "species": "Ceanothus",
+      "date": "2026-12-28",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/779610916/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422687310"
     },
     {
-      "lat": 34.3013,
-      "lon": -118.8225,
-      "species": "Toyon",
-      "date": "2022-11-22",
-      "photo": "https://static.inaturalist.org/photos/247461369/small.jpg",
-      "url": "https://www.inaturalist.org/observations/144207832"
+      "lat": 34.2036,
+      "lon": -118.7693,
+      "species": "Ceanothus",
+      "date": "2026-12-28",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/778991956/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422376316"
+    },
+    {
+      "lat": 34.254,
+      "lon": -118.2491,
+      "species": "Ceanothus",
+      "date": "2026-12-28",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/778951713/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422357328"
+    },
+    {
+      "lat": 34.2032,
+      "lon": -118.7703,
+      "species": "Ceanothus",
+      "date": "2026-12-28",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/778992711/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422376700"
+    },
+    {
+      "lat": 34.1394,
+      "lon": -118.2741,
+      "species": "Ceanothus",
+      "date": "2026-12-28",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/778947687/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422355453"
+    },
+    {
+      "lat": 34.1319,
+      "lon": -118.5924,
+      "species": "Ceanothus",
+      "date": "2026-12-28",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/780051221/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422904517"
+    },
+    {
+      "lat": 34.1248,
+      "lon": -118.5876,
+      "species": "Ceanothus",
+      "date": "2026-12-28",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/778957467/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422359505"
+    },
+    {
+      "lat": 34.0488,
+      "lon": -118.7525,
+      "species": "Ceanothus",
+      "date": "2026-12-28",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/778978015/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422369649"
+    },
+    {
+      "lat": 34.0516,
+      "lon": -118.5618,
+      "species": "Ceanothus",
+      "date": "2026-12-28",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/778909799/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422337216"
+    },
+    {
+      "lat": 34.049,
+      "lon": -118.5603,
+      "species": "Ceanothus",
+      "date": "2026-12-28",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/778912633/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422338736"
+    },
+    {
+      "lat": 34.1844,
+      "lon": -118.2723,
+      "species": "Ceanothus",
+      "date": "2026-12-28",
+      "photo": "https://static.inaturalist.org/photos/778978986/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422370024"
+    },
+    {
+      "lat": 34.145,
+      "lon": -118.1982,
+      "species": "Ceanothus",
+      "date": "2026-12-28",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/778819910/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422292016"
+    },
+    {
+      "lat": 34.1288,
+      "lon": -118.8247,
+      "species": "Ceanothus",
+      "date": "2026-12-27",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/778652515/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422210867"
+    },
+    {
+      "lat": 34.0565,
+      "lon": -118.3366,
+      "species": "Ceanothus",
+      "date": "2026-12-27",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/778601567/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422187916"
+    },
+    {
+      "lat": 34.1519,
+      "lon": -118.1992,
+      "species": "Ceanothus",
+      "date": "2026-12-27",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/778842875/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422304248"
+    },
+    {
+      "lat": 34.2244,
+      "lon": -118.8283,
+      "species": "Ceanothus",
+      "date": "2026-12-27",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/778677255/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422222415"
+    },
+    {
+      "lat": 34.2647,
+      "lon": -118.6325,
+      "species": "Ceanothus",
+      "date": "2026-12-27",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/778583427/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422179145"
+    },
+    {
+      "lat": 34.2478,
+      "lon": -118.306,
+      "species": "Ceanothus",
+      "date": "2026-12-27",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/778566624/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422170816"
+    },
+    {
+      "lat": 34.2683,
+      "lon": -118.626,
+      "species": "Ceanothus",
+      "date": "2026-12-27",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/778587280/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422180883"
+    },
+    {
+      "lat": 34.1605,
+      "lon": -118.9482,
+      "species": "Ceanothus",
+      "date": "2026-12-27",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/778545467/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422159934"
+    },
+    {
+      "lat": 34.2079,
+      "lon": -118.1659,
+      "species": "Ceanothus",
+      "date": "2026-12-27",
+      "photo": "https://static.inaturalist.org/photos/778520403/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422147895"
+    },
+    {
+      "lat": 34.6699,
+      "lon": -118.4689,
+      "species": "Ceanothus",
+      "date": "2026-12-27",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/778637086/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422203617"
+    },
+    {
+      "lat": 34.0788,
+      "lon": -118.8182,
+      "species": "Ceanothus",
+      "date": "2026-12-27",
+      "photo": "https://static.inaturalist.org/photos/779191275/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422477397"
+    },
+    {
+      "lat": 34.1289,
+      "lon": -118.2863,
+      "species": "Ceanothus",
+      "date": "2026-12-27",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/778608725/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422191061"
+    },
+    {
+      "lat": 34.1085,
+      "lon": -118.4089,
+      "species": "Ceanothus",
+      "date": "2026-12-27",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/778634211/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422202402"
+    },
+    {
+      "lat": 34.4559,
+      "lon": -118.4399,
+      "species": "Ceanothus",
+      "date": "2026-12-27",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/778641927/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422205881"
+    },
+    {
+      "lat": 34.1046,
+      "lon": -118.5767,
+      "species": "Ceanothus",
+      "date": "2026-12-27",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/778896000/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422330566"
+    },
+    {
+      "lat": 34.1553,
+      "lon": -118.8509,
+      "species": "Ceanothus",
+      "date": "2026-12-27",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/778883218/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422107737"
+    },
+    {
+      "lat": 34.2022,
+      "lon": -118.7956,
+      "species": "Ceanothus",
+      "date": "2026-12-26",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/778231890/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422004541"
+    },
+    {
+      "lat": 34.3304,
+      "lon": -118.4152,
+      "species": "Ceanothus",
+      "date": "2026-12-26",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/778651746/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422210642"
+    },
+    {
+      "lat": 34.0844,
+      "lon": -118.6392,
+      "species": "Ceanothus",
+      "date": "2026-12-26",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/778242347/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422009934"
+    },
+    {
+      "lat": 34.2276,
+      "lon": -118.3062,
+      "species": "Ceanothus",
+      "date": "2026-12-26",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/779747300/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422754608"
+    },
+    {
+      "lat": 34.2088,
+      "lon": -118.2956,
+      "species": "Ceanothus",
+      "date": "2026-12-26",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/778282891/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422029497"
+    },
+    {
+      "lat": 33.8767,
+      "lon": -117.7016,
+      "species": "Ceanothus",
+      "date": "2026-12-26",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/778754324/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422260499"
+    },
+    {
+      "lat": 34.203,
+      "lon": -118.2092,
+      "species": "Ceanothus",
+      "date": "2026-12-26",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/778151759/small.jpg",
+      "url": "https://www.inaturalist.org/observations/421966208"
+    },
+    {
+      "lat": 34.2314,
+      "lon": -118.3106,
+      "species": "Ceanothus",
+      "date": "2026-12-26",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/779749576/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422756266"
+    },
+    {
+      "lat": 34.435,
+      "lon": -118.0887,
+      "species": "Ceanothus",
+      "date": "2026-12-26",
+      "photo": "https://static.inaturalist.org/photos/778134790/small.jpg",
+      "url": "https://www.inaturalist.org/observations/421958464"
+    },
+    {
+      "lat": 34.1515,
+      "lon": -118.3051,
+      "species": "Ceanothus",
+      "date": "2026-12-26",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/778155857/small.jpg",
+      "url": "https://www.inaturalist.org/observations/421968624"
+    },
+    {
+      "lat": 34.111,
+      "lon": -118.7779,
+      "species": "Ceanothus",
+      "date": "2026-12-26",
+      "photo": "https://static.inaturalist.org/photos/778211190/small.jpg",
+      "url": "https://www.inaturalist.org/observations/421997198"
+    },
+    {
+      "lat": 34.2746,
+      "lon": -118.1327,
+      "species": "Ceanothus",
+      "date": "2026-12-26",
+      "photo": "https://static.inaturalist.org/photos/779504801/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422631193"
+    },
+    {
+      "lat": 34.3007,
+      "lon": -118.3722,
+      "species": "Ceanothus",
+      "date": "2026-12-26",
+      "photo": "https://static.inaturalist.org/photos/779021018/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422389851"
+    },
+    {
+      "lat": 34.3071,
+      "lon": -118.0046,
+      "species": "Ceanothus",
+      "date": "2026-12-25",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/777905236/small.jpg",
+      "url": "https://www.inaturalist.org/observations/421844790"
+    },
+    {
+      "lat": 34.0688,
+      "lon": -118.9173,
+      "species": "Ceanothus",
+      "date": "2026-12-25",
+      "photo": "https://static.inaturalist.org/photos/777853314/small.jpg",
+      "url": "https://www.inaturalist.org/observations/421818988"
+    },
+    {
+      "lat": 34.2846,
+      "lon": -117.9934,
+      "species": "Ceanothus",
+      "date": "2026-12-25",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/777904792/small.jpg",
+      "url": "https://www.inaturalist.org/observations/421844647"
+    },
+    {
+      "lat": 34.0603,
+      "lon": -118.5131,
+      "species": "Ceanothus",
+      "date": "2026-12-25",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/778176367/small.jpg",
+      "url": "https://www.inaturalist.org/observations/421978226"
+    },
+    {
+      "lat": 34.2641,
+      "lon": -118.102,
+      "species": "Ceanothus",
+      "date": "2026-12-25",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/777801088/small.jpg",
+      "url": "https://www.inaturalist.org/observations/421794260"
+    },
+    {
+      "lat": 34.1018,
+      "lon": -118.8631,
+      "species": "Ceanothus",
+      "date": "2026-12-24",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/777652560/small.jpg",
+      "url": "https://www.inaturalist.org/observations/421722879"
+    },
+    {
+      "lat": 34.2004,
+      "lon": -118.2258,
+      "species": "Ceanothus",
+      "date": "2026-12-24",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/779108091/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422433366"
+    },
+    {
+      "lat": 34.1571,
+      "lon": -118.1828,
+      "species": "Ceanothus",
+      "date": "2026-12-24",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/779732599/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422746156"
+    },
+    {
+      "lat": 34.1355,
+      "lon": -118.2935,
+      "species": "Ceanothus",
+      "date": "2026-12-24",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/777605310/small.jpg",
+      "url": "https://www.inaturalist.org/observations/421699259"
+    },
+    {
+      "lat": 34.1353,
+      "lon": -118.3242,
+      "species": "Ceanothus",
+      "date": "2026-12-24",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/779275565/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422520019"
+    },
+    {
+      "lat": 34.084,
+      "lon": -118.0249,
+      "species": "Ceanothus",
+      "date": "2026-12-24",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/777515218/small.jpg",
+      "url": "https://www.inaturalist.org/observations/421654971"
+    },
+    {
+      "lat": 34.2415,
+      "lon": -117.8649,
+      "species": "Ceanothus",
+      "date": "2026-12-24",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/777578076/small.jpg",
+      "url": "https://www.inaturalist.org/observations/421685104"
+    },
+    {
+      "lat": 34.2506,
+      "lon": -118.251,
+      "species": "Ceanothus",
+      "date": "2026-12-24",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/777493374/small.jpg",
+      "url": "https://www.inaturalist.org/observations/421641072"
+    },
+    {
+      "lat": 34.0675,
+      "lon": -118.8818,
+      "species": "Ceanothus",
+      "date": "2026-12-22",
+      "photo": "https://static.inaturalist.org/photos/776993465/small.jpg",
+      "url": "https://www.inaturalist.org/observations/421400702"
+    },
+    {
+      "lat": 34.3412,
+      "lon": -118.8573,
+      "species": "Ceanothus",
+      "date": "2026-12-21",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/776774587/small.jpg",
+      "url": "https://www.inaturalist.org/observations/421295848"
+    },
+    {
+      "lat": 33.7368,
+      "lon": -117.668,
+      "species": "Ceanothus",
+      "date": "2026-12-21",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/777645445/small.jpg",
+      "url": "https://www.inaturalist.org/observations/421718965"
+    },
+    {
+      "lat": 34.1276,
+      "lon": -118.6118,
+      "species": "Ceanothus",
+      "date": "2026-12-20",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/776420344/small.jpg",
+      "url": "https://www.inaturalist.org/observations/421126427"
+    },
+    {
+      "lat": 34.2705,
+      "lon": -118.1684,
+      "species": "Ceanothus",
+      "date": "2026-12-20",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/777004090/small.jpg",
+      "url": "https://www.inaturalist.org/observations/421405934"
+    },
+    {
+      "lat": 34.3747,
+      "lon": -118.5788,
+      "species": "Ceanothus",
+      "date": "2026-12-20",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/776347156/small.jpg",
+      "url": "https://www.inaturalist.org/observations/421092538"
+    },
+    {
+      "lat": 34.0401,
+      "lon": -118.8224,
+      "species": "Ceanothus",
+      "date": "2026-12-20",
+      "photo": "https://static.inaturalist.org/photos/776315002/small.jpg",
+      "url": "https://www.inaturalist.org/observations/421077718"
+    },
+    {
+      "lat": 34.0574,
+      "lon": -118.8322,
+      "species": "Ceanothus",
+      "date": "2026-12-20",
+      "photo": "https://static.inaturalist.org/photos/776542104/small.jpg",
+      "url": "https://www.inaturalist.org/observations/421184596"
+    },
+    {
+      "lat": 33.7393,
+      "lon": -117.6713,
+      "species": "Ceanothus",
+      "date": "2026-12-20",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/776428099/small.jpg",
+      "url": "https://www.inaturalist.org/observations/421129543"
+    },
+    {
+      "lat": 34.1102,
+      "lon": -118.926,
+      "species": "Ceanothus",
+      "date": "2026-12-19",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/780076009/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422916397"
+    },
+    {
+      "lat": 34.088,
+      "lon": -118.247,
+      "species": "Ceanothus",
+      "date": "2026-12-18",
+      "photo": "https://static.inaturalist.org/photos/775691018/small.jpg",
+      "url": "https://www.inaturalist.org/observations/420768852"
+    },
+    {
+      "lat": 34.3184,
+      "lon": -118.2554,
+      "species": "Ceanothus",
+      "date": "2026-12-17",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/775543752/small.jpg",
+      "url": "https://www.inaturalist.org/observations/420697969"
+    },
+    {
+      "lat": 34.1076,
+      "lon": -118.912,
+      "species": "Ceanothus",
+      "date": "2026-12-17",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/780075755/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422916202"
+    },
+    {
+      "lat": 34.1639,
+      "lon": -118.8859,
+      "species": "Ceanothus",
+      "date": "2026-12-16",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/776443589/small.jpg",
+      "url": "https://www.inaturalist.org/observations/421136498"
+    },
+    {
+      "lat": 33.9201,
+      "lon": -117.8302,
+      "species": "Ceanothus",
+      "date": "2026-12-16",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/775171419/small.jpg",
+      "url": "https://www.inaturalist.org/observations/420516729"
+    },
+    {
+      "lat": 34.2433,
+      "lon": -118.0986,
+      "species": "Ceanothus",
+      "date": "2026-12-15",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/774962028/small.jpg",
+      "url": "https://www.inaturalist.org/observations/420416211"
+    },
+    {
+      "lat": 34.3919,
+      "lon": -118.9029,
+      "species": "Ceanothus",
+      "date": "2026-12-14",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/774751184/small.jpg",
+      "url": "https://www.inaturalist.org/observations/420301102"
+    },
+    {
+      "lat": 33.8289,
+      "lon": -118.3416,
+      "species": "Ceanothus",
+      "date": "2026-12-13",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/774399153/small.jpg",
+      "url": "https://www.inaturalist.org/observations/420129326"
+    },
+    {
+      "lat": 34.2165,
+      "lon": -118.1612,
+      "species": "Ceanothus",
+      "date": "2026-12-13",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/774394049/small.jpg",
+      "url": "https://www.inaturalist.org/observations/420126878"
+    },
+    {
+      "lat": 34.1355,
+      "lon": -118.4217,
+      "species": "Ceanothus",
+      "date": "2026-12-13",
+      "photo": "https://static.inaturalist.org/photos/774331180/small.jpg",
+      "url": "https://www.inaturalist.org/observations/420096841"
+    },
+    {
+      "lat": 34.1707,
+      "lon": -118.9175,
+      "species": "Ceanothus",
+      "date": "2026-12-13",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/774244792/small.jpg",
+      "url": "https://www.inaturalist.org/observations/420054844"
+    },
+    {
+      "lat": 34.2377,
+      "lon": -118.2335,
+      "species": "Ceanothus",
+      "date": "2026-12-13",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/774607551/small.jpg",
+      "url": "https://www.inaturalist.org/observations/420231425"
+    },
+    {
+      "lat": 34.2619,
+      "lon": -118.273,
+      "species": "Ceanothus",
+      "date": "2026-12-12",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/774070938/small.jpg",
+      "url": "https://www.inaturalist.org/observations/419968761"
+    },
+    {
+      "lat": 34.1716,
+      "lon": -118.894,
+      "species": "Ceanothus",
+      "date": "2026-12-12",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/773966940/small.jpg",
+      "url": "https://www.inaturalist.org/observations/419918225"
+    },
+    {
+      "lat": 34.1011,
+      "lon": -118.8144,
+      "species": "Ceanothus",
+      "date": "2026-12-12",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/773982006/small.jpg",
+      "url": "https://www.inaturalist.org/observations/419925528"
+    },
+    {
+      "lat": 34.3038,
+      "lon": -117.8369,
+      "species": "Ceanothus",
+      "date": "2026-12-12",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/773960040/small.jpg",
+      "url": "https://www.inaturalist.org/observations/419915396"
+    },
+    {
+      "lat": 33.8584,
+      "lon": -117.7129,
+      "species": "Ceanothus",
+      "date": "2026-12-12",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/774390010/small.jpg",
+      "url": "https://www.inaturalist.org/observations/420124577"
+    },
+    {
+      "lat": 34.2572,
+      "lon": -118.1549,
+      "species": "Ceanothus",
+      "date": "2026-12-12",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/774038099/small.jpg",
+      "url": "https://www.inaturalist.org/observations/419952716"
+    },
+    {
+      "lat": 34.0943,
+      "lon": -118.6518,
+      "species": "Ceanothus",
+      "date": "2026-12-12",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/774694009/small.jpg",
+      "url": "https://www.inaturalist.org/observations/420271497"
+    },
+    {
+      "lat": 34.0938,
+      "lon": -118.6476,
+      "species": "Ceanothus",
+      "date": "2026-12-12",
+      "photo": "https://static.inaturalist.org/photos/773965787/small.jpg",
+      "url": "https://www.inaturalist.org/observations/419919357"
+    },
+    {
+      "lat": 34.1093,
+      "lon": -118.3605,
+      "species": "Ceanothus",
+      "date": "2026-12-11",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/773549296/small.jpg",
+      "url": "https://www.inaturalist.org/observations/419713160"
+    },
+    {
+      "lat": 34.119,
+      "lon": -117.8368,
+      "species": "Ceanothus",
+      "date": "2026-12-10",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/773398914/small.jpg",
+      "url": "https://www.inaturalist.org/observations/419640424"
+    },
+    {
+      "lat": 33.7444,
+      "lon": -118.4114,
+      "species": "Ceanothus",
+      "date": "2026-12-10",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/773297961/small.jpg",
+      "url": "https://www.inaturalist.org/observations/419588476"
+    },
+    {
+      "lat": 34.3751,
+      "lon": -118.6133,
+      "species": "Ceanothus",
+      "date": "2026-12-09",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/773104634/small.jpg",
+      "url": "https://www.inaturalist.org/observations/419493682"
+    },
+    {
+      "lat": 34.146,
+      "lon": -118.942,
+      "species": "Ceanothus",
+      "date": "2026-12-09",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/773125921/small.jpg",
+      "url": "https://www.inaturalist.org/observations/419504260"
+    },
+    {
+      "lat": 33.7502,
+      "lon": -117.6632,
+      "species": "Ceanothus",
+      "date": "2026-12-09",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/773021062/small.jpg",
+      "url": "https://www.inaturalist.org/observations/419454809"
+    },
+    {
+      "lat": 34.3218,
+      "lon": -118.9336,
+      "species": "Ceanothus",
+      "date": "2026-12-08",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/776351856/small.jpg",
+      "url": "https://www.inaturalist.org/observations/421094797"
+    },
+    {
+      "lat": 34.4044,
+      "lon": -117.8693,
+      "species": "Ceanothus",
+      "date": "2026-12-08",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/772744371/small.jpg",
+      "url": "https://www.inaturalist.org/observations/419320184"
+    },
+    {
+      "lat": 34.0791,
+      "lon": -118.6565,
+      "species": "Ceanothus",
+      "date": "2026-12-07",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/772553516/small.jpg",
+      "url": "https://www.inaturalist.org/observations/419226067"
+    },
+    {
+      "lat": 34.6262,
+      "lon": -118.3927,
+      "species": "Ceanothus",
+      "date": "2026-12-06",
+      "photo": "https://static.inaturalist.org/photos/772111656/small.jpg",
+      "url": "https://www.inaturalist.org/observations/419016841"
+    },
+    {
+      "lat": 34.6306,
+      "lon": -118.3891,
+      "species": "Ceanothus",
+      "date": "2026-12-06",
+      "photo": "https://static.inaturalist.org/photos/772233367/small.jpg",
+      "url": "https://www.inaturalist.org/observations/419072589"
+    },
+    {
+      "lat": 34.1755,
+      "lon": -117.829,
+      "species": "Ceanothus",
+      "date": "2026-12-06",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/772135467/small.jpg",
+      "url": "https://www.inaturalist.org/observations/419028157"
+    },
+    {
+      "lat": 34.1732,
+      "lon": -117.8309,
+      "species": "Ceanothus",
+      "date": "2026-12-06",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/772135186/small.jpg",
+      "url": "https://www.inaturalist.org/observations/419028017"
+    },
+    {
+      "lat": 34.0756,
+      "lon": -118.8009,
+      "species": "Ceanothus",
+      "date": "2026-12-06",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/772093316/small.jpg",
+      "url": "https://www.inaturalist.org/observations/419008310"
+    },
+    {
+      "lat": 34.085,
+      "lon": -118.7055,
+      "species": "Ceanothus",
+      "date": "2026-12-05",
+      "photo": "https://static.inaturalist.org/photos/771705565/small.jpg",
+      "url": "https://www.inaturalist.org/observations/418820081"
+    },
+    {
+      "lat": 34.3058,
+      "lon": -118.2554,
+      "species": "Ceanothus",
+      "date": "2026-12-05",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/771969308/small.jpg",
+      "url": "https://www.inaturalist.org/observations/418947025"
+    },
+    {
+      "lat": 34.0584,
+      "lon": -118.6072,
+      "species": "Ceanothus",
+      "date": "2026-12-05",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/771759955/small.jpg",
+      "url": "https://www.inaturalist.org/observations/418844051"
+    },
+    {
+      "lat": 34.3765,
+      "lon": -118.4623,
+      "species": "Ceanothus",
+      "date": "2026-12-05",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/771808262/small.jpg",
+      "url": "https://www.inaturalist.org/observations/418867740"
+    },
+    {
+      "lat": 34.4255,
+      "lon": -117.8079,
+      "species": "Ceanothus",
+      "date": "2026-12-03",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/770979286/small.jpg",
+      "url": "https://www.inaturalist.org/observations/418456213"
+    },
+    {
+      "lat": 34.1592,
+      "lon": -117.8281,
+      "species": "Ceanothus",
+      "date": "2026-12-02",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/770640103/small.jpg",
+      "url": "https://www.inaturalist.org/observations/418289122"
     },
     {
       "lat": 34.0975,
@@ -15138,22 +16066,6 @@
       "url": "https://www.inaturalist.org/observations/417941572"
     },
     {
-      "lat": 34.0957,
-      "lon": -118.6538,
-      "species": "Ceanothus",
-      "date": "2026-11-30",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/770088995/small.jpg",
-      "url": "https://www.inaturalist.org/observations/418015414"
-    },
-    {
-      "lat": 34.0947,
-      "lon": -118.6483,
-      "species": "Ceanothus",
-      "date": "2026-11-30",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/770088190/small.jpg",
-      "url": "https://www.inaturalist.org/observations/418015291"
-    },
-    {
       "lat": 34.1503,
       "lon": -117.7426,
       "species": "Ceanothus",
@@ -15170,12 +16082,12 @@
       "url": "https://www.inaturalist.org/observations/417791503"
     },
     {
-      "lat": 34.2726,
-      "lon": -118.1618,
+      "lat": 34.273,
+      "lon": -118.0489,
       "species": "Ceanothus",
       "date": "2026-11-29",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/770148484/small.jpg",
-      "url": "https://www.inaturalist.org/observations/418044491"
+      "photo": "https://static.inaturalist.org/photos/770752589/small.jpg",
+      "url": "https://www.inaturalist.org/observations/418344721"
     },
     {
       "lat": 33.963,
@@ -15194,36 +16106,12 @@
       "url": "https://www.inaturalist.org/observations/417555322"
     },
     {
-      "lat": 34.3054,
-      "lon": -118.2555,
-      "species": "Ceanothus",
-      "date": "2026-11-28",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/769159064/small.jpg",
-      "url": "https://www.inaturalist.org/observations/417545572"
-    },
-    {
-      "lat": 34.2951,
-      "lon": -118.3772,
+      "lat": 34.0682,
+      "lon": -118.9072,
       "species": "Ceanothus",
       "date": "2026-11-27",
-      "photo": "https://static.inaturalist.org/photos/769032818/small.jpg",
-      "url": "https://www.inaturalist.org/observations/417483682"
-    },
-    {
-      "lat": 34.1226,
-      "lon": -118.9263,
-      "species": "Ceanothus",
-      "date": "2026-11-27",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/768969766/small.jpg",
-      "url": "https://www.inaturalist.org/observations/417451944"
-    },
-    {
-      "lat": 34.1324,
-      "lon": -118.2873,
-      "species": "Ceanothus",
-      "date": "2026-11-27",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/768585742/small.jpg",
-      "url": "https://www.inaturalist.org/observations/417259916"
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/771141883/small.jpg",
+      "url": "https://www.inaturalist.org/observations/418535964"
     },
     {
       "lat": 34.3801,
@@ -15298,22 +16186,6 @@
       "url": "https://www.inaturalist.org/observations/417271288"
     },
     {
-      "lat": 34.2072,
-      "lon": -118.8076,
-      "species": "Ceanothus",
-      "date": "2026-11-22",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/767019722/small.jpg",
-      "url": "https://www.inaturalist.org/observations/416478874"
-    },
-    {
-      "lat": 34.2109,
-      "lon": -118.8186,
-      "species": "Ceanothus",
-      "date": "2026-11-22",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/767015286/small.jpg",
-      "url": "https://www.inaturalist.org/observations/416476891"
-    },
-    {
       "lat": 33.8632,
       "lon": -117.69,
       "species": "Ceanothus",
@@ -15322,12 +16194,12 @@
       "url": "https://www.inaturalist.org/observations/416447963"
     },
     {
-      "lat": 34.3732,
-      "lon": -118.5795,
+      "lat": 33.9207,
+      "lon": -117.8279,
       "species": "Ceanothus",
       "date": "2026-11-21",
-      "photo": "https://static.inaturalist.org/photos/766518399/small.jpg",
-      "url": "https://www.inaturalist.org/observations/416229131"
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/772561415/small.jpg",
+      "url": "https://www.inaturalist.org/observations/419229800"
     },
     {
       "lat": 34.1126,
@@ -15368,14 +16240,6 @@
       "date": "2026-11-21",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/766435852/small.jpg",
       "url": "https://www.inaturalist.org/observations/416187943"
-    },
-    {
-      "lat": 34.2489,
-      "lon": -118.2935,
-      "species": "Ceanothus",
-      "date": "2026-11-21",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/766615217/small.jpg",
-      "url": "https://www.inaturalist.org/observations/416277016"
     },
     {
       "lat": 33.7446,
@@ -15442,36 +16306,12 @@
       "url": "https://www.inaturalist.org/observations/414811461"
     },
     {
-      "lat": 34.2819,
-      "lon": -118.1346,
-      "species": "Ceanothus",
-      "date": "2026-11-11",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/762643477/small.jpg",
-      "url": "https://www.inaturalist.org/observations/414287838"
-    },
-    {
       "lat": 34.1794,
       "lon": -117.6754,
       "species": "Ceanothus",
       "date": "2026-11-11",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/762992392/small.jpg",
       "url": "https://www.inaturalist.org/observations/414460080"
-    },
-    {
-      "lat": 34.0659,
-      "lon": -118.9176,
-      "species": "Ceanothus",
-      "date": "2026-11-11",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/762650789/small.jpg",
-      "url": "https://www.inaturalist.org/observations/414290917"
-    },
-    {
-      "lat": 33.7467,
-      "lon": -118.4128,
-      "species": "Ceanothus",
-      "date": "2026-11-11",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/766004762/small.jpg",
-      "url": "https://www.inaturalist.org/observations/415969939"
     },
     {
       "lat": 34.0423,
@@ -15488,14 +16328,6 @@
       "date": "2026-11-09",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/761729807/small.jpg",
       "url": "https://www.inaturalist.org/observations/413839850"
-    },
-    {
-      "lat": 34.0448,
-      "lon": -118.7535,
-      "species": "Ceanothus",
-      "date": "2026-11-08",
-      "photo": "https://static.inaturalist.org/photos/761451287/small.jpg",
-      "url": "https://www.inaturalist.org/observations/413694635"
     },
     {
       "lat": 34.3519,
@@ -15522,14 +16354,6 @@
       "url": "https://www.inaturalist.org/observations/413073845"
     },
     {
-      "lat": 34.2732,
-      "lon": -118.0482,
-      "species": "Ceanothus",
-      "date": "2026-11-05",
-      "photo": "https://static.inaturalist.org/photos/760286350/small.jpg",
-      "url": "https://www.inaturalist.org/observations/413118747"
-    },
-    {
       "lat": 34.1715,
       "lon": -118.1183,
       "species": "Ceanothus",
@@ -15554,28 +16378,12 @@
       "url": "https://www.inaturalist.org/observations/412924523"
     },
     {
-      "lat": 34.1801,
-      "lon": -117.8826,
-      "species": "Ceanothus",
-      "date": "2026-11-02",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/759113976/small.jpg",
-      "url": "https://www.inaturalist.org/observations/412538477"
-    },
-    {
       "lat": 34.2334,
       "lon": -118.2873,
       "species": "Ceanothus",
       "date": "2026-11-02",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/759042468/small.jpg",
       "url": "https://www.inaturalist.org/observations/412503351"
-    },
-    {
-      "lat": 34.2202,
-      "lon": -118.1556,
-      "species": "Ceanothus",
-      "date": "2026-11-01",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/758707188/small.jpg",
-      "url": "https://www.inaturalist.org/observations/412338110"
     },
     {
       "lat": 34.6994,
@@ -15616,22 +16424,6 @@
       "date": "2026-10-30",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/757703524/small.jpg",
       "url": "https://www.inaturalist.org/observations/411846181"
-    },
-    {
-      "lat": 34.058,
-      "lon": -118.5119,
-      "species": "Ceanothus",
-      "date": "2026-10-30",
-      "photo": "https://static.inaturalist.org/photos/757797760/small.jpg",
-      "url": "https://www.inaturalist.org/observations/411889073"
-    },
-    {
-      "lat": 34.2664,
-      "lon": -118.2656,
-      "species": "Ceanothus",
-      "date": "2026-10-30",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/757617688/small.jpg",
-      "url": "https://www.inaturalist.org/observations/411801002"
     },
     {
       "lat": 34.551,
@@ -15698,22 +16490,6 @@
       "url": "https://www.inaturalist.org/observations/412306623"
     },
     {
-      "lat": 34.0494,
-      "lon": -118.5598,
-      "species": "Ceanothus",
-      "date": "2026-10-25",
-      "photo": "https://static.inaturalist.org/photos/756793462/small.jpg",
-      "url": "https://www.inaturalist.org/observations/411388614"
-    },
-    {
-      "lat": 34.0516,
-      "lon": -118.5618,
-      "species": "Ceanothus",
-      "date": "2026-10-25",
-      "photo": "https://static.inaturalist.org/photos/756791725/small.jpg",
-      "url": "https://www.inaturalist.org/observations/411387457"
-    },
-    {
       "lat": 34.1121,
       "lon": -118.6526,
       "species": "Ceanothus",
@@ -15730,14 +16506,6 @@
       "url": "https://www.inaturalist.org/observations/410740798"
     },
     {
-      "lat": 34.136,
-      "lon": -118.2929,
-      "species": "Ceanothus",
-      "date": "2026-10-24",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/757948737/small.jpg",
-      "url": "https://www.inaturalist.org/observations/411966514"
-    },
-    {
       "lat": 34.2013,
       "lon": -118.1157,
       "species": "Ceanothus",
@@ -15752,14 +16520,6 @@
       "date": "2026-10-23",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/754803945/small.jpg",
       "url": "https://www.inaturalist.org/observations/410411530"
-    },
-    {
-      "lat": 34.1844,
-      "lon": -118.2728,
-      "species": "Ceanothus",
-      "date": "2026-10-23",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/754778494/small.jpg",
-      "url": "https://www.inaturalist.org/observations/410399706"
     },
     {
       "lat": 34.1631,
@@ -15818,14 +16578,6 @@
       "url": "https://www.inaturalist.org/observations/408642600"
     },
     {
-      "lat": 34.2528,
-      "lon": -118.25,
-      "species": "Ceanothus",
-      "date": "2026-10-11",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/749172416/small.jpg",
-      "url": "https://www.inaturalist.org/observations/407652711"
-    },
-    {
       "lat": 34.5911,
       "lon": -118.4613,
       "species": "Ceanothus",
@@ -15842,28 +16594,12 @@
       "url": "https://www.inaturalist.org/observations/408487664"
     },
     {
-      "lat": 34.089,
-      "lon": -118.2433,
-      "species": "Ceanothus",
-      "date": "2026-10-10",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/748791253/small.jpg",
-      "url": "https://www.inaturalist.org/observations/407461594"
-    },
-    {
       "lat": 33.8368,
       "lon": -117.7579,
       "species": "Ceanothus",
       "date": "2026-10-10",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/759554149/small.jpg",
       "url": "https://www.inaturalist.org/observations/412756584"
-    },
-    {
-      "lat": 34.2041,
-      "lon": -118.7854,
-      "species": "Ceanothus",
-      "date": "2026-10-10",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/748739085/small.jpg",
-      "url": "https://www.inaturalist.org/observations/407437631"
     },
     {
       "lat": 34.0573,
@@ -15882,14 +16618,6 @@
       "url": "https://www.inaturalist.org/observations/406642701"
     },
     {
-      "lat": 34.2631,
-      "lon": -118.6315,
-      "species": "Ceanothus",
-      "date": "2026-10-04",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/745738698/small.jpg",
-      "url": "https://www.inaturalist.org/observations/405954513"
-    },
-    {
       "lat": 34.3469,
       "lon": -118.0206,
       "species": "Ceanothus",
@@ -15904,14 +16632,6 @@
       "date": "2026-10-02",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/744384995/small.jpg",
       "url": "https://www.inaturalist.org/observations/405278159"
-    },
-    {
-      "lat": 34.264,
-      "lon": -118.152,
-      "species": "Ceanothus",
-      "date": "2026-09-30",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/745598672/small.jpg",
-      "url": "https://www.inaturalist.org/observations/405879897"
     },
     {
       "lat": 34.2463,
@@ -15970,14 +16690,6 @@
       "url": "https://www.inaturalist.org/observations/404073651"
     },
     {
-      "lat": 34.3778,
-      "lon": -118.4579,
-      "species": "Ceanothus",
-      "date": "2026-09-26",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/741143639/small.jpg",
-      "url": "https://www.inaturalist.org/observations/403645836"
-    },
-    {
       "lat": 34.368,
       "lon": -118.4802,
       "species": "Ceanothus",
@@ -15992,14 +16704,6 @@
       "date": "2026-09-24",
       "photo": "https://static.inaturalist.org/photos/740702967/small.jpg",
       "url": "https://www.inaturalist.org/observations/403006967"
-    },
-    {
-      "lat": 34.1518,
-      "lon": -118.3019,
-      "species": "Ceanothus",
-      "date": "2026-09-22",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/739243258/small.jpg",
-      "url": "https://www.inaturalist.org/observations/402670867"
     },
     {
       "lat": 33.733,
@@ -16026,14 +16730,6 @@
       "url": "https://www.inaturalist.org/observations/402082574"
     },
     {
-      "lat": 34.1961,
-      "lon": -118.2074,
-      "species": "Ceanothus",
-      "date": "2026-09-20",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/738288872/small.jpg",
-      "url": "https://www.inaturalist.org/observations/402185589"
-    },
-    {
       "lat": 34.091,
       "lon": -118.511,
       "species": "Ceanothus",
@@ -16048,14 +16744,6 @@
       "date": "2026-09-19",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/737312150/small.jpg",
       "url": "https://www.inaturalist.org/observations/401697250"
-    },
-    {
-      "lat": 34.0942,
-      "lon": -118.5823,
-      "species": "Ceanothus",
-      "date": "2026-09-19",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/740691858/small.jpg",
-      "url": "https://www.inaturalist.org/observations/403413918"
     },
     {
       "lat": 33.8418,
@@ -16082,14 +16770,6 @@
       "url": "https://www.inaturalist.org/observations/417680156"
     },
     {
-      "lat": 34.1252,
-      "lon": -118.2969,
-      "species": "Ceanothus",
-      "date": "2026-09-17",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/735998293/small.jpg",
-      "url": "https://www.inaturalist.org/observations/401021994"
-    },
-    {
       "lat": 34.0691,
       "lon": -118.6612,
       "species": "Ceanothus",
@@ -16104,14 +16784,6 @@
       "date": "2026-09-17",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/736195952/small.jpg",
       "url": "https://www.inaturalist.org/observations/401121467"
-    },
-    {
-      "lat": 34.0797,
-      "lon": -118.7941,
-      "species": "Ceanothus",
-      "date": "2026-09-17",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/749779212/small.jpg",
-      "url": "https://www.inaturalist.org/observations/407946239"
     },
     {
       "lat": 34.4847,
@@ -16210,14 +16882,6 @@
       "url": "https://www.inaturalist.org/observations/397075993"
     },
     {
-      "lat": 33.829,
-      "lon": -118.3419,
-      "species": "Ceanothus",
-      "date": "2026-09-01",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/727506642/small.jpg",
-      "url": "https://www.inaturalist.org/observations/396703080"
-    },
-    {
       "lat": 34.3729,
       "lon": -117.7111,
       "species": "Ceanothus",
@@ -16258,14 +16922,6 @@
       "url": "https://www.inaturalist.org/observations/394259777"
     },
     {
-      "lat": 34.3008,
-      "lon": -117.8438,
-      "species": "Ceanothus",
-      "date": "2026-08-22",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/721847242/small.jpg",
-      "url": "https://www.inaturalist.org/observations/393795250"
-    },
-    {
       "lat": 33.829,
       "lon": -118.3901,
       "species": "Ceanothus",
@@ -16280,6 +16936,14 @@
       "date": "2026-08-21",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/724868444/small.jpg",
       "url": "https://www.inaturalist.org/observations/395331622"
+    },
+    {
+      "lat": 34.1034,
+      "lon": -118.7088,
+      "species": "Ceanothus",
+      "date": "2026-08-20",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/771292966/small.jpg",
+      "url": "https://www.inaturalist.org/observations/418612747"
     },
     {
       "lat": 34.0386,
@@ -16362,14 +17026,6 @@
       "url": "https://www.inaturalist.org/observations/391938184"
     },
     {
-      "lat": 34.132,
-      "lon": -118.3146,
-      "species": "Ceanothus",
-      "date": "2026-08-07",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/712768772/small.jpg",
-      "url": "https://www.inaturalist.org/observations/389142143"
-    },
-    {
       "lat": 34.2194,
       "lon": -118.2556,
       "species": "Ceanothus",
@@ -16378,36 +17034,12 @@
       "url": "https://www.inaturalist.org/observations/389436324"
     },
     {
-      "lat": 34.1077,
-      "lon": -118.3555,
-      "species": "Ceanothus",
-      "date": "2026-08-07",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/712640924/small.jpg",
-      "url": "https://www.inaturalist.org/observations/389075579"
-    },
-    {
       "lat": 34.382,
       "lon": -117.7353,
       "species": "Ceanothus",
       "date": "2026-08-06",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/712942726/small.jpg",
       "url": "https://www.inaturalist.org/observations/389229019"
-    },
-    {
-      "lat": 34.1593,
-      "lon": -117.8236,
-      "species": "Ceanothus",
-      "date": "2026-08-06",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/712250750/small.jpg",
-      "url": "https://www.inaturalist.org/observations/388864295"
-    },
-    {
-      "lat": 34.0807,
-      "lon": -118.6578,
-      "species": "Ceanothus",
-      "date": "2026-08-05",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/712428844/small.jpg",
-      "url": "https://www.inaturalist.org/observations/388951665"
     },
     {
       "lat": 34.3181,
@@ -16442,14 +17074,6 @@
       "url": "https://www.inaturalist.org/observations/385733324"
     },
     {
-      "lat": 34.2047,
-      "lon": -118.1662,
-      "species": "Ceanothus",
-      "date": "2026-07-25",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/719453615/small.jpg",
-      "url": "https://www.inaturalist.org/observations/392570396"
-    },
-    {
       "lat": 34.1728,
       "lon": -118.8839,
       "species": "Ceanothus",
@@ -16472,14 +17096,6 @@
       "date": "2026-07-20",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/701819128/small.jpg",
       "url": "https://www.inaturalist.org/observations/383449380"
-    },
-    {
-      "lat": 34.2651,
-      "lon": -118.1034,
-      "species": "Ceanothus",
-      "date": "2026-07-18",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/700424644/small.jpg",
-      "url": "https://www.inaturalist.org/observations/382727722"
     },
     {
       "lat": 33.8838,
@@ -16578,28 +17194,12 @@
       "url": "https://www.inaturalist.org/observations/380487269"
     },
     {
-      "lat": 34.0777,
-      "lon": -118.7073,
-      "species": "Ceanothus",
-      "date": "2026-07-05",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/692478496/small.jpg",
-      "url": "https://www.inaturalist.org/observations/378615232"
-    },
-    {
       "lat": 34.3906,
       "lon": -117.6919,
       "species": "Ceanothus",
       "date": "2026-07-04",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/753564825/small.jpg",
       "url": "https://www.inaturalist.org/observations/409800965"
-    },
-    {
-      "lat": 34.2969,
-      "lon": -118.0061,
-      "species": "Ceanothus",
-      "date": "2026-07-04",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/692533083/small.jpg",
-      "url": "https://www.inaturalist.org/observations/378642503"
     },
     {
       "lat": 34.234,
@@ -16682,28 +17282,12 @@
       "url": "https://www.inaturalist.org/observations/377864484"
     },
     {
-      "lat": 34.2647,
-      "lon": -118.6285,
-      "species": "Ceanothus",
-      "date": "2026-06-27",
-      "photo": "https://static.inaturalist.org/photos/687535516/small.jpg",
-      "url": "https://www.inaturalist.org/observations/376054273"
-    },
-    {
       "lat": 34.2233,
       "lon": -118.0369,
       "species": "Ceanothus",
       "date": "2026-06-27",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/710848764/small.jpg",
       "url": "https://www.inaturalist.org/observations/388150388"
-    },
-    {
-      "lat": 34.0566,
-      "lon": -118.5309,
-      "species": "Ceanothus",
-      "date": "2026-06-24",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/685549483/small.jpg",
-      "url": "https://www.inaturalist.org/observations/375033411"
     },
     {
       "lat": 34.0579,
@@ -16770,22 +17354,6 @@
       "url": "https://www.inaturalist.org/observations/373436295"
     },
     {
-      "lat": 34.0661,
-      "lon": -118.607,
-      "species": "Ceanothus",
-      "date": "2026-06-19",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/682694074/small.jpg",
-      "url": "https://www.inaturalist.org/observations/373551124"
-    },
-    {
-      "lat": 34.0949,
-      "lon": -118.705,
-      "species": "Ceanothus",
-      "date": "2026-06-18",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/681848951/small.jpg",
-      "url": "https://www.inaturalist.org/observations/373112399"
-    },
-    {
       "lat": 34.2406,
       "lon": -118.7724,
       "species": "Ceanothus",
@@ -16808,14 +17376,6 @@
       "date": "2026-06-16",
       "photo": "https://static.inaturalist.org/photos/680716705/small.jpg",
       "url": "https://www.inaturalist.org/observations/372514927"
-    },
-    {
-      "lat": 34.0399,
-      "lon": -118.8237,
-      "species": "Ceanothus",
-      "date": "2026-06-15",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/679832410/small.jpg",
-      "url": "https://www.inaturalist.org/observations/372057203"
     },
     {
       "lat": 33.8742,
@@ -16842,20 +17402,12 @@
       "url": "https://www.inaturalist.org/observations/373134639"
     },
     {
-      "lat": 34.1111,
-      "lon": -118.7778,
+      "lat": 34.2215,
+      "lon": -118.7486,
       "species": "Ceanothus",
-      "date": "2026-06-08",
-      "photo": "https://static.inaturalist.org/photos/675567401/small.jpg",
-      "url": "https://www.inaturalist.org/observations/369825043"
-    },
-    {
-      "lat": 34.0841,
-      "lon": -118.636,
-      "species": "Ceanothus",
-      "date": "2026-06-08",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/675696026/small.jpg",
-      "url": "https://www.inaturalist.org/observations/369892355"
+      "date": "2026-06-11",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/780047170/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422902611"
     },
     {
       "lat": 34.0737,
@@ -16896,14 +17448,6 @@
       "date": "2026-06-02",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/671859810/small.jpg",
       "url": "https://www.inaturalist.org/observations/367879251"
-    },
-    {
-      "lat": 34.2385,
-      "lon": -118.2335,
-      "species": "Ceanothus",
-      "date": "2026-06-01",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/672363233/small.jpg",
-      "url": "https://www.inaturalist.org/observations/367593621"
     },
     {
       "lat": 34.5949,
@@ -16978,14 +17522,6 @@
       "url": "https://www.inaturalist.org/observations/393365930"
     },
     {
-      "lat": 34.1722,
-      "lon": -117.8375,
-      "species": "Ceanothus",
-      "date": "2026-05-25",
-      "photo": "https://static.inaturalist.org/photos/666839613/small.jpg",
-      "url": "https://www.inaturalist.org/observations/365249861"
-    },
-    {
       "lat": 34.4465,
       "lon": -118.9014,
       "species": "Ceanothus",
@@ -17016,14 +17552,6 @@
       "date": "2026-05-25",
       "photo": "https://static.inaturalist.org/photos/666976706/small.jpg",
       "url": "https://www.inaturalist.org/observations/365317781"
-    },
-    {
-      "lat": 33.9201,
-      "lon": -117.8302,
-      "species": "Ceanothus",
-      "date": "2026-05-25",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/666552882/small.jpg",
-      "url": "https://www.inaturalist.org/observations/365098349"
     },
     {
       "lat": 34.0403,
@@ -17154,14 +17682,6 @@
       "url": "https://www.inaturalist.org/observations/402777500"
     },
     {
-      "lat": 34.2433,
-      "lon": -118.101,
-      "species": "Ceanothus",
-      "date": "2026-05-17",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/662519449/small.jpg",
-      "url": "https://www.inaturalist.org/observations/362964547"
-    },
-    {
       "lat": 34.2362,
       "lon": -118.1412,
       "species": "Ceanothus",
@@ -17176,22 +17696,6 @@
       "date": "2026-05-16",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/661120656/small.jpg",
       "url": "https://www.inaturalist.org/observations/362229049"
-    },
-    {
-      "lat": 34.2822,
-      "lon": -118.0021,
-      "species": "Ceanothus",
-      "date": "2026-05-16",
-      "photo": "https://static.inaturalist.org/photos/668778261/small.jpg",
-      "url": "https://www.inaturalist.org/observations/366262710"
-    },
-    {
-      "lat": 34.2666,
-      "lon": -118.2734,
-      "species": "Ceanothus",
-      "date": "2026-05-16",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/661081276/small.jpg",
-      "url": "https://www.inaturalist.org/observations/362209849"
     },
     {
       "lat": 34.3001,
@@ -17274,14 +17778,6 @@
       "url": "https://www.inaturalist.org/observations/360984209"
     },
     {
-      "lat": 33.8403,
-      "lon": -117.7358,
-      "species": "Ceanothus",
-      "date": "2026-05-11",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/661740094/small.jpg",
-      "url": "https://www.inaturalist.org/observations/362558175"
-    },
-    {
       "lat": 34.0203,
       "lon": -117.8653,
       "species": "Ceanothus",
@@ -17354,14 +17850,6 @@
       "url": "https://www.inaturalist.org/observations/359286356"
     },
     {
-      "lat": 34.0998,
-      "lon": -118.8134,
-      "species": "Ceanothus",
-      "date": "2026-05-05",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/654573936/small.jpg",
-      "url": "https://www.inaturalist.org/observations/358796355"
-    },
-    {
       "lat": 34.1345,
       "lon": -118.2113,
       "species": "Ceanothus",
@@ -17378,14 +17866,6 @@
       "url": "https://www.inaturalist.org/observations/358735995"
     },
     {
-      "lat": 34.1727,
-      "lon": -118.9174,
-      "species": "Ceanothus",
-      "date": "2026-05-03",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/655995540/small.jpg",
-      "url": "https://www.inaturalist.org/observations/359540421"
-    },
-    {
       "lat": 34.2058,
       "lon": -118.9403,
       "species": "Ceanothus",
@@ -17400,14 +17880,6 @@
       "date": "2026-05-03",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/653218094/small.jpg",
       "url": "https://www.inaturalist.org/observations/358102521"
-    },
-    {
-      "lat": 34.1271,
-      "lon": -118.8266,
-      "species": "Ceanothus",
-      "date": "2026-05-03",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/653565854/small.jpg",
-      "url": "https://www.inaturalist.org/observations/358275877"
     },
     {
       "lat": 34.5127,
@@ -17474,14 +17946,6 @@
       "url": "https://www.inaturalist.org/observations/357616443"
     },
     {
-      "lat": 34.2411,
-      "lon": -117.8644,
-      "species": "Ceanothus",
-      "date": "2026-04-30",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/654935537/small.jpg",
-      "url": "https://www.inaturalist.org/observations/358988627"
-    },
-    {
       "lat": 34.0624,
       "lon": -118.3117,
       "species": "Ceanothus",
@@ -17528,14 +17992,6 @@
       "date": "2026-04-27",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/651090511/small.jpg",
       "url": "https://www.inaturalist.org/observations/357011633"
-    },
-    {
-      "lat": 34.0817,
-      "lon": -118.8265,
-      "species": "Ceanothus",
-      "date": "2026-04-27",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/650965142/small.jpg",
-      "url": "https://www.inaturalist.org/observations/356948677"
     },
     {
       "lat": 34.3773,
@@ -17600,14 +18056,6 @@
       "date": "2026-04-26",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/651792326/small.jpg",
       "url": "https://www.inaturalist.org/observations/357364917"
-    },
-    {
-      "lat": 34.1568,
-      "lon": -118.8532,
-      "species": "Ceanothus",
-      "date": "2026-04-26",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/648232701/small.jpg",
-      "url": "https://www.inaturalist.org/observations/355440197"
     },
     {
       "lat": 34.159,
@@ -17698,22 +18146,6 @@
       "url": "https://www.inaturalist.org/observations/353872058"
     },
     {
-      "lat": 34.0708,
-      "lon": -118.907,
-      "species": "Ceanothus",
-      "date": "2026-04-24",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/644583840/small.jpg",
-      "url": "https://www.inaturalist.org/observations/353247598"
-    },
-    {
-      "lat": 34.1456,
-      "lon": -118.9499,
-      "species": "Ceanothus",
-      "date": "2026-04-24",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/664202629/small.jpg",
-      "url": "https://www.inaturalist.org/observations/363850345"
-    },
-    {
       "lat": 34.0917,
       "lon": -118.4975,
       "species": "Ceanothus",
@@ -17744,14 +18176,6 @@
       "date": "2026-04-20",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/641637027/small.jpg",
       "url": "https://www.inaturalist.org/observations/351595036"
-    },
-    {
-      "lat": 34.1672,
-      "lon": -118.8816,
-      "species": "Ceanothus",
-      "date": "2026-04-18",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/640464780/small.jpg",
-      "url": "https://www.inaturalist.org/observations/350993656"
     },
     {
       "lat": 34.3177,
@@ -17898,14 +18322,6 @@
       "url": "https://www.inaturalist.org/observations/348402730"
     },
     {
-      "lat": 34.4044,
-      "lon": -117.869,
-      "species": "Ceanothus",
-      "date": "2026-04-06",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/635148369/small.jpg",
-      "url": "https://www.inaturalist.org/observations/348273075"
-    },
-    {
       "lat": 34.0153,
       "lon": -118.4867,
       "species": "Ceanothus",
@@ -17946,14 +18362,6 @@
       "url": "https://www.inaturalist.org/observations/347288944"
     },
     {
-      "lat": 34.3156,
-      "lon": -118.2568,
-      "species": "Ceanothus",
-      "date": "2026-04-02",
-      "photo": "https://static.inaturalist.org/photos/632383081/small.jpg",
-      "url": "https://www.inaturalist.org/observations/346883017"
-    },
-    {
       "lat": 34.0163,
       "lon": -118.2887,
       "species": "Ceanothus",
@@ -17984,6 +18392,14 @@
       "date": "2026-03-31",
       "photo": "https://static.inaturalist.org/photos/631459217/small.jpg",
       "url": "https://www.inaturalist.org/observations/346415701"
+    },
+    {
+      "lat": 34.0883,
+      "lon": -118.4976,
+      "species": "Ceanothus",
+      "date": "2026-03-31",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/779748563/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422754768"
     },
     {
       "lat": 34.2093,
@@ -18048,14 +18464,6 @@
       "date": "2026-03-28",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/630549627/small.jpg",
       "url": "https://www.inaturalist.org/observations/345955001"
-    },
-    {
-      "lat": 34.3751,
-      "lon": -118.6133,
-      "species": "Ceanothus",
-      "date": "2026-03-27",
-      "photo": "https://static.inaturalist.org/photos/651211222/small.jpg",
-      "url": "https://www.inaturalist.org/observations/357066598"
     },
     {
       "lat": 33.7828,
@@ -18138,14 +18546,6 @@
       "url": "https://www.inaturalist.org/observations/344449122"
     },
     {
-      "lat": 34.1519,
-      "lon": -118.1992,
-      "species": "Ceanothus",
-      "date": "2026-03-21",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/628280421/small.jpg",
-      "url": "https://www.inaturalist.org/observations/344799434"
-    },
-    {
       "lat": 34.2987,
       "lon": -118.1489,
       "species": "Ceanothus",
@@ -18176,14 +18576,6 @@
       "date": "2026-03-18",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/626141288/small.jpg",
       "url": "https://www.inaturalist.org/observations/343701686"
-    },
-    {
-      "lat": 34.0695,
-      "lon": -118.907,
-      "species": "Ceanothus",
-      "date": "2026-03-17",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/625830169/small.jpg",
-      "url": "https://www.inaturalist.org/observations/343549050"
     },
     {
       "lat": 34.1641,
@@ -18274,14 +18666,6 @@
       "url": "https://www.inaturalist.org/observations/363750540"
     },
     {
-      "lat": 34.1108,
-      "lon": -118.2893,
-      "species": "Ceanothus",
-      "date": "2026-03-12",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/623989417/small.jpg",
-      "url": "https://www.inaturalist.org/observations/342632132"
-    },
-    {
       "lat": 34.3412,
       "lon": -118.1771,
       "species": "Ceanothus",
@@ -18304,22 +18688,6 @@
       "date": "2026-03-10",
       "photo": "https://static.inaturalist.org/photos/623492458/small.jpg",
       "url": "https://www.inaturalist.org/observations/342384436"
-    },
-    {
-      "lat": 34.4581,
-      "lon": -118.4304,
-      "species": "Ceanothus",
-      "date": "2026-03-10",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/623438407/small.jpg",
-      "url": "https://www.inaturalist.org/observations/342359352"
-    },
-    {
-      "lat": 34.0582,
-      "lon": -118.8794,
-      "species": "Ceanothus",
-      "date": "2026-03-10",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/623600294/small.jpg",
-      "url": "https://www.inaturalist.org/observations/342439566"
     },
     {
       "lat": 34.2494,
@@ -18410,6 +18778,14 @@
       "url": "https://www.inaturalist.org/observations/342368844"
     },
     {
+      "lat": 34.2938,
+      "lon": -118.6435,
+      "species": "Ceanothus",
+      "date": "2026-03-01",
+      "photo": "https://static.inaturalist.org/photos/775274756/small.jpg",
+      "url": "https://www.inaturalist.org/observations/420563822"
+    },
+    {
       "lat": 33.7062,
       "lon": -117.8394,
       "species": "Ceanothus",
@@ -18466,6 +18842,14 @@
       "url": "https://www.inaturalist.org/observations/340117987"
     },
     {
+      "lat": 34.0503,
+      "lon": -118.7539,
+      "species": "Ceanothus",
+      "date": "2026-02-24",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/777629190/small.jpg",
+      "url": "https://www.inaturalist.org/observations/421710980"
+    },
+    {
       "lat": 33.8788,
       "lon": -117.8866,
       "species": "Ceanothus",
@@ -18514,14 +18898,6 @@
       "url": "https://www.inaturalist.org/observations/344780429"
     },
     {
-      "lat": 34.1083,
-      "lon": -118.4089,
-      "species": "Ceanothus",
-      "date": "2026-02-22",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/618248072/small.jpg",
-      "url": "https://www.inaturalist.org/observations/339813707"
-    },
-    {
       "lat": 34.0645,
       "lon": -118.8655,
       "species": "Ceanothus",
@@ -18552,14 +18928,6 @@
       "date": "2026-02-21",
       "photo": "https://static.inaturalist.org/photos/620380713/small.jpg",
       "url": "https://www.inaturalist.org/observations/340861126"
-    },
-    {
-      "lat": 34.2311,
-      "lon": -118.3104,
-      "species": "Ceanothus",
-      "date": "2026-02-21",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/617907769/small.jpg",
-      "url": "https://www.inaturalist.org/observations/339646566"
     },
     {
       "lat": 34.1639,
@@ -18602,14 +18970,6 @@
       "url": "https://www.inaturalist.org/observations/339252601"
     },
     {
-      "lat": 34.3369,
-      "lon": -118.4174,
-      "species": "Ceanothus",
-      "date": "2026-02-18",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/617072327/small.jpg",
-      "url": "https://www.inaturalist.org/observations/339235889"
-    },
-    {
       "lat": 33.7859,
       "lon": -117.6664,
       "species": "Ceanothus",
@@ -18626,14 +18986,6 @@
       "url": "https://www.inaturalist.org/observations/339504859"
     },
     {
-      "lat": 34.2001,
-      "lon": -118.2131,
-      "species": "Ceanothus",
-      "date": "2026-02-15",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/701537623/small.jpg",
-      "url": "https://www.inaturalist.org/observations/383302792"
-    },
-    {
       "lat": 34.0884,
       "lon": -118.1146,
       "species": "Ceanothus",
@@ -18648,14 +19000,6 @@
       "date": "2026-02-15",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/616873717/small.jpg",
       "url": "https://www.inaturalist.org/observations/339138283"
-    },
-    {
-      "lat": 34.2132,
-      "lon": -118.7491,
-      "species": "Ceanothus",
-      "date": "2026-02-15",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/616225867/small.jpg",
-      "url": "https://www.inaturalist.org/observations/338813387"
     },
     {
       "lat": 33.7709,
@@ -18698,14 +19042,6 @@
       "url": "https://www.inaturalist.org/observations/338595525"
     },
     {
-      "lat": 34.0726,
-      "lon": -118.4891,
-      "species": "Ceanothus",
-      "date": "2026-02-14",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/615829597/small.jpg",
-      "url": "https://www.inaturalist.org/observations/338613643"
-    },
-    {
       "lat": 34.158,
       "lon": -118.2333,
       "species": "Ceanothus",
@@ -18744,14 +19080,6 @@
       "date": "2026-02-11",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/615283086/small.jpg",
       "url": "https://www.inaturalist.org/observations/338346688"
-    },
-    {
-      "lat": 34.0817,
-      "lon": -118.4955,
-      "species": "Ceanothus",
-      "date": "2026-02-10",
-      "photo": "https://static.inaturalist.org/photos/614885222/small.jpg",
-      "url": "https://www.inaturalist.org/observations/338152883"
     },
     {
       "lat": 34.333,
@@ -18840,22 +19168,6 @@
       "date": "2026-01-31",
       "photo": "https://static.inaturalist.org/photos/612355640/small.jpg",
       "url": "https://www.inaturalist.org/observations/336917537"
-    },
-    {
-      "lat": 34.1712,
-      "lon": -118.8933,
-      "species": "Ceanothus",
-      "date": "2026-01-31",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/613071105/small.jpg",
-      "url": "https://www.inaturalist.org/observations/337269276"
-    },
-    {
-      "lat": 33.92,
-      "lon": -117.8298,
-      "species": "Ceanothus",
-      "date": "2026-01-31",
-      "photo": "https://static.inaturalist.org/photos/612230111/small.jpg",
-      "url": "https://www.inaturalist.org/observations/336857305"
     },
     {
       "lat": 33.8497,
@@ -18954,14 +19266,6 @@
       "url": "https://www.inaturalist.org/observations/341819094"
     },
     {
-      "lat": 34.1432,
-      "lon": -118.1969,
-      "species": "Ceanothus",
-      "date": "2026-01-24",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/610536077/small.jpg",
-      "url": "https://www.inaturalist.org/observations/336017912"
-    },
-    {
       "lat": 34.2126,
       "lon": -118.7603,
       "species": "Ceanothus",
@@ -18976,6 +19280,14 @@
       "date": "2026-01-24",
       "photo": "https://static.inaturalist.org/photos/610466548/small.jpg",
       "url": "https://www.inaturalist.org/observations/335982784"
+    },
+    {
+      "lat": 34.0619,
+      "lon": -118.6712,
+      "species": "Ceanothus",
+      "date": "2026-01-23",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/777616596/small.jpg",
+      "url": "https://www.inaturalist.org/observations/421704747"
     },
     {
       "lat": 34.1268,
@@ -19008,14 +19320,6 @@
       "date": "2026-01-19",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/609412684/small.jpg",
       "url": "https://www.inaturalist.org/observations/335457912"
-    },
-    {
-      "lat": 33.739,
-      "lon": -117.672,
-      "species": "Ceanothus",
-      "date": "2026-01-18",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/609083002/small.jpg",
-      "url": "https://www.inaturalist.org/observations/335295500"
     },
     {
       "lat": 34.3972,
@@ -19112,14 +19416,6 @@
       "date": "2026-01-10",
       "photo": "https://static.inaturalist.org/photos/606981378/small.jpg",
       "url": "https://www.inaturalist.org/observations/334263038"
-    },
-    {
-      "lat": 34.0928,
-      "lon": -118.8687,
-      "species": "Ceanothus",
-      "date": "2026-01-10",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/607607915/small.jpg",
-      "url": "https://www.inaturalist.org/observations/334569709"
     },
     {
       "lat": 33.9874,
@@ -19274,14 +19570,6 @@
       "url": "https://www.inaturalist.org/observations/332407499"
     },
     {
-      "lat": 34.2946,
-      "lon": -118.644,
-      "species": "Ceanothus",
-      "date": "2025-12-27",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/603249635/small.jpg",
-      "url": "https://www.inaturalist.org/observations/332406887"
-    },
-    {
       "lat": 34.1679,
       "lon": -118.8985,
       "species": "Ceanothus",
@@ -19360,14 +19648,6 @@
       "date": "2025-11-29",
       "photo": "https://static.inaturalist.org/photos/595867327/small.jpg",
       "url": "https://www.inaturalist.org/observations/328791258"
-    },
-    {
-      "lat": 34.1065,
-      "lon": -118.9164,
-      "species": "Ceanothus",
-      "date": "2025-11-28",
-      "photo": "https://static.inaturalist.org/photos/595593060/small.jpg",
-      "url": "https://www.inaturalist.org/observations/328655128"
     },
     {
       "lat": 34.1793,
@@ -19538,14 +19818,6 @@
       "url": "https://www.inaturalist.org/observations/317457500"
     },
     {
-      "lat": 33.7624,
-      "lon": -117.6635,
-      "species": "Ceanothus",
-      "date": "2025-09-19",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/569177428/small.jpg",
-      "url": "https://www.inaturalist.org/observations/315091960"
-    },
-    {
       "lat": 34.5569,
       "lon": -118.1978,
       "species": "Ceanothus",
@@ -19672,14 +19944,6 @@
       "date": "2025-08-08",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/550642941/small.jpg",
       "url": "https://www.inaturalist.org/observations/305400405"
-    },
-    {
-      "lat": 34.229,
-      "lon": -118.3038,
-      "species": "Ceanothus",
-      "date": "2025-08-08",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/549587566/small.jpg",
-      "url": "https://www.inaturalist.org/observations/304842598"
     },
     {
       "lat": 34.3483,
@@ -19858,20 +20122,12 @@
       "url": "https://www.inaturalist.org/observations/291964735"
     },
     {
-      "lat": 34.0548,
-      "lon": -118.8309,
+      "lat": 34.376,
+      "lon": -117.994,
       "species": "Ceanothus",
-      "date": "2025-06-22",
-      "photo": "https://static.inaturalist.org/photos/525245482/small.jpg",
-      "url": "https://www.inaturalist.org/observations/291907946"
-    },
-    {
-      "lat": 33.7473,
-      "lon": -117.6677,
-      "species": "Ceanothus",
-      "date": "2025-06-21",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/525089436/small.jpg",
-      "url": "https://www.inaturalist.org/observations/291826288"
+      "date": "2025-06-20",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/776454125/small.jpg",
+      "url": "https://www.inaturalist.org/observations/421141989"
     },
     {
       "lat": 34.4092,
@@ -19914,14 +20170,6 @@
       "url": "https://www.inaturalist.org/observations/289659197"
     },
     {
-      "lat": 34.1123,
-      "lon": -118.5853,
-      "species": "Ceanothus",
-      "date": "2025-06-08",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/517980478/small.jpg",
-      "url": "https://www.inaturalist.org/observations/288053895"
-    },
-    {
       "lat": 34.2913,
       "lon": -118.2839,
       "species": "Ceanothus",
@@ -19962,14 +20210,6 @@
       "url": "https://www.inaturalist.org/observations/286641517"
     },
     {
-      "lat": 34.64,
-      "lon": -118.3827,
-      "species": "Ceanothus",
-      "date": "2025-06-03",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/515237242/small.jpg",
-      "url": "https://www.inaturalist.org/observations/286594419"
-    },
-    {
       "lat": 34.2938,
       "lon": -118.6063,
       "species": "Ceanothus",
@@ -19984,14 +20224,6 @@
       "date": "2025-05-31",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/513557915/small.jpg",
       "url": "https://www.inaturalist.org/observations/285710348"
-    },
-    {
-      "lat": 34.1398,
-      "lon": -118.6013,
-      "species": "Ceanothus",
-      "date": "2025-05-30",
-      "photo": "https://static.inaturalist.org/photos/515308442/small.jpg",
-      "url": "https://www.inaturalist.org/observations/286305159"
     },
     {
       "lat": 34.4368,
@@ -20186,14 +20418,6 @@
       "url": "https://www.inaturalist.org/observations/279625931"
     },
     {
-      "lat": 34.155,
-      "lon": -118.9421,
-      "species": "Ceanothus",
-      "date": "2025-05-08",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/501945308/small.jpg",
-      "url": "https://www.inaturalist.org/observations/279521209"
-    },
-    {
       "lat": 34.0771,
       "lon": -118.5995,
       "species": "Ceanothus",
@@ -20280,14 +20504,6 @@
       "date": "2025-05-04",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/579096939/small.jpg",
       "url": "https://www.inaturalist.org/observations/320303680"
-    },
-    {
-      "lat": 33.8541,
-      "lon": -117.7134,
-      "species": "Ceanothus",
-      "date": "2025-05-04",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/500352029/small.jpeg",
-      "url": "https://www.inaturalist.org/observations/278656299"
     },
     {
       "lat": 33.7423,
@@ -20578,28 +20794,12 @@
       "url": "https://www.inaturalist.org/observations/271521973"
     },
     {
-      "lat": 34.2037,
-      "lon": -118.7693,
-      "species": "Ceanothus",
-      "date": "2025-04-18",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/488085522/small.jpg",
-      "url": "https://www.inaturalist.org/observations/271345904"
-    },
-    {
       "lat": 34.476,
       "lon": -118.2962,
       "species": "Ceanothus",
       "date": "2025-04-16",
       "photo": "https://static.inaturalist.org/photos/487514925/small.jpeg",
       "url": "https://www.inaturalist.org/observations/271045977"
-    },
-    {
-      "lat": 34.1145,
-      "lon": -118.6156,
-      "species": "Ceanothus",
-      "date": "2025-04-16",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/487808609/small.jpg",
-      "url": "https://www.inaturalist.org/observations/271198489"
     },
     {
       "lat": 34.0917,
@@ -20696,6 +20896,14 @@
       "date": "2025-04-10",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/485021044/small.jpg",
       "url": "https://www.inaturalist.org/observations/269733147"
+    },
+    {
+      "lat": 34.1125,
+      "lon": -117.7063,
+      "species": "Ceanothus",
+      "date": "2025-04-09",
+      "photo": "https://static.inaturalist.org/photos/484632590/small.jpg",
+      "url": "https://www.inaturalist.org/observations/269534189"
     },
     {
       "lat": 34.0508,
@@ -21098,14 +21306,6 @@
       "url": "https://www.inaturalist.org/observations/264869090"
     },
     {
-      "lat": 34.6563,
-      "lon": -118.4577,
-      "species": "Ceanothus",
-      "date": "2025-03-09",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/475691573/small.jpg",
-      "url": "https://www.inaturalist.org/observations/264882966"
-    },
-    {
       "lat": 34.7162,
       "lon": -118.7068,
       "species": "Ceanothus",
@@ -21186,14 +21386,6 @@
       "url": "https://www.inaturalist.org/observations/262710936"
     },
     {
-      "lat": 34.1145,
-      "lon": -117.7022,
-      "species": "Ceanothus",
-      "date": "2025-02-21",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/472062804/small.jpg",
-      "url": "https://www.inaturalist.org/observations/262834784"
-    },
-    {
       "lat": 34.1809,
       "lon": -118.3138,
       "species": "Ceanothus",
@@ -21272,14 +21464,6 @@
       "date": "2025-02-04",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/468106987/small.jpg",
       "url": "https://www.inaturalist.org/observations/260641613"
-    },
-    {
-      "lat": 34.4402,
-      "lon": -118.089,
-      "species": "Ceanothus",
-      "date": "2025-02-03",
-      "photo": "https://static.inaturalist.org/photos/467964999/small.jpg",
-      "url": "https://www.inaturalist.org/observations/260567603"
     },
     {
       "lat": 34.3146,
@@ -21426,14 +21610,6 @@
       "url": "https://www.inaturalist.org/observations/252246910"
     },
     {
-      "lat": 34.1363,
-      "lon": -118.4213,
-      "species": "Ceanothus",
-      "date": "2024-11-16",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/459601059/small.jpeg",
-      "url": "https://www.inaturalist.org/observations/256349490"
-    },
-    {
       "lat": 33.8202,
       "lon": -117.6925,
       "species": "Ceanothus",
@@ -21552,14 +21728,6 @@
       "date": "2024-09-14",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/430793542/small.jpeg",
       "url": "https://www.inaturalist.org/observations/241698831"
-    },
-    {
-      "lat": 34.6291,
-      "lon": -118.4059,
-      "species": "Ceanothus",
-      "date": "2024-09-14",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/431219722/small.jpeg",
-      "url": "https://www.inaturalist.org/observations/241919364"
     },
     {
       "lat": 34.1334,
@@ -21832,14 +22000,6 @@
       "date": "2024-05-19",
       "photo": "https://static.inaturalist.org/photos/383736446/small.jpg",
       "url": "https://www.inaturalist.org/observations/216949513"
-    },
-    {
-      "lat": 34.0664,
-      "lon": -118.7617,
-      "species": "Ceanothus",
-      "date": "2024-05-18",
-      "photo": "https://static.inaturalist.org/photos/383221626/small.jpg",
-      "url": "https://www.inaturalist.org/observations/216674677"
     },
     {
       "lat": 34.192,
@@ -22610,14 +22770,6 @@
       "url": "https://www.inaturalist.org/observations/197717913"
     },
     {
-      "lat": 34.1758,
-      "lon": -117.829,
-      "species": "Ceanothus",
-      "date": "2024-01-20",
-      "photo": "https://static.inaturalist.org/photos/360083412/small.jpeg",
-      "url": "https://www.inaturalist.org/observations/200290159"
-    },
-    {
       "lat": 34.4513,
       "lon": -118.8841,
       "species": "Ceanothus",
@@ -22784,150 +22936,6 @@
       "date": "2023-10-01",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/324683613/small.jpeg",
       "url": "https://www.inaturalist.org/observations/185862416"
-    },
-    {
-      "lat": 34.0264,
-      "lon": -118.5043,
-      "species": "Ceanothus",
-      "date": "2023-09-20",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/321361252/small.jpg",
-      "url": "https://www.inaturalist.org/observations/184130512"
-    },
-    {
-      "lat": 33.7875,
-      "lon": -118.1838,
-      "species": "Ceanothus",
-      "date": "2023-09-19",
-      "photo": "https://static.inaturalist.org/photos/322330456/small.jpeg",
-      "url": "https://www.inaturalist.org/observations/184636808"
-    },
-    {
-      "lat": 34.5254,
-      "lon": -118.387,
-      "species": "Ceanothus",
-      "date": "2023-09-19",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/321246520/small.jpg",
-      "url": "https://www.inaturalist.org/observations/184070452"
-    },
-    {
-      "lat": 33.8154,
-      "lon": -118.0252,
-      "species": "Ceanothus",
-      "date": "2023-09-17",
-      "photo": "https://static.inaturalist.org/photos/321983876/small.jpg",
-      "url": "https://www.inaturalist.org/observations/184457114"
-    },
-    {
-      "lat": 34.3563,
-      "lon": -117.7266,
-      "species": "Ceanothus",
-      "date": "2023-09-07",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/317913979/small.jpeg",
-      "url": "https://www.inaturalist.org/observations/182346053"
-    },
-    {
-      "lat": 33.8348,
-      "lon": -117.7703,
-      "species": "Ceanothus",
-      "date": "2023-09-05",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/317483677/small.jpeg",
-      "url": "https://www.inaturalist.org/observations/182122328"
-    },
-    {
-      "lat": 34.1673,
-      "lon": -118.1413,
-      "species": "Ceanothus",
-      "date": "2023-08-17",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/311382999/small.jpg",
-      "url": "https://www.inaturalist.org/observations/178900810"
-    },
-    {
-      "lat": 34.5306,
-      "lon": -118.8949,
-      "species": "Ceanothus",
-      "date": "2023-08-09",
-      "photo": "https://static.inaturalist.org/photos/308944863/small.jpeg",
-      "url": "https://www.inaturalist.org/observations/177617096"
-    },
-    {
-      "lat": 34.5239,
-      "lon": -118.8968,
-      "species": "Ceanothus",
-      "date": "2023-08-09",
-      "photo": "https://static.inaturalist.org/photos/308940869/small.jpeg",
-      "url": "https://www.inaturalist.org/observations/177614857"
-    },
-    {
-      "lat": 34.2828,
-      "lon": -117.7476,
-      "species": "Ceanothus",
-      "date": "2023-07-24",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/303928695/small.jpg",
-      "url": "https://www.inaturalist.org/observations/174915515"
-    },
-    {
-      "lat": 34.6135,
-      "lon": -118.6507,
-      "species": "Ceanothus",
-      "date": "2023-07-08",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/298234188/small.jpg",
-      "url": "https://www.inaturalist.org/observations/171843478"
-    },
-    {
-      "lat": 34.7296,
-      "lon": -118.6178,
-      "species": "Ceanothus",
-      "date": "2023-07-06",
-      "photo": "https://static.inaturalist.org/photos/299381840/small.jpeg",
-      "url": "https://www.inaturalist.org/observations/172453999"
-    },
-    {
-      "lat": 34.6698,
-      "lon": -118.9482,
-      "species": "Ceanothus",
-      "date": "2023-07-06",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/297594714/small.jpg",
-      "url": "https://www.inaturalist.org/observations/171495660"
-    },
-    {
-      "lat": 34.1189,
-      "lon": -118.2421,
-      "species": "Ceanothus",
-      "date": "2023-07-02",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/298355440/small.jpg",
-      "url": "https://www.inaturalist.org/observations/171907233"
-    },
-    {
-      "lat": 33.8463,
-      "lon": -117.7956,
-      "species": "Ceanothus",
-      "date": "2023-07-01",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/300651433/small.jpeg",
-      "url": "https://www.inaturalist.org/observations/173141765"
-    },
-    {
-      "lat": 34.5603,
-      "lon": -118.4903,
-      "species": "Ceanothus",
-      "date": "2023-06-26",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/294864012/small.jpeg",
-      "url": "https://www.inaturalist.org/observations/170040224"
-    },
-    {
-      "lat": 34.1234,
-      "lon": -118.0407,
-      "species": "Ceanothus",
-      "date": "2023-06-26",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/301257250/small.jpg",
-      "url": "https://www.inaturalist.org/observations/169666017"
-    },
-    {
-      "lat": 34.4841,
-      "lon": -118.47,
-      "species": "Ceanothus",
-      "date": "2023-06-18",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/293766159/small.jpeg",
-      "url": "https://www.inaturalist.org/observations/168324195"
     }
   ]
 }
