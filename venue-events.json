@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T21:41:03.179Z",
+  "generated": "2027-01-01T21:55:35.239Z",
   "venues": {
     "Hollywood Palladium": [
       {
@@ -120,13 +120,6 @@
     ],
     "Avalon Hollywood": [
       {
-        "name": "Oliver Heldens",
-        "date": "2026-12-31",
-        "time": "21:00:00",
-        "url": "https://www.ticketweb.com/event/oliver-heldens-avalon-hollywood-tickets/14375374",
-        "image": "https://s1.ticketm.net/dam/a/a57/53ff22a0-199b-42a4-9021-2e48d0e6fa57_262771_RECOMENDATION_16_9.jpg"
-      },
-      {
         "name": "TOKiMONSTA",
         "date": "2027-01-01",
         "time": "22:00:00",
@@ -174,16 +167,16 @@
         "time": "22:00:00",
         "url": "https://www.ticketweb.com/event/joyryde-avalon-hollywood-tickets/14443444",
         "image": "https://s1.ticketm.net/dam/a/27e/3ac6e77a-02f9-4ec8-a2f7-36b54ecd527e_558821_RECOMENDATION_16_9.jpg"
+      },
+      {
+        "name": "Laidback Luke [All Night Long] + Special Guests",
+        "date": "2027-01-30",
+        "time": "22:00:00",
+        "url": "https://www.ticketweb.com/event/laidback-luke-all-night-long-avalon-hollywood-tickets/14455034",
+        "image": "https://s1.ticketm.net/dam/a/f50/edc4624b-536e-40a0-ae87-7210b9a72f50_302971_RECOMENDATION_16_9.jpg"
       }
     ],
     "The Novo": [
-      {
-        "name": "Jsta - New Years Eve- Ages 21+",
-        "date": "2026-12-31",
-        "time": "20:00:00",
-        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAPaO",
-        "image": null
-      },
       {
         "name": "Wonho",
         "date": "2027-01-13",
@@ -232,17 +225,17 @@
         "time": "20:00:00",
         "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkkP4",
         "image": "https://s1.ticketm.net/dam/a/c4a/47923e1f-1fa9-4a64-b292-029d9bd4bc4a_RECOMENDATION_16_9.jpg"
+      },
+      {
+        "name": "Tamar Braxton",
+        "date": "2027-04-04",
+        "time": "20:00:00",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAIv6",
+        "image": "https://s1.ticketm.net/dam/a/2f2/989053dd-ef1e-469f-b432-04d1956d62f2_RECOMENDATION_16_9.jpg"
       }
     ],
     "Peacock Theater": [],
     "Teragram Ballroom": [
-      {
-        "name": "Dance Yourself Clean",
-        "date": "2026-12-31",
-        "time": "22:00:00",
-        "url": "https://www.ticketmaster.com/dance-yourself-clean-los-angeles-california-12-31-2026/event/09006556FEAF98C9",
-        "image": "https://s1.ticketm.net/dam/a/931/434c8d00-6980-454e-88d6-ecbb3ed34931_1509121_RECOMENDATION_16_9.jpg"
-      },
       {
         "name": "Anna Von Hausswolff: Iconoclasts Tour",
         "date": "2027-01-07",
@@ -291,6 +284,13 @@
         "time": "19:00:00",
         "url": "https://www.ticketmaster.com/galdive-rumgold-a-friend-tour-a-los-angeles-california-02-06-2027/event/09006562CFA0B9C8",
         "image": "https://s1.ticketm.net/dam/e/a97/cd022ead-5c2d-4be3-a9a1-10a115440a97_RECOMENDATION_16_9.jpg"
+      },
+      {
+        "name": "Mike Gordon:  An Evening With",
+        "date": "2027-02-12",
+        "time": "19:00:00",
+        "url": "https://www.ticketmaster.com/mike-gordon-an-evening-with-los-angeles-california-02-12-2027/event/090065749D8C8175",
+        "image": "https://s1.ticketm.net/dam/e/c6f/200fe058-c6ab-4d32-abb1-7578d7400c6f_RECOMENDATION_16_9.jpg"
       }
     ],
     "Alex Theatre": [
@@ -473,13 +473,6 @@
     ],
     "Dolby Theatre": [
       {
-        "name": "Chris D'Elia",
-        "date": "2026-12-31",
-        "time": "19:30:00",
-        "url": "https://www.ticketmaster.com/chris-delia-hollywood-california-12-31-2026/event/09006556CAB2D5D5",
-        "image": "https://s1.ticketm.net/dam/a/4ec/f4c30093-f419-47e7-8a43-74290435d4ec_RECOMENDATION_16_9.jpg"
-      },
-      {
         "name": "Professor Brian Cox - Emergence",
         "date": "2027-01-24",
         "time": "19:30:00",
@@ -527,6 +520,13 @@
         "time": "20:00:00",
         "url": "https://www.ticketmaster.com/sleepless-in-seattle-live-in-concert-hollywood-california-02-12-2027/event/090065659EB897E9",
         "image": null
+      },
+      {
+        "name": "MOJO BROOKZZ: OUTTA POCKET TOUR",
+        "date": "2027-02-13",
+        "time": "19:00:00",
+        "url": "https://www.ticketmaster.com/mojo-brookzz-outta-pocket-tour-hollywood-california-02-13-2027/event/0900654FDDF80860",
+        "image": "https://s1.ticketm.net/dam/a/941/b75f314e-b007-451d-9a4e-5ba972c9d941_RECOMENDATION_16_9.jpg"
       }
     ],
     "Geffen Playhouse": [
@@ -807,20 +807,6 @@
     ],
     "Hollywood Improv": [
       {
-        "name": "New Year's Eve At The Improv ft. Nikki Glaser, Ron Funches, Francisco Ramos, Kira Soltanovich, Doug Benson, Andre Kelley and more TBA",
-        "date": "2026-12-31",
-        "time": "19:30:00",
-        "url": "https://www.ticketweb.com/event/new-years-eve-at-the-hollywood-improv-the-main-room-tickets/15114003",
-        "image": "https://s1.ticketm.net/dam/a/aa7/8d4eeca4-892c-4aa1-a2d1-f7e9032f6aa7_RECOMENDATION_16_9.jpg"
-      },
-      {
-        "name": "New Year's Eve At The Improv ft. Nikki Glaser, Iliza Shlesinger, Craig Conant, Natasha Leggero, Moshe Kasher, Frankie Quinones, Julia Hladkowicz and more TBA",
-        "date": "2026-12-31",
-        "time": "21:30:00",
-        "url": "https://www.ticketweb.com/event/new-years-eve-at-the-hollywood-improv-the-main-room-tickets/15114013",
-        "image": "https://s1.ticketm.net/dam/a/aa7/8d4eeca4-892c-4aa1-a2d1-f7e9032f6aa7_RECOMENDATION_16_9.jpg"
-      },
-      {
         "name": "Tonight at the Improv ft. Nikki Glaser, Charles Fleischer. Erica Rhodes, Kira Soltanovich, Brian Monarch, Eric Freedman and More TBA",
         "date": "2027-01-01",
         "time": "19:30:00",
@@ -835,14 +821,14 @@
         "image": "https://i.ticketweb.com/i/00/13/71/28/03_Edp.jpg?v=3"
       },
       {
-        "name": "Tonight at the Improv ft. Katherine Blanford, Rachel Scanlon, Megan Gailey, Simon Gibson, Mike Estime, Brent Weinbach, Jay Washington and More TBA",
+        "name": "Tonight at the Improv ft. Katherine Blanford, Rachel Scanlon, Kirk Fox, Megan Gailey, Simon Gibson, Mike Estime, Brent Weinbach, Jay Washington and More TBA",
         "date": "2027-01-01",
         "time": "21:30:00",
         "url": "https://www.ticketweb.com/event/tonight-at-the-improv-ft-hollywood-improv-the-main-room-tickets/15091533",
-        "image": "https://i.ticketweb.com/i/00/13/72/23/43_Edp.jpg?v=11"
+        "image": "https://i.ticketweb.com/i/00/13/72/23/43_Edp.jpg?v=13"
       },
       {
-        "name": "Tonight at the Improv ft. Nikki Glaser, Melissa Villasenor, Ian Bagg, Orny Adams, Jay Larson, Frazer Smith and more TBA",
+        "name": "Tonight at the Improv ft. Nikki Glaser, Melissa Villasenor, Ian Bagg, Orny Adams, Charles Fleischer, Jay Larson, Frazer Smith and more TBA",
         "date": "2027-01-02",
         "time": "19:00:00",
         "url": "https://www.ticketweb.com/event/tonight-at-the-improv-ft-hollywood-improv-the-main-room-tickets/15091623",
@@ -863,7 +849,7 @@
         "image": "https://s1.ticketm.net/dam/a/aa7/8d4eeca4-892c-4aa1-a2d1-f7e9032f6aa7_RECOMENDATION_16_9.jpg"
       },
       {
-        "name": "Tonight at the Improv ft. Nikki Glaser, Brett Gelman, Amir K, Jessie Jetski Johnson, Kevin Sullivan, Cid Williams, and more TBA",
+        "name": "Tonight at the Improv ft. Nikki Glaser, Brett Gelman, Amir K, Andrea Jin, Jessie Jetski Johnson, Kevin Sullivan, Cid Williams, and more TBA",
         "date": "2027-01-03",
         "time": "19:00:00",
         "url": "https://www.ticketweb.com/event/tonight-at-the-improv-ft-hollywood-improv-the-main-room-tickets/15091773",
@@ -877,10 +863,10 @@
         "image": "https://s1.ticketm.net/dam/a/253/da895717-c4cd-40dd-9dd4-7130e750f253_RECOMENDATION_16_9.jpg"
       },
       {
-        "name": "Tonight at the Improv ft.Nikki Glaser, Anthony Jeselnik, Tiffany Haddish, Jay Leno, Brian Monarch, Heather Pasternak and More TBA",
+        "name": "Tonight at the Improv ft. Nikki Glaser, Anthony Jeselnik, Tiffany Haddish, Jay Leno, Brian Monarch, Heather Pasternak and More TBA",
         "date": "2027-01-04",
         "time": "19:15:00",
-        "url": "https://www.ticketweb.com/event/tonight-at-the-improv-ftnikki-hollywood-improv-the-main-room-tickets/15091873",
+        "url": "https://www.ticketweb.com/event/tonight-at-the-improv-ft-hollywood-improv-the-main-room-tickets/15091873",
         "image": "https://s1.ticketm.net/dam/a/aa7/8d4eeca4-892c-4aa1-a2d1-f7e9032f6aa7_RECOMENDATION_16_9.jpg"
       },
       {
@@ -889,6 +875,13 @@
         "time": "19:30:00",
         "url": "https://www.ticketweb.com/event/new-joke-night-ft-jf-hollywood-improv-the-lab-tickets/15058633",
         "image": "https://s1.ticketm.net/dam/a/e8a/094e4fb5-6947-45cc-a457-852c04fa1e8a_1526661_RECOMENDATION_16_9.jpg"
+      },
+      {
+        "name": "Improv Presents: MONDERAYS with Deray Davis & more",
+        "date": "2027-01-04",
+        "time": "21:30:00",
+        "url": "https://www.ticketweb.com/event/improv-presents-monderays-with-deray-hollywood-improv-the-main-room-tickets/15124343",
+        "image": "https://s1.ticketm.net/dam/a/332/b7e2b245-267c-402a-a78f-c50f46a63332_RECOMENDATION_16_9.jpg"
       },
       {
         "name": "Deon Cole: Does This Work?",
@@ -903,6 +896,13 @@
         "time": "17:15:00",
         "url": "https://www.ticketweb.com/event/lab-work-hosted-by-andy-hollywood-improv-the-lab-tickets/15122773",
         "image": "https://i.ticketweb.com/i/00/13/73/01/03_Edp.jpg?v=2"
+      },
+      {
+        "name": "Private Event",
+        "date": "2027-01-05",
+        "time": "19:30:00",
+        "url": "https://www.ticketweb.com/event/private-event-hollywood-improv-the-main-room-tickets/15157443",
+        "image": "https://i.ticketweb.com/i/00/13/73/29/23_Edp.jpg?v=2"
       }
     ]
   }
