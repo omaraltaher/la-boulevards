@@ -1,5 +1,5 @@
 {
-  "generated": "2026-04-03T02:25:23.067Z",
+  "generated": "2027-01-01T18:02:10.490Z",
   "canopy": {
     "Barack Obama Boulevard": {
       "count": 19,
@@ -48,7 +48,7 @@
       ]
     },
     "Sorth Robertson Boulevard": {
-      "count": 52,
+      "count": 58,
       "topSpecies": [
         "Indian Laurel Fig",
         "Scarlet Bottlebrush",
@@ -381,11 +381,11 @@
       ]
     },
     "North San Vicente Boulevard": {
-      "count": 60,
+      "count": 173,
       "topSpecies": [
+        "Canary Island Date Palm",
         "Indian Laurel Fig",
-        "Weeping Fig",
-        "Cajeput Tree"
+        "Lemon Bottlebrush"
       ]
     },
     "Arden Boulevard": {
@@ -482,12 +482,20 @@
         "Jacaranda"
       ]
     },
+    "Charleville Boulevard": {
+      "count": 292,
+      "topSpecies": [
+        "Fern Pine",
+        "Tulip Tree",
+        "Indian Laurel Fig"
+      ]
+    },
     "North La Cienega Boulevard": {
-      "count": 149,
+      "count": 211,
       "topSpecies": [
         "Indian Laurel Fig",
         "Mexican Fan Palm",
-        "Cunningham Beefwood"
+        "Lemon Bottlebrush"
       ]
     },
     "Miramonte Boulevard": {
@@ -688,11 +696,11 @@
       ]
     },
     "Robertson Boulevard": {
-      "count": 60,
+      "count": 197,
       "topSpecies": [
         "Indian Laurel Fig",
-        "Queen Palm",
-        "Scarlet Bottlebrush"
+        "Mexican Fan Palm",
+        "Lemon Bottlebrush"
       ]
     },
     "Obama Boulevard": {
@@ -911,11 +919,11 @@
       ]
     },
     "South La Cienega Boulevard": {
-      "count": 76,
+      "count": 388,
       "topSpecies": [
-        "American Sweetgum",
+        "Jacaranda",
         "Southern Magnolia",
-        "Vacant - Ok To Plant"
+        "Mexican Fan Palm"
       ]
     },
     "Balboa Boulevard": {
@@ -926,12 +934,28 @@
         "Vacant Planting Well"
       ]
     },
-    "Beverly Boulevard": {
-      "count": 44,
+    "Wilshire Boulevard": {
+      "count": 465,
       "topSpecies": [
-        "Indian Laurel Fig",
-        "Lavender Trumpet Tree",
-        "Tipu"
+        "Mexican Fan Palm",
+        "Chinese Elm",
+        "King Palm"
+      ]
+    },
+    "Pico Boulevard": {
+      "count": 13,
+      "topSpecies": [
+        "Chinese Flame Tree",
+        "Canary Island Pine",
+        "Peach"
+      ]
+    },
+    "Beverly Boulevard": {
+      "count": 260,
+      "topSpecies": [
+        "Jacaranda",
+        "Southern Magnolia",
+        "Chinese Elm"
       ]
     },
     "Roscoe Boulevard": {
@@ -940,6 +964,14 @@
         "Crape Myrtle",
         "Sawtooth Zelkova",
         "Vacant Planting Well"
+      ]
+    },
+    "Santa Monica Boulevard": {
+      "count": 1038,
+      "topSpecies": [
+        "Chinese Elm",
+        "King Palm",
+        "Giant Bird Of Paradise"
       ]
     },
     "Ventura Boulevard": {
@@ -1005,11 +1037,19 @@
       ]
     },
     "Sunset Boulevard": {
-      "count": 168,
+      "count": 273,
       "topSpecies": [
         "Mexican Fan Palm",
-        "Southern Magnolia",
-        "Camphor Tree"
+        "Indian Laurel Fig",
+        "Jacaranda"
+      ]
+    },
+    "Olympic Boulevard": {
+      "count": 831,
+      "topSpecies": [
+        "London Plane",
+        "Indian Laurel Fig",
+        "Southern Magnolia"
       ]
     },
     "Valley Boulevard": {
