@@ -1,261 +1,333 @@
 {
-  "generated": "2026-12-02T14:21:09.468Z",
+  "generated": "2027-01-01T22:38:02.671Z",
   "parrots": [
     {
       "species": "Mitred Parakeet",
-      "lat": 34.0729,
-      "lon": -118.2745,
-      "date": "2026-11-30",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/770030687/small.jpg",
-      "url": "https://www.inaturalist.org/observations/417984871"
+      "lat": 34.1377,
+      "lon": -118.1043,
+      "date": "2026-12-30",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/779524732/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422641692"
+    },
+    {
+      "species": "Nanday Parakeet",
+      "lat": 34.0437,
+      "lon": -118.7425,
+      "date": "2026-12-29",
+      "photo": "https://static.inaturalist.org/photos/779197682/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422480334"
+    },
+    {
+      "species": "Yellow-chevroned Parakeet",
+      "lat": 34.1286,
+      "lon": -118.1144,
+      "date": "2026-12-28",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/778998139/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422379199"
     },
     {
       "species": "Red-crowned Parrot",
-      "lat": 34.1477,
-      "lon": -118.1439,
-      "date": "2026-11-29",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/769870763/small.jpg",
-      "url": "https://www.inaturalist.org/observations/417904969"
+      "lat": 33.795,
+      "lon": -117.7478,
+      "date": "2026-12-28",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/778877413/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422321080"
     },
     {
       "species": "Red-crowned Parrot",
-      "lat": 34.1613,
-      "lon": -118.384,
-      "date": "2026-11-29",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/769639586/small.jpg",
-      "url": "https://www.inaturalist.org/observations/417791534"
+      "lat": 34.145,
+      "lon": -118.1462,
+      "date": "2026-12-27",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/779333995/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422547184"
+    },
+    {
+      "species": "Red-crowned Parrot",
+      "lat": 34.157,
+      "lon": -118.0005,
+      "date": "2026-12-27",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/778590721/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422182852"
+    },
+    {
+      "species": "Nanday Parakeet",
+      "lat": 34.0432,
+      "lon": -118.8681,
+      "date": "2026-12-26",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/778297043/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422036301"
     },
     {
       "species": "Wild Parrot",
-      "lat": 34.0459,
-      "lon": -118.2471,
-      "date": "2026-11-29",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/769869525/small.jpg",
-      "url": "https://www.inaturalist.org/observations/417904071"
-    },
-    {
-      "species": "Mitred Parakeet",
-      "lat": 33.7816,
-      "lon": -117.8083,
-      "date": "2026-11-27",
-      "photo": "https://static.inaturalist.org/photos/768694034/small.jpg",
-      "url": "https://www.inaturalist.org/observations/417314344"
+      "lat": 33.7451,
+      "lon": -117.8766,
+      "date": "2026-12-26",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/778239021/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422007900"
     },
     {
       "species": "Nanday Parakeet",
-      "lat": 34.0995,
-      "lon": -118.7274,
-      "date": "2026-11-27",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/768699814/small.jpg",
-      "url": "https://www.inaturalist.org/observations/417317276"
+      "lat": 34.0999,
+      "lon": -118.729,
+      "date": "2026-12-26",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/778625722/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422198647"
     },
     {
       "species": "Nanday Parakeet",
-      "lat": 34.0452,
-      "lon": -118.9263,
-      "date": "2026-11-24",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/767713240/small.jpg",
-      "url": "https://www.inaturalist.org/observations/416826864"
-    },
-    {
-      "species": "Nanday Parakeet",
-      "lat": 34.0456,
-      "lon": -118.9321,
-      "date": "2026-11-24",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/767724011/small.jpg",
-      "url": "https://www.inaturalist.org/observations/416832093"
-    },
-    {
-      "species": "Red-crowned Parrot",
-      "lat": 33.8729,
-      "lon": -117.9099,
-      "date": "2026-11-24",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/769169264/small.jpg",
-      "url": "https://www.inaturalist.org/observations/417550870"
-    },
-    {
-      "species": "Mitred Parakeet",
-      "lat": 34.0585,
-      "lon": -118.2942,
-      "date": "2026-11-23",
-      "photo": "https://static.inaturalist.org/photos/769093168/small.jpg",
-      "url": "https://www.inaturalist.org/observations/417513500"
+      "lat": 34.1641,
+      "lon": -118.9484,
+      "date": "2026-12-26",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/778188151/small.jpg",
+      "url": "https://www.inaturalist.org/observations/421983838"
     },
     {
       "species": "Yellow-chevroned Parakeet",
-      "lat": 34.1396,
-      "lon": -118.0338,
-      "date": "2026-11-23",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/767898757/small.jpg",
-      "url": "https://www.inaturalist.org/observations/416919235"
+      "lat": 33.783,
+      "lon": -118.3486,
+      "date": "2026-12-26",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/778316469/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422046031"
+    },
+    {
+      "species": "Wild Parrot",
+      "lat": 33.7835,
+      "lon": -118.316,
+      "date": "2026-12-26",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/778224332/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422000787"
     },
     {
       "species": "Nanday Parakeet",
-      "lat": 34.1022,
-      "lon": -118.7044,
-      "date": "2026-11-19",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/765609139/small.jpg",
-      "url": "https://www.inaturalist.org/observations/415758852"
-    },
-    {
-      "species": "Red-crowned Parrot",
-      "lat": 33.7963,
-      "lon": -117.7475,
-      "date": "2026-11-18",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/765190599/small.jpg",
-      "url": "https://www.inaturalist.org/observations/415544336"
+      "lat": 34.1121,
+      "lon": -118.7751,
+      "date": "2026-12-26",
+      "photo": "https://static.inaturalist.org/photos/778207323/small.jpg",
+      "url": "https://www.inaturalist.org/observations/421997134"
     },
     {
       "species": "Yellow-chevroned Parakeet",
-      "lat": 33.884,
-      "lon": -118.096,
-      "date": "2026-11-18",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/769517012/small.jpg",
-      "url": "https://www.inaturalist.org/observations/417734396"
+      "lat": 34.0528,
+      "lon": -118.4469,
+      "date": "2026-12-26",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/778448155/small.jpg",
+      "url": "https://www.inaturalist.org/observations/422111497"
+    },
+    {
+      "species": "Nanday Parakeet",
+      "lat": 34.0544,
+      "lon": -118.5136,
+      "date": "2026-12-25",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/778145069/small.jpg",
+      "url": "https://www.inaturalist.org/observations/421963217"
+    },
+    {
+      "species": "Mitred Parakeet",
+      "lat": 34.0843,
+      "lon": -118.1043,
+      "date": "2026-12-24",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/777581661/small.jpg",
+      "url": "https://www.inaturalist.org/observations/421686785"
+    },
+    {
+      "species": "Red-crowned Parrot",
+      "lat": 34.0389,
+      "lon": -118.0591,
+      "date": "2026-12-23",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/777587425/small.jpg",
+      "url": "https://www.inaturalist.org/observations/421691253"
+    },
+    {
+      "species": "Wild Parrot",
+      "lat": 34.1455,
+      "lon": -117.8596,
+      "date": "2026-12-22",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/776976291/small.jpg",
+      "url": "https://www.inaturalist.org/observations/421392407"
+    },
+    {
+      "species": "Mitred Parakeet",
+      "lat": 33.8324,
+      "lon": -117.8659,
+      "date": "2026-12-21",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/776706521/small.jpg",
+      "url": "https://www.inaturalist.org/observations/421263024"
+    },
+    {
+      "species": "Red-crowned Parrot",
+      "lat": 34.1034,
+      "lon": -118.0512,
+      "date": "2026-12-21",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/776569466/small.jpg",
+      "url": "https://www.inaturalist.org/observations/421197726"
+    },
+    {
+      "species": "Wild Parrot",
+      "lat": 34.1318,
+      "lon": -117.8317,
+      "date": "2026-12-19",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/776015829/small.jpg",
+      "url": "https://www.inaturalist.org/observations/420932164"
+    },
+    {
+      "species": "Red-crowned Parrot",
+      "lat": 33.7751,
+      "lon": -117.8779,
+      "date": "2026-12-17",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/775378623/small.jpg",
+      "url": "https://www.inaturalist.org/observations/420619595"
+    },
+    {
+      "species": "Mitred Parakeet",
+      "lat": 34.0648,
+      "lon": -118.3753,
+      "date": "2026-12-15",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/774853229/small.jpg",
+      "url": "https://www.inaturalist.org/observations/420351030"
+    },
+    {
+      "species": "Wild Parrot",
+      "lat": 34.0701,
+      "lon": -118.1144,
+      "date": "2026-12-15",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/775824000/small.jpg",
+      "url": "https://www.inaturalist.org/observations/420832314"
+    },
+    {
+      "species": "Mitred Parakeet",
+      "lat": 34.1149,
+      "lon": -118.1846,
+      "date": "2026-12-14",
+      "photo": "https://static.inaturalist.org/photos/774655223/small.jpg",
+      "url": "https://www.inaturalist.org/observations/420254014"
+    },
+    {
+      "species": "Lilac-crowned Parrot",
+      "lat": 34.1774,
+      "lon": -118.3305,
+      "date": "2026-12-13",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/775566388/small.jpg",
+      "url": "https://www.inaturalist.org/observations/420708379"
+    },
+    {
+      "species": "Wild Parrot",
+      "lat": 34.1762,
+      "lon": -118.3268,
+      "date": "2026-12-13",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/775066593/small.jpg",
+      "url": "https://www.inaturalist.org/observations/420466250"
+    },
+    {
+      "species": "Mitred Parakeet",
+      "lat": 34.1505,
+      "lon": -118.1366,
+      "date": "2026-12-13",
+      "photo": "https://static.inaturalist.org/photos/774208390/small.jpg",
+      "url": "https://www.inaturalist.org/observations/420037210"
     },
     {
       "species": "Red-crowned Parrot",
       "lat": 34.0922,
       "lon": -117.8037,
-      "date": "2026-11-18",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/765158290/small.jpg",
-      "url": "https://www.inaturalist.org/observations/415528132"
-    },
-    {
-      "species": "Mitred Parakeet",
-      "lat": 33.8343,
-      "lon": -118.199,
-      "date": "2026-11-16",
-      "photo": "https://static.inaturalist.org/photos/764521540/small.jpg",
-      "url": "https://www.inaturalist.org/observations/415213021"
-    },
-    {
-      "species": "Mitred Parakeet",
-      "lat": 33.8113,
-      "lon": -118.0648,
-      "date": "2026-11-16",
-      "photo": "https://static.inaturalist.org/photos/764521535/small.jpg",
-      "url": "https://www.inaturalist.org/observations/415213019"
+      "date": "2026-12-10",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/773644267/small.jpg",
+      "url": "https://www.inaturalist.org/observations/419761134"
     },
     {
       "species": "Nanday Parakeet",
-      "lat": 34.038,
-      "lon": -118.7504,
-      "date": "2026-11-15",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/764523550/small.jpg",
-      "url": "https://www.inaturalist.org/observations/415212923"
+      "lat": 34.0414,
+      "lon": -118.5815,
+      "date": "2026-12-09",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/773154467/small.jpg",
+      "url": "https://www.inaturalist.org/observations/419518062"
     },
     {
       "species": "Mitred Parakeet",
-      "lat": 34.127,
-      "lon": -118.1103,
-      "date": "2026-11-14",
-      "photo": "https://static.inaturalist.org/photos/764044894/small.jpg",
-      "url": "https://www.inaturalist.org/observations/414981367"
-    },
-    {
-      "species": "Lilac-crowned Parrot",
-      "lat": 34.1721,
-      "lon": -118.3464,
-      "date": "2026-11-14",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/763518699/small.jpg",
-      "url": "https://www.inaturalist.org/observations/414723274"
+      "lat": 33.8714,
+      "lon": -117.9383,
+      "date": "2026-12-08",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/772683747/small.jpg",
+      "url": "https://www.inaturalist.org/observations/419290165"
     },
     {
       "species": "Red-crowned Parrot",
-      "lat": 34.1803,
-      "lon": -118.2958,
-      "date": "2026-11-13",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/766608863/small.jpg",
-      "url": "https://www.inaturalist.org/observations/416274003"
-    },
-    {
-      "species": "Lilac-crowned Parrot",
-      "lat": 33.7563,
-      "lon": -117.7672,
-      "date": "2026-11-13",
-      "photo": "https://static.inaturalist.org/photos/763151363/small.jpg",
-      "url": "https://www.inaturalist.org/observations/414540389"
-    },
-    {
-      "species": "Red-crowned Parrot",
-      "lat": 34.0625,
-      "lon": -118.1228,
-      "date": "2026-11-12",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/762845197/small.jpg",
-      "url": "https://www.inaturalist.org/observations/414388669"
-    },
-    {
-      "species": "Red-crowned Parrot",
-      "lat": 33.7473,
-      "lon": -117.8265,
-      "date": "2026-11-09",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/761850452/small.jpg",
-      "url": "https://www.inaturalist.org/observations/413896907"
+      "lat": 33.8071,
+      "lon": -117.914,
+      "date": "2026-12-08",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/772658176/small.jpg",
+      "url": "https://www.inaturalist.org/observations/419277051"
     },
     {
       "species": "Yellow-chevroned Parakeet",
-      "lat": 34.0655,
-      "lon": -118.441,
-      "date": "2026-11-09",
-      "photo": "https://static.inaturalist.org/photos/761769050/small.jpg",
-      "url": "https://www.inaturalist.org/observations/413858922"
-    },
-    {
-      "species": "Red-crowned Parrot",
-      "lat": 34.1579,
-      "lon": -118.2982,
-      "date": "2026-11-09",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/763249170/small.jpg",
-      "url": "https://www.inaturalist.org/observations/414590163"
-    },
-    {
-      "species": "Red-crowned Parrot",
-      "lat": 34.1608,
-      "lon": -118.0497,
-      "date": "2026-11-09",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/762407255/small.jpg",
-      "url": "https://www.inaturalist.org/observations/414172394"
+      "lat": 33.8278,
+      "lon": -118.0155,
+      "date": "2026-12-06",
+      "photo": "https://static.inaturalist.org/photos/771998517/small.jpg",
+      "url": "https://www.inaturalist.org/observations/418960656"
     },
     {
       "species": "Yellow-chevroned Parakeet",
-      "lat": 33.8723,
-      "lon": -117.9244,
-      "date": "2026-11-08",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/762842686/small.jpg",
-      "url": "https://www.inaturalist.org/observations/414386892"
-    },
-    {
-      "species": "Yellow-chevroned Parakeet",
-      "lat": 34.003,
-      "lon": -118.0709,
-      "date": "2026-11-08",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/762427685/small.jpg",
-      "url": "https://www.inaturalist.org/observations/414182447"
+      "lat": 34.1264,
+      "lon": -118.11,
+      "date": "2026-12-06",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/772470232/small.jpg",
+      "url": "https://www.inaturalist.org/observations/419187745"
     },
     {
       "species": "Red-crowned Parrot",
-      "lat": 34.1582,
-      "lon": -117.9993,
-      "date": "2026-11-07",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/760751985/small.jpg",
-      "url": "https://www.inaturalist.org/observations/413351570"
-    },
-    {
-      "species": "Yellow-chevroned Parakeet",
-      "lat": 33.7834,
-      "lon": -118.3481,
-      "date": "2026-11-06",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/760474601/small.jpg",
-      "url": "https://www.inaturalist.org/observations/413212919"
+      "lat": 33.7883,
+      "lon": -118.034,
+      "date": "2026-12-06",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/771976213/small.jpg",
+      "url": "https://www.inaturalist.org/observations/418949030"
     },
     {
       "species": "Mitred Parakeet",
-      "lat": 33.8202,
-      "lon": -118.1291,
-      "date": "2026-11-04",
-      "photo": "https://static.inaturalist.org/photos/759916275/small.jpg",
-      "url": "https://www.inaturalist.org/observations/412934798"
+      "lat": 34.1484,
+      "lon": -117.6666,
+      "date": "2026-12-06",
+      "photo": "https://static.inaturalist.org/photos/772091511/small.jpg",
+      "url": "https://www.inaturalist.org/observations/419007086"
+    },
+    {
+      "species": "Red-crowned Parrot",
+      "lat": 34.0868,
+      "lon": -117.7148,
+      "date": "2026-12-06",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/773128386/small.jpg",
+      "url": "https://www.inaturalist.org/observations/419505498"
+    },
+    {
+      "species": "Wild Parrot",
+      "lat": 33.9692,
+      "lon": -118.4189,
+      "date": "2026-12-06",
+      "photo": "https://static.inaturalist.org/photos/772130095/small.jpg",
+      "url": "https://www.inaturalist.org/observations/419025888"
+    },
+    {
+      "species": "Wild Parrot",
+      "lat": 34.1555,
+      "lon": -118.1725,
+      "date": "2026-12-05",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/771776336/small.jpg",
+      "url": "https://www.inaturalist.org/observations/418852012"
+    },
+    {
+      "species": "Lilac-crowned Parrot",
+      "lat": 33.8751,
+      "lon": -117.868,
+      "date": "2026-12-05",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/773364069/small.jpg",
+      "url": "https://www.inaturalist.org/observations/419623064"
+    },
+    {
+      "species": "Yellow-chevroned Parakeet",
+      "lat": 33.8456,
+      "lon": -117.9866,
+      "date": "2026-12-03",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/771567811/small.jpg",
+      "url": "https://www.inaturalist.org/observations/418749851"
     }
   ]
 }
