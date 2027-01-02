@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T15:30:55.713Z",
+  "generated": "2027-01-02T00:30:59.721Z",
   "wells": [
     {
       "lat": 34.00231,
@@ -1072,16 +1072,6 @@
       "blvd": "South San Vicente Boulevard"
     },
     {
-      "lat": 34.05074,
-      "lon": -118.40544,
-      "status": "Active",
-      "operator": "E & B Natural Resources Management Corporation",
-      "field": "Cheviot Hills",
-      "type": "Oil & Gas",
-      "api": "0403717977",
-      "blvd": "Pico Boulevard"
-    },
-    {
       "lat": 34.04565,
       "lon": -118.41325,
       "status": "Active",
@@ -1089,6 +1079,16 @@
       "field": "Cheviot Hills",
       "type": "Oil & Gas",
       "api": "0403717586",
+      "blvd": "Pico Boulevard"
+    },
+    {
+      "lat": 34.05074,
+      "lon": -118.40544,
+      "status": "Active",
+      "operator": "E & B Natural Resources Management Corporation",
+      "field": "Cheviot Hills",
+      "type": "Oil & Gas",
+      "api": "0403717977",
       "blvd": "Pico Boulevard"
     },
     {
@@ -3262,13 +3262,13 @@
       "blvd": "Long Beach Boulevard"
     },
     {
-      "lat": 33.81558,
-      "lon": -118.18761,
+      "lat": 33.81935,
+      "lon": -118.18767,
       "status": "Active",
-      "operator": "Herley-Kelley LLC",
+      "operator": "Arrowhead Operating, Inc.",
       "field": "Long Beach",
       "type": "Oil & Gas",
-      "api": "0403709964",
+      "api": "0403709579",
       "blvd": "Long Beach Boulevard"
     },
     {
@@ -3282,13 +3282,13 @@
       "blvd": "Long Beach Boulevard"
     },
     {
-      "lat": 33.81935,
-      "lon": -118.18767,
+      "lat": 33.81558,
+      "lon": -118.18761,
       "status": "Active",
-      "operator": "Arrowhead Operating, Inc.",
+      "operator": "Herley-Kelley LLC",
       "field": "Long Beach",
       "type": "Oil & Gas",
-      "api": "0403709579",
+      "api": "0403709964",
       "blvd": "Long Beach Boulevard"
     },
     {
@@ -3882,16 +3882,6 @@
       "blvd": "Redondo Beach Boulevard"
     },
     {
-      "lat": 33.8909,
-      "lon": -118.26839,
-      "status": "Active",
-      "operator": "Bridgeland Resources, LLC",
-      "field": "Rosecrans, South",
-      "type": "Oil & Gas",
-      "api": "0403714568",
-      "blvd": "Redondo Beach Boulevard"
-    },
-    {
       "lat": 33.89113,
       "lon": -118.26923,
       "status": "Active",
@@ -3899,6 +3889,16 @@
       "field": "Rosecrans, South",
       "type": "Oil & Gas",
       "api": "0403714590",
+      "blvd": "Redondo Beach Boulevard"
+    },
+    {
+      "lat": 33.8909,
+      "lon": -118.26839,
+      "status": "Active",
+      "operator": "Bridgeland Resources, LLC",
+      "field": "Rosecrans, South",
+      "type": "Oil & Gas",
+      "api": "0403714568",
       "blvd": "Redondo Beach Boulevard"
     },
     {
@@ -4982,16 +4982,6 @@
       "blvd": "Lomita Boulevard"
     },
     {
-      "lat": 33.79173,
-      "lon": -118.27687,
-      "status": "Active",
-      "operator": "E & B Natural Resources Management Corporation",
-      "field": "Torrance",
-      "type": "Oil & Gas",
-      "api": "0403716604",
-      "blvd": "Wilmington Boulevard"
-    },
-    {
       "lat": 33.79977,
       "lon": -118.29957,
       "status": "Active",
@@ -5000,6 +4990,16 @@
       "type": "Oil & Gas",
       "api": "0403717088",
       "blvd": "Lomita Boulevard"
+    },
+    {
+      "lat": 33.79173,
+      "lon": -118.27687,
+      "status": "Active",
+      "operator": "E & B Natural Resources Management Corporation",
+      "field": "Torrance",
+      "type": "Oil & Gas",
+      "api": "0403716604",
+      "blvd": "Wilmington Boulevard"
     },
     {
       "lat": 33.84763,
@@ -5022,16 +5022,6 @@
       "blvd": "Del Amo Boulevard"
     },
     {
-      "lat": 33.84772,
-      "lon": -118.36565,
-      "status": "Active",
-      "operator": "Power Run Oil, LLC",
-      "field": "Torrance",
-      "type": "Oil & Gas",
-      "api": "0403702096",
-      "blvd": "Del Amo Boulevard"
-    },
-    {
       "lat": 33.7921,
       "lon": -118.27549,
       "status": "Active",
@@ -5040,6 +5030,16 @@
       "type": "Oil & Gas",
       "api": "0403716605",
       "blvd": "Wilmington Boulevard"
+    },
+    {
+      "lat": 33.84772,
+      "lon": -118.36565,
+      "status": "Active",
+      "operator": "Power Run Oil, LLC",
+      "field": "Torrance",
+      "type": "Oil & Gas",
+      "api": "0403702096",
+      "blvd": "Del Amo Boulevard"
     },
     {
       "lat": 33.79269,
@@ -5252,16 +5252,6 @@
       "blvd": "Seaside Boulevard"
     },
     {
-      "lat": 33.75889,
-      "lon": -118.23454,
-      "status": "Active",
-      "operator": "Tidelands Oil Production Co.",
-      "field": "Wilmington",
-      "type": "Oil & Gas",
-      "api": "0403727188",
-      "blvd": "Seaside Boulevard"
-    },
-    {
       "lat": 33.76303,
       "lon": -118.22194,
       "status": "Active",
@@ -5269,6 +5259,16 @@
       "field": "Wilmington",
       "type": "Oil & Gas",
       "api": "0403727268",
+      "blvd": "Seaside Boulevard"
+    },
+    {
+      "lat": 33.75889,
+      "lon": -118.23454,
+      "status": "Active",
+      "operator": "Tidelands Oil Production Co.",
+      "field": "Wilmington",
+      "type": "Oil & Gas",
+      "api": "0403727188",
       "blvd": "Seaside Boulevard"
     },
     {
@@ -5302,16 +5302,6 @@
       "blvd": "Seaside Boulevard"
     },
     {
-      "lat": 33.75883,
-      "lon": -118.23483,
-      "status": "Active",
-      "operator": "Tidelands Oil Production Co.",
-      "field": "Wilmington",
-      "type": "Oil & Gas",
-      "api": "0403727259",
-      "blvd": "Seaside Boulevard"
-    },
-    {
       "lat": 33.76299,
       "lon": -118.22213,
       "status": "Active",
@@ -5319,6 +5309,16 @@
       "field": "Wilmington",
       "type": "Oil & Gas",
       "api": "0403727302",
+      "blvd": "Seaside Boulevard"
+    },
+    {
+      "lat": 33.75883,
+      "lon": -118.23483,
+      "status": "Active",
+      "operator": "Tidelands Oil Production Co.",
+      "field": "Wilmington",
+      "type": "Oil & Gas",
+      "api": "0403727259",
       "blvd": "Seaside Boulevard"
     },
     {
